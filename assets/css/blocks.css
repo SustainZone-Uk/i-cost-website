@@ -225,3 +225,5 @@
 .mx-wl { --mx-c: #2bb07f; --mx-photo: url(../images/photos/pexels-green-building-cranes-640.webp); }
 .mx-tab[data-panel="wl"] { border-color: #2bb07f; }
 .mx-tab[data-panel="wl"][aria-pressed="true"] { background: #1d7f5b; border-color: #1d7f5b; }
+.mx-video { margin: -4px 0 14px; font-weight: 700; font-size: .95rem; }
+.mx-video a span { display: inline-block; margin-right: 4px; color: #c8125e; }
