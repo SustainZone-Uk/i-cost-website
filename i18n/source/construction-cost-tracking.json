@@ -307,6 +307,10 @@
   "en": "Site &amp; Labour",
   "kind": "html"
  },
+ "56f652858bc1": {
+  "en": "Whole-Life &middot; free",
+  "kind": "html"
+ },
  "9ad38813c42b": {
   "en": "Estimating <1>&pound;25 per full user a month</1>",
   "kind": "html"
@@ -603,6 +607,74 @@
   "en": "A week of hours, sent for approval",
   "kind": "attr"
  },
+ "44b6cf8a8728": {
+  "en": "Whole-Life <1>Free and unlimited in every package</1>",
+  "kind": "html"
+ },
+ "ec7c2dbc8a79": {
+  "en": "A RICS whole life carbon assessment from the items you already have, free in every package.",
+  "kind": "html"
+ },
+ "f2cbd1885d07": {
+  "en": "<1>Start from any project.</1> Your estimate, list of items to buy or task list; the quantities stay live.",
+  "kind": "html"
+ },
+ "480fcbd81dd3": {
+  "en": "<1>Match with AI.</1> It links the items to the I-Cost carbon library for you; you check, change or leave out.",
+  "kind": "html"
+ },
+ "96d63ada88f5": {
+  "en": "<1>Results by life-cycle stage.</1> Upfront, in use, operational and end of life, in tonnes and per m&sup2; over 60 years.",
+  "kind": "html"
+ },
+ "a00cf15b4931": {
+  "en": "<1>The coverage RICS asks for.</1> How much of the job is linked, by value or by item.",
+  "kind": "html"
+ },
+ "dc08db45e440": {
+  "en": "<1>Finalise to freeze it.</1> New versions when the job changes; earlier ones are kept.",
+  "kind": "html"
+ },
+ "620c7d95fd88": {
+  "en": "Link materials: the items linked to the I-Cost carbon library",
+  "kind": "attr"
+ },
+ "82d68775b14f": {
+  "en": "Match with AI links the items to library materials for you",
+  "kind": "html"
+ },
+ "e6c179cc6e1a": {
+  "en": "Each item linked to a material, with its carbon per unit",
+  "kind": "html"
+ },
+ "9d5a21dce00c": {
+  "en": "Choose a material yourself, or leave the item out",
+  "kind": "html"
+ },
+ "4be96e6cb853": {
+  "en": "Upfront carbon, A1 to A5, adds up as you link",
+  "kind": "html"
+ },
+ "8a31f1b0352c": {
+  "en": "The assessment: whole life carbon by life-cycle stage",
+  "kind": "attr"
+ },
+ "576e69a54578": {
+  "en": "Coverage: how much of the job is linked, as RICS asks",
+  "kind": "html"
+ },
+ "07fd459a2dc9": {
+  "en": "Whole life carbon in tonnes, and per m&sup2; over 60 years",
+  "kind": "html"
+ },
+ "eb3271e64a46": {
+  "en": "Upfront, in use, operational and end of life",
+  "kind": "html"
+ },
+ "2190614d3b33": {
+  "en": "Each life-cycle stage, A to D, with what is still to set",
+  "kind": "html"
+ },
  "79c24f379b25": {
   "en": "Complete, &pound;35",
   "kind": "html"
@@ -655,8 +727,8 @@
   "en": "<1>+&pound;10</1><2>Site &amp; Labour</2><3>programme, timesheets, site checks</3>",
   "kind": "html"
  },
- "0af1deb4d933": {
-  "en": "<1>I-Cost core, in every package</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Complete also has Carbon</3>",
+ "97443dcb1a17": {
+  "en": "<1>I-Cost core, in every package</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Whole-Life: RICS whole life carbon assessments, free and unlimited, with Match with AI</3><4>Complete also has Carbon</4>",
   "kind": "html"
  },
  "220a4ea6166d": {
@@ -671,8 +743,8 @@
   "en": "Everything adds up in one cost report",
   "kind": "html"
  },
- "5a53cdd97706": {
-  "en": "Every package stands on the same core: projects, your team, documents and the cost report.",
+ "37af65a15a41": {
+  "en": "Every package stands on the same core: projects, your team, documents, the cost report and free whole life carbon assessments.",
   "kind": "html"
  },
  "2d80f0b846c0": {

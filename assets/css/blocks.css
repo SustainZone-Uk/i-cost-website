@@ -221,3 +221,7 @@
   .mx-dot, .mx-tab, .bx-tab { transition: background .3s ease !important; }
 }
 @media (max-width: 600px) { .mx-card { max-width: 62%; padding: 6px 9px; font-size: .74rem; } .mx-ring { width: 38px; height: 38px; margin: -19px 0 0 -19px; } }
+/* Whole-Life tab (free in every package) */
+.mx-wl { --mx-c: #2bb07f; --mx-photo: url(../images/photos/pexels-green-building-cranes-640.webp); }
+.mx-tab[data-panel="wl"] { border-color: #2bb07f; }
+.mx-tab[data-panel="wl"][aria-pressed="true"] { background: #1d7f5b; border-color: #1d7f5b; }

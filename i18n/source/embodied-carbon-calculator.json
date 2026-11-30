@@ -39,8 +39,8 @@
   "en": "An embodied carbon calculator<1>built into your estimate.</1>",
   "kind": "html"
  },
- "f328f2948418": {
-  "en": "Work out embodied carbon from the quantities you have already priced. Every estimate line can carry a carbon factor, and whole life carbon assessments (beta) cover the full life of the building.",
+ "bf2cedc694c1": {
+  "en": "Work out embodied carbon from the quantities you have already priced. Every estimate line can carry a carbon factor, and whole life carbon assessments (beta) cover the full life of the building, free and unlimited with every I-Cost package.",
   "kind": "html"
  },
  "0d9002916e40": {
@@ -299,8 +299,8 @@
   "en": "Is the carbon calculator included in the price?",
   "kind": "json"
  },
- "0f952242bddd": {
-  "en": "Yes. Carbon is included in Complete, everything in one, at &pound;35 per full user per month, with a 7-day free trial of everything.",
+ "92add6ca0afc": {
+  "en": "Yes. Carbon is included in Complete, everything in one, at &pound;35 per full user per month, with a 7-day free trial of everything. Whole life carbon assessments, with Match with AI, are free and unlimited in every package.",
   "kind": "html"
  },
  "60756af26962": {
@@ -427,8 +427,8 @@
   "en": "A carbon library of UK Government material factors and ÖKOBAUDAT datasets (to EN 15804+A2), plus your own EPD or company figures, per estimate line. Match with AI only matches your lines to materials in that library; it never supplies carbon figures.",
   "kind": "json"
  },
- "661c6f749663": {
-  "en": "Yes. Carbon is included in Complete, everything in one, at £35 per full user per month, with a 7-day free trial of everything.",
+ "12ce513dd184": {
+  "en": "Yes. Carbon is included in Complete, everything in one, at £35 per full user per month, with a 7-day free trial of everything. Whole life carbon assessments, with Match with AI, are free and unlimited in every package.",
   "kind": "json"
  }
 }

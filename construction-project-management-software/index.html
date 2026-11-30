@@ -35,8 +35,8 @@
   <script src="../assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="../assets/css/anim.css?v=20261120e">
   <script src="../assets/js/anim.js?v=20261120e" defer></script>
-  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130e">
-  <script src="../assets/js/blocks.js?v=20261130e" defer></script>
+  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130f">
+  <script src="../assets/js/blocks.js?v=20261130f" defer></script>
 
   <!-- i18n -->
   <link rel="alternate" hreflang="en-GB" href="https://i-cost.co.uk/construction-project-management-software/">
@@ -96,7 +96,7 @@
     </div></section>
     <section class="section light white mx-section" id="inside" aria-labelledby="inside-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">What you get</p><h2 id="inside-title">Inside each package,<br><span>step by step.</span></h2><p>What each package does, step by step, with the real screens.</p></div>
-      <div class="mx-tabs" role="group" aria-label="Show a package"><button type="button" class="mx-tab" data-panel="est" aria-pressed="true">Estimating</button><button type="button" class="mx-tab" data-panel="proc" aria-pressed="false">Procurement</button><button type="button" class="mx-tab" data-panel="site" aria-pressed="false">Site &amp; Labour</button></div>
+      <div class="mx-tabs" role="group" aria-label="Show a package"><button type="button" class="mx-tab" data-panel="est" aria-pressed="true">Estimating</button><button type="button" class="mx-tab" data-panel="proc" aria-pressed="false">Procurement</button><button type="button" class="mx-tab" data-panel="site" aria-pressed="false">Site &amp; Labour</button><button type="button" class="mx-tab" data-panel="wl" aria-pressed="false">Whole-Life &middot; free</button></div>
       <div class="mx">
         <div class="mx-panel mx-est" data-panel="est">
           <div class="mx-text">
@@ -149,6 +149,21 @@
             <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
           </div>
         </div>
+        <div class="mx-panel mx-wl" data-panel="wl" hidden>
+          <div class="mx-text">
+            <p class="mx-name">Whole-Life <small>Free and unlimited in every package</small></p>
+            <p class="mx-lead">A RICS whole life carbon assessment from the items you already have, free in every package.</p>
+            <ul class="mx-points"><li><strong>Start from any project.</strong> Your estimate, list of items to buy or task list; the quantities stay live.</li><li><strong>Match with AI.</strong> It links the items to the I-Cost carbon library for you; you check, change or leave out.</li><li><strong>Results by life-cycle stage.</strong> Upfront, in use, operational and end of life, in tonnes and per m&sup2; over 60 years.</li><li><strong>The coverage RICS asks for.</strong> How much of the job is linked, by value or by item.</li><li><strong>Finalise to freeze it.</strong> New versions when the job changes; earlier ones are kept.</li></ul>
+          </div>
+          <div class="mx-show" aria-roledescription="slideshow">
+            <div class="mx-frame">
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="../assets/images/modules/wl-link.webp" width="1100" height="634" alt="Link materials: the items linked to the I-Cost carbon library" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Link materials: the items linked to the I-Cost carbon library</figcaption><ol class="mx-spots"><li data-x="21.5" data-y="44.5">Match with AI links the items to library materials for you</li><li data-x="62.0" data-y="82.5">Each item linked to a material, with its carbon per unit</li><li data-x="93.0" data-y="64.5">Choose a material yourself, or leave the item out</li><li data-x="60.0" data-y="18.5">Upfront carbon, A1 to A5, adds up as you link</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/wl-results.webp" width="1100" height="602" alt="The assessment: whole life carbon by life-cycle stage" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The assessment: whole life carbon by life-cycle stage</figcaption><ol class="mx-spots"><li data-x="12.0" data-y="30.0">Coverage: how much of the job is linked, as RICS asks</li><li data-x="8.0" data-y="49.0">Whole life carbon in tonnes, and per m&sup2; over 60 years</li><li data-x="40.0" data-y="58.0">Upfront, in use, operational and end of life</li><li data-x="25.0" data-y="77.0">Each life-cycle stage, A to D, with what is still to set</li></ol></figure>
+            </div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pause</span><span class="mx-pause-r">Play</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button></div></div>
+            <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
+          </div>
+        </div>
       </div>
     </div></section>
 
@@ -171,11 +186,11 @@
             <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+&pound;10</span><b>Site &amp; Labour</b><small>programme, timesheets, site checks</small></div>
           </div>
           <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
-          <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><span class="bx-extra">Complete also has Carbon</span></div>
+          <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><small class="bx-wl">Whole-Life: RICS whole life carbon assessments, free and unlimited, with Match with AI</small><span class="bx-extra">Complete also has Carbon</span></div>
           <ul class="bx-flows"><li data-link="est-proc">Estimate lines become the items to buy</li><li data-link="proc-site">The programme sets the order-by dates</li><li data-link="core">Everything adds up in one cost report</li></ul>
         </div>
         <p class="bx-sub" aria-live="polite"></p>
-        <ol class="bx-script" hidden><li>Every package stands on the same core: projects, your team, documents and the cost report.</li><li>Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.</li><li>Procurement: estimate lines become the items to buy, priced by your suppliers.</li><li>Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.</li><li>Complete: all three joined up, for &pound;35 per full user a month.</li></ol>
+        <ol class="bx-script" hidden><li>Every package stands on the same core: projects, your team, documents, the cost report and free whole life carbon assessments.</li><li>Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.</li><li>Procurement: estimate lines become the items to buy, priced by your suppliers.</li><li>Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.</li><li>Complete: all three joined up, for &pound;35 per full user a month.</li></ol>
         <div class="bx-film"><button type="button" class="bx-play" aria-pressed="false"><span class="bx-play-p">Pause</span><span class="bx-play-r">Play the film</span></button><div class="bx-prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
         <figcaption class="bx-cap" aria-live="polite">
           <span data-for="est">Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</span>
