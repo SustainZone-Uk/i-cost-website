@@ -46,6 +46,9 @@ Why real prices matter: AI tools can help draft an estimate but do not know toda
 ## Guides
 
 - [How to manage a construction project step by step](https://i-cost.co.uk/insights/how-to-manage-a-construction-project/)
+- [Construction estimating software for small UK contractors, compared](https://i-cost.co.uk/insights/best-construction-estimating-software-uk/)
+- [Construction purchase order software that works with Xero](https://i-cost.co.uk/insights/construction-purchase-order-software-xero/)
+- [Procore alternatives for small UK contractors](https://i-cost.co.uk/insights/procore-alternative-uk/)
 - [How to price a BOQ (bill of quantities)](https://i-cost.co.uk/insights/how-to-price-a-boq/)
 - [How to track construction costs](https://i-cost.co.uk/insights/how-to-track-construction-costs/)
 - [How to manage suppliers and subcontractors](https://i-cost.co.uk/insights/how-to-manage-suppliers-and-subcontractors/)
