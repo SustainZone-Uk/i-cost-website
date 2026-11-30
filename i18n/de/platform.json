@@ -208,5 +208,7 @@
  "a32d98c0efff": "Fußzeilennavigation",
  "70f8bb9a8a53": "Startseite",
  "123a7f2fcc9a": "Plattform",
- "fe37726f933d": "IFC-Dateien aus Revit, ArchiCAD, Vectorworks, Tekla oder anderen BIM-Programmen. Mit Revit 2023 bis 2027 ist kein Export nötig: Das kostenlose Add-in I-Cost Model Link sendet die Mengen direkt aus Revit."
+ "fe37726f933d": "IFC-Dateien aus Revit, ArchiCAD, Vectorworks, Tekla oder anderen BIM-Programmen. Mit Revit 2023 bis 2027 ist kein Export nötig: Das kostenlose Add-in I-Cost Model Link sendet die Mengen direkt aus Revit.",
+ "bb8ed370badb": "Import von Bluebeam-Aufmaßen",
+ "aef655bb27eb": "Ja, aus einem BIM-Modell: Importieren Sie eine IFC-Datei oder senden Sie die Mengen mit dem Add-in I-Cost Model Link aus Revit, und I-Cost summiert die Mengen für Ihre Kalkulation, mit den Geschossen. Sie arbeiten mit PDF-Plänen? Messen Sie sie in Bluebeam Revu und importieren Sie den Export der Markups List (CSV oder XML): I-Cost summiert die Aufmaße nach Plan und Ebene. Oder importieren Sie das vorhandene Leistungsverzeichnis aus Excel oder CSV."
 }

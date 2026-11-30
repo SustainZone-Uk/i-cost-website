@@ -135,6 +135,10 @@
   "en": "BIM model import (IFC)",
   "kind": "html"
  },
+ "bb8ed370badb": {
+  "en": "Bluebeam measurements import",
+  "kind": "html"
+ },
  "ba5546b195a4": {
   "en": "Cost and selling rates with margin",
   "kind": "html"
@@ -175,8 +179,8 @@
   "en": "Import the BOQ",
   "kind": "html"
  },
- "4c05e4a0ab21": {
-  "en": "Upload the client's Excel or CSV file, or an IFC model, and pick the project it belongs to.",
+ "ae774eb2715c": {
+  "en": "Upload the client's Excel or CSV file, an IFC model or a Bluebeam measurements export, and pick the project it belongs to.",
   "kind": "html"
  },
  "b34795154b96": {
@@ -551,8 +555,8 @@
   "en": "Can I do quantity takeoff in I-Cost?",
   "kind": "json"
  },
- "94a2d572916c": {
-  "en": "Yes, from a BIM model: import an IFC file exported from Revit, ArchiCAD, Tekla or similar, and I-Cost adds up the quantities, keeping the levels, in the same preview as a BOQ import. In Revit 2023 to 2027 the free <1>I-Cost Model Link</1> add-in sends them straight from the model.",
+ "fe227485eb7d": {
+  "en": "Yes, from a BIM model: import an IFC file exported from Revit, ArchiCAD, Tekla or similar, and I-Cost adds up the quantities, keeping the levels, in the same preview as a BOQ import. In Revit 2023 to 2027 the free <1>I-Cost Model Link</1> add-in sends them straight from the model. Measuring PDF drawings in Bluebeam Revu? Export the Markups List (CSV or XML) and I-Cost adds up the measurements by drawing and layer.",
   "kind": "html"
  },
  "47546eb8deb1": {
@@ -715,8 +719,8 @@
   "en": "Can I import my client's Excel BOQ?",
   "kind": "json"
  },
- "ae42bb9a51aa": {
-  "en": "Yes, from a BIM model: import an IFC file exported from Revit, ArchiCAD, Tekla or similar, and I-Cost adds up the quantities, keeping the levels, in the same preview as a BOQ import. In Revit 2023 to 2027 the free I-Cost Model Link add-in sends them straight from the model.",
+ "c41d50e13629": {
+  "en": "Yes, from a BIM model: import an IFC file exported from Revit, ArchiCAD, Tekla or similar, and I-Cost adds up the quantities, keeping the levels, in the same preview as a BOQ import. In Revit 2023 to 2027 the free I-Cost Model Link add-in sends them straight from the model. Measuring PDF drawings in Bluebeam Revu? Export the Markups List (CSV or XML) and I-Cost adds up the measurements by drawing and layer.",
   "kind": "json"
  },
  "8f3f6ba3d723": {

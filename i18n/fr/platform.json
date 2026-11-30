@@ -208,5 +208,7 @@
  "a32d98c0efff": "Navigation du pied de page",
  "70f8bb9a8a53": "Accueil",
  "123a7f2fcc9a": "Plateforme",
- "fe37726f933d": "Les fichiers IFC exportés depuis Revit, ArchiCAD, Vectorworks, Tekla ou d'autres logiciels BIM. Avec Revit 2023 à 2027, inutile d'exporter : le complément gratuit I-Cost Model Link envoie les quantités directement depuis Revit."
+ "fe37726f933d": "Les fichiers IFC exportés depuis Revit, ArchiCAD, Vectorworks, Tekla ou d'autres logiciels BIM. Avec Revit 2023 à 2027, inutile d'exporter : le complément gratuit I-Cost Model Link envoie les quantités directement depuis Revit.",
+ "bb8ed370badb": "Import des métrés Bluebeam",
+ "aef655bb27eb": "Oui, à partir d'une maquette BIM : importez un fichier IFC, ou envoyez les quantités depuis Revit avec le complément I-Cost Model Link, et I-Cost totalise les quantités, en conservant les niveaux, pour votre chiffrage. Vous travaillez sur des plans PDF ? Métrez-les dans Bluebeam Revu et importez l'export de la Markups List (CSV ou XML) : I-Cost totalise les métrés par plan et par calque. Ou importez le DQE dont vous disposez déjà depuis Excel ou CSV."
 }

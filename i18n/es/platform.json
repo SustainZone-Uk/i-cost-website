@@ -208,5 +208,7 @@
  "a32d98c0efff": "Navegación del pie de página",
  "70f8bb9a8a53": "Inicio",
  "123a7f2fcc9a": "Plataforma",
- "fe37726f933d": "Archivos IFC exportados desde Revit, ArchiCAD, Vectorworks, Tekla u otros programas BIM. Desde Revit 2023 a 2027 no hace falta exportar: el complemento gratuito I-Cost Model Link envía las cantidades directamente desde Revit."
+ "fe37726f933d": "Archivos IFC exportados desde Revit, ArchiCAD, Vectorworks, Tekla u otros programas BIM. Desde Revit 2023 a 2027 no hace falta exportar: el complemento gratuito I-Cost Model Link envía las cantidades directamente desde Revit.",
+ "bb8ed370badb": "Importación de mediciones de Bluebeam",
+ "aef655bb27eb": "Sí, desde un modelo BIM: importe un archivo IFC, o envíe las cantidades desde Revit con el complemento I-Cost Model Link, e I-Cost suma las cantidades, manteniendo las plantas, para su presupuesto. ¿Trabaja con planos en PDF? Mídalos en Bluebeam Revu e importe la exportación de la Markups List (CSV o XML): I-Cost suma las mediciones por plano y capa. O importe en Excel o CSV las mediciones que ya tiene."
 }

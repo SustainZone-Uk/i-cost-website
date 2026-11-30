@@ -87,8 +87,8 @@
   "en": "Import the BOQ",
   "kind": "json"
  },
- "8bd2a416c772": {
-  "en": "Upload the client's Excel or CSV BOQ, or an IFC model, check the total and save it to the estimate.",
+ "4d155b1c8d78": {
+  "en": "Upload the client's Excel or CSV BOQ, an IFC model or measurements exported from Bluebeam, check the total and save it to the estimate.",
   "kind": "html"
  },
  "e1f8e1e862f8": {
@@ -551,8 +551,8 @@
   "en": "Add the project with its client, dates and margin, and give your team access to it.",
   "kind": "json"
  },
- "7bb578f4988a": {
-  "en": "Upload the client's Excel or CSV BOQ, or an IFC model, check the preview and the total, and save it to the estimate.",
+ "5df7bd27af6a": {
+  "en": "Upload the client's Excel or CSV BOQ, an IFC model or measurements exported from Bluebeam, check the preview and the total, and save it to the estimate.",
   "kind": "json"
  },
  "3f87b5d60f47": {

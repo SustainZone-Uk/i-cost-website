@@ -887,6 +887,10 @@
   "en": "BIM model import (IFC)",
   "kind": "html"
  },
+ "bb8ed370badb": {
+  "en": "Bluebeam measurements import",
+  "kind": "html"
+ },
  "e23b239d7a37": {
   "en": "<1>Revit add-in</1>: quantities straight from Revit",
   "kind": "html"

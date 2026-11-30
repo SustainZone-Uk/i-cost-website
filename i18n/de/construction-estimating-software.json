@@ -181,5 +181,9 @@
  "01bdcb7a6e88": "Prognostizierte Endkosten und prognostizierte Marge",
  "97443dcb1a17": "<1>I-Cost-Basis, in jedem Paket</1><2>Projekte, Team, Dokumente, Dashboard und Commercial Control: Budgets, der Kostenbericht und die prognostizierte Marge</2><3>Whole-Life: Bewertungen der Lebenszyklus-Emissionen nach RICS, kostenlos und unbegrenzt, mit Match with AI</3><4>Complete enthält zusätzlich Carbon</4>",
  "37af65a15a41": "Jedes Paket baut auf derselben Basis auf: Projekte, Ihr Team, Dokumente, der Kostenbericht und kostenlose Bewertungen der Lebenszyklus-Emissionen.",
- "a226c79addcb": "<1><2>&#9654;</2> Video zu Estimating ansehen (3 Min.)</1>"
+ "a226c79addcb": "<1><2>&#9654;</2> Video zu Estimating ansehen (3 Min.)</1>",
+ "bb8ed370badb": "Import von Bluebeam-Aufmaßen",
+ "ae774eb2715c": "Laden Sie die Excel- oder CSV-Datei des Kunden, ein IFC-Modell oder einen Aufmaß-Export aus Bluebeam hoch und wählen Sie das zugehörige Projekt.",
+ "fe227485eb7d": "Ja, aus einem BIM-Modell: Importieren Sie eine IFC-Datei aus Revit, ArchiCAD, Tekla oder ähnlichen Programmen, und I-Cost summiert die Mengen unter Beibehaltung der Geschosse in derselben Vorschau wie beim LV-Import. In Revit 2023 bis 2027 sendet das kostenlose Add-in <1>I-Cost Model Link</1> sie direkt aus dem Modell. Sie messen PDF-Pläne in Bluebeam Revu? Exportieren Sie die Markups List (CSV oder XML), und I-Cost summiert die Aufmaße nach Plan und Ebene.",
+ "c41d50e13629": "Ja, aus einem BIM-Modell: Importieren Sie eine IFC-Datei aus Revit, ArchiCAD, Tekla oder ähnlichen Programmen, und I-Cost summiert die Mengen unter Beibehaltung der Geschosse in derselben Vorschau wie beim LV-Import. In Revit 2023 bis 2027 sendet das kostenlose Add-in I-Cost Model Link sie direkt aus dem Modell. Sie messen PDF-Pläne in Bluebeam Revu? Exportieren Sie die Markups List (CSV oder XML), und I-Cost summiert die Aufmaße nach Plan und Ebene."
 }

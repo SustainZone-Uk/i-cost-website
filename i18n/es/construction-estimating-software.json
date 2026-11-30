@@ -181,5 +181,9 @@
  "01bdcb7a6e88": "Coste final previsto y margen previsto",
  "97443dcb1a17": "<1>Base de I-Cost, en todos los paquetes</1><2>Proyectos, equipo, documentos, panel y Control comercial: presupuestos de costes, el informe de costes y el margen previsto</2><3>Whole-Life: evaluaciones RICS de carbono del ciclo de vida completo, gratis y sin límite, con Match with AI</3><4>Complete incluye además Carbono</4>",
  "37af65a15a41": "Todos los paquetes se apoyan en la misma base: proyectos, su equipo, documentos, el informe de costes y evaluaciones gratuitas de carbono del ciclo de vida completo.",
- "a226c79addcb": "<1><2>&#9654;</2> Ver el vídeo de Estimating (3 min)</1>"
+ "a226c79addcb": "<1><2>&#9654;</2> Ver el vídeo de Estimating (3 min)</1>",
+ "bb8ed370badb": "Importación de mediciones de Bluebeam",
+ "ae774eb2715c": "Suba el archivo Excel o CSV del cliente, un modelo IFC o una exportación de mediciones de Bluebeam, y elija el proyecto al que pertenece.",
+ "fe227485eb7d": "Sí, a partir de un modelo BIM: importe un archivo IFC exportado desde Revit, ArchiCAD, Tekla o similar, e I-Cost suma las cantidades, conservando los niveles, en la misma vista previa que una importación de mediciones. En Revit 2023 a 2027, el complemento gratuito <1>I-Cost Model Link</1> las envía directamente desde el modelo. ¿Mide planos en PDF con Bluebeam Revu? Exporte la Markups List (CSV o XML) e I-Cost suma las mediciones por plano y capa.",
+ "c41d50e13629": "Sí, a partir de un modelo BIM: importe un archivo IFC exportado desde Revit, ArchiCAD, Tekla o similar, e I-Cost suma las cantidades, conservando los niveles, en la misma vista previa que una importación de mediciones. En Revit 2023 a 2027, el complemento gratuito I-Cost Model Link las envía directamente desde el modelo. ¿Mide planos en PDF con Bluebeam Revu? Exporte la Markups List (CSV o XML) e I-Cost suma las mediciones por plano y capa."
 }
