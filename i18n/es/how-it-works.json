@@ -140,5 +140,7 @@
  "7bb578f4988a": "Suba las mediciones del cliente en Excel o CSV, o un modelo IFC, revise la vista previa y el total, y guárdelas en el presupuesto.",
  "3f87b5d60f47": "Elija partidas del presupuesto y envíe una sola solicitud de oferta a varios proveedores, que la cotizan en el portal gratuito para proveedores.",
  "196ff3f4e655": "Sí. La prueba gratuita de 7 días incluye la plataforma completa, así que puede importar unas mediciones reales e invitar a proveedores. Si prefiere empezar con un diagnóstico económico guiado o un piloto en un proyecto, reserve una demo.",
- "71726c3c2df0": "Se suscribe con tarjeta a £35 por usuario al mes. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada termina al final del mes ya pagado."
+ "71726c3c2df0": "Se suscribe con tarjeta a £35 por usuario al mes. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada termina al final del mes ya pagado.",
+ "15622c21487f": "Usted elige un paquete y se suscribe con tarjeta: desde &pound;25 por usuario completo al mes, o &pound;35 con Complete. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada finaliza al terminar el mes ya pagado.",
+ "9e44f3b37653": "Usted elige un paquete y se suscribe con tarjeta: desde £25 por usuario completo al mes, o £35 con Complete. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada finaliza al terminar el mes ya pagado."
 }

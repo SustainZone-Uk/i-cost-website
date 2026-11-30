@@ -447,8 +447,8 @@
   "en": "Is I-Cost suitable for small construction businesses?",
   "kind": "json"
  },
- "a86b2a4abc74": {
-  "en": "Yes. You pay &pound;35 per user per month with no set-up fee, so a team of two costs &pound;70 a month, and you can start with a 7-day free trial on one live project. Suppliers use the portal free.",
+ "718e2a1bb304": {
+  "en": "Yes. Three full users on one package cost &pound;75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project. Suppliers use the portal free.",
   "kind": "html"
  },
  "629affae60d5": {
@@ -543,12 +543,12 @@
   "en": "Who it's for",
   "kind": "json"
  },
- "cfab0a63ee82": {
-  "en": "£35 per user per month after a 7-day free trial, with no bank card needed to start. Suppliers using the portal do not pay.",
+ "fb9ee040e41d": {
+  "en": "From £25 per user per month for one package, or £35 for Complete with everything, after a 7-day free trial, with no bank card needed to start. Light users and suppliers using the portal do not pay.",
   "kind": "json"
  },
- "a85fbd612e62": {
-  "en": "Yes. You pay £35 per user per month with no set-up fee, so a team of two costs £70 a month, and you can start with a 7-day free trial on one live project. Suppliers use the portal free.",
+ "d7a5eeba3bd1": {
+  "en": "Yes. Three full users on one package cost £75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project. Suppliers use the portal free.",
   "kind": "json"
  }
 }

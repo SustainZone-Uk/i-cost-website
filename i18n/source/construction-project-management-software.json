@@ -271,6 +271,238 @@
   "en": "Embodied carbon on the estimate; whole life carbon assessments (beta)",
   "kind": "html"
  },
+ "8ac7aa173f26": {
+  "en": "What you get",
+  "kind": "html"
+ },
+ "5553886d28fa": {
+  "en": "Inside each package,<1/><2>step by step.</2>",
+  "kind": "html"
+ },
+ "af83725d5240": {
+  "en": "What each package does, step by step, with the real screens.",
+  "kind": "html"
+ },
+ "b5d8543df314": {
+  "en": "Estimating",
+  "kind": "html"
+ },
+ "3fc79400cb0b": {
+  "en": "Procurement",
+  "kind": "html"
+ },
+ "35bcdf38a67c": {
+  "en": "Site &amp; Labour",
+  "kind": "html"
+ },
+ "9ad38813c42b": {
+  "en": "Estimating <1>&pound;25 per full user a month</1>",
+  "kind": "html"
+ },
+ "e7c2043aaa56": {
+  "en": "From the client&rsquo;s bill of quantities to a won job with a locked budget.",
+  "kind": "html"
+ },
+ "ac62455aa810": {
+  "en": "<1>Import the BOQ in any layout.</1> I-Cost finds the columns, keeps the sections and checks the total adds up.",
+  "kind": "html"
+ },
+ "16be2864b172": {
+  "en": "<1>Or start from the 3D model.</1> Import an IFC file or send from Revit, and follow every part in 3D.",
+  "kind": "html"
+ },
+ "48e85752ecb9": {
+  "en": "<1>Cost and selling rates on every line.</1> Your margin is added for you; AI guide prices help where you have no rate yet.",
+  "kind": "html"
+ },
+ "1af078ead507": {
+  "en": "<1>Client quotations as PDF.</1> Discounts, revisions and a summary page; the accepted one becomes the contract sum.",
+  "kind": "html"
+ },
+ "9418742fcb16": {
+  "en": "<1>Lock the won estimate as the budget.</1> Then watch the forecast margin in the cost report.",
+  "kind": "html"
+ },
+ "9485da345910": {
+  "en": "Import a BOQ: the preview checks the total before anything is saved",
+  "kind": "attr"
+ },
+ "27472365ddd9": {
+  "en": "The estimate: cost rate, selling rate and profit on every line",
+  "kind": "attr"
+ },
+ "b8b99e622c66": {
+  "en": "A client quotation with a negotiated discount and its total",
+  "kind": "attr"
+ },
+ "d51d7d95b665": {
+  "en": "The cost report: contract value, cost budget and forecast margin",
+  "kind": "attr"
+ },
+ "3414f9d9b598": {
+  "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
+  "kind": "html"
+ },
+ "06c3e6aacf04": {
+  "en": "Procurement <1>&pound;25 per full user a month</1>",
+  "kind": "html"
+ },
+ "4327dbae40be": {
+  "en": "From the items to buy to a checked delivery and an approved invoice.",
+  "kind": "html"
+ },
+ "9ecb0f2b393a": {
+  "en": "<1>Type or import the items to buy.</1> By area, level and package, or straight from the estimate.",
+  "kind": "html"
+ },
+ "e6a9c621cd78": {
+  "en": "<1>Ask several suppliers at once.</1> They price in a free supplier portal; you are told when prices arrive.",
+  "kind": "html"
+ },
+ "2dd37f719d15": {
+  "en": "<1>Compare and order the best price.</1> Side by side, cheapest marked, and the order emailed in one go.",
+  "kind": "html"
+ },
+ "d13889e6cb24": {
+  "en": "<1>Deliveries checked in on site.</1> QR labels from the supplier; short or damaged lines go straight back to them.",
+  "kind": "html"
+ },
+ "ac59f5c2cf3f": {
+  "en": "<1>Invoices checked, then approved.</1> Against what was ordered and delivered, with the Item tracker following every item.",
+  "kind": "html"
+ },
+ "85736f33b381": {
+  "en": "Ask suppliers for prices for the items you choose",
+  "kind": "attr"
+ },
+ "4ea71ee00746": {
+  "en": "Supplier prices side by side, cheapest marked",
+  "kind": "attr"
+ },
+ "f428f8dd4ac3": {
+  "en": "Check a delivery in: what arrived, and what came short",
+  "kind": "attr"
+ },
+ "c8ccdc0ca27c": {
+  "en": "The Item tracker: every item from request to invoice",
+  "kind": "attr"
+ },
+ "d8bc479c6510": {
+  "en": "Site &amp; Labour <1>&pound;25 per full user a month</1>",
+  "kind": "html"
+ },
+ "18f69d4f0aeb": {
+  "en": "From the task list to approved hours on the programme and in the cost report.",
+  "kind": "html"
+ },
+ "43b3c66720d4": {
+  "en": "<1>Tasks with their hours and rates.</1> From the estimate, or your own task list imported from Excel.",
+  "kind": "html"
+ },
+ "1c9fe9ba17eb": {
+  "en": "<1>Hours from a phone.</1> Staff log their own; a foreman link sends a gang&rsquo;s hours with no login.",
+  "kind": "html"
+ },
+ "357da682cee3": {
+  "en": "<1>Approve hours before they count.</1> Lock the week, then download the payroll file.",
+  "kind": "html"
+ },
+ "7afd50e002ce": {
+  "en": "<1>A programme dated from the hours.</1> Worked out from the hours and the gang size, then checked by you.",
+  "kind": "html"
+ },
+ "f08a888069d7": {
+  "en": "<1>Safety check and clock in on site.</1> Before anyone starts, with how far they are from the site.",
+  "kind": "html"
+ },
+ "4727ad87104d": {
+  "en": "Foreman links: a gang&rsquo;s hours from a phone, no login",
+  "kind": "html"
+ },
+ "333cd2ac7428": {
+  "en": "The safety check on the phone before clocking in",
+  "kind": "attr"
+ },
+ "d5bf8daa0088": {
+  "en": "The programme dated from the hours, ready to check",
+  "kind": "attr"
+ },
+ "4f30f5fef5ad": {
+  "en": "A week of hours, sent for approval",
+  "kind": "attr"
+ },
+ "79c24f379b25": {
+  "en": "Complete, &pound;35",
+  "kind": "html"
+ },
+ "15edced4280f": {
+  "en": "Project management works best<1/><2>with every module joined up.</2>",
+  "kind": "html"
+ },
+ "9b84ba481394": {
+  "en": "Each package does one part of the job well and stands on the same core. Add another module for &pound;10 when you need it, or take Complete and have them all joined up.",
+  "kind": "html"
+ },
+ "75e87db59c61": {
+  "en": "Estimating <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "8c593846c56f": {
+  "en": "Procurement <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "8c33ee00d36e": {
+  "en": "Site &amp; Labour <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "1b6101d560db": {
+  "en": "Complete <1>&pound;35</1>",
+  "kind": "html"
+ },
+ "f153329d9e11": {
+  "en": "<1>+&pound;10</1><2>Estimating</2><3>BOQ import, estimate, client quote, budget, BIM model</3>",
+  "kind": "html"
+ },
+ "bad731d17e7d": {
+  "en": "<1></1><2>estimate lines become items to buy</2>",
+  "kind": "html"
+ },
+ "14701903a661": {
+  "en": "<1>+&pound;10</1><2>Procurement</2><3>supplier prices, orders, deliveries, invoices</3>",
+  "kind": "html"
+ },
+ "ec2bcd146a35": {
+  "en": "<1></1><2>the programme sets order-by dates</2>",
+  "kind": "html"
+ },
+ "66011082f878": {
+  "en": "<1>+&pound;10</1><2>Site &amp; Labour</2><3>programme, timesheets, site checks</3>",
+  "kind": "html"
+ },
+ "0af1deb4d933": {
+  "en": "<1>I-Cost core, in every package</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Complete also has Carbon</3>",
+  "kind": "html"
+ },
+ "220a4ea6166d": {
+  "en": "Estimate lines become the items to buy",
+  "kind": "html"
+ },
+ "6d38e868a69a": {
+  "en": "The programme sets the order-by dates",
+  "kind": "html"
+ },
+ "1694baada7c8": {
+  "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "a8d8db5485e6": {
+  "en": "<1>Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</1> <2>Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</2> <3>Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</3> <4>Complete: every module joined up, &pound;35 per full user a month.</4>",
+  "kind": "html"
+ },
+ "b5efb958c133": {
+  "en": "<1>SEE PRICES AND WHAT EACH PACKAGE HAS</1>",
+  "kind": "html"
+ },
  "9a1fc1731f62": {
   "en": "Questions",
   "kind": "html"
@@ -295,8 +527,8 @@
   "en": "Is I-Cost suitable for small construction businesses?",
   "kind": "json"
  },
- "a7cccf030d97": {
-  "en": "Yes. You pay &pound;35 per user per month with no set-up fee, so a team of two costs &pound;70 a month, and you can start with a 7-day free trial on one live project.",
+ "e0a8fdf46737": {
+  "en": "Yes. Three full users on one package cost &pound;75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project.",
   "kind": "html"
  },
  "4883ce92fbdf": {
@@ -395,8 +627,8 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "4a2f483128c3": {
-  "en": "Manage construction projects in one place: estimate, client quote, budget, suppliers, purchase orders, site hours, programme and cost reports. From £35 per user.",
+ "f37fe2006713": {
+  "en": "Manage construction projects in one place: estimate, client quote, budget, suppliers, purchase orders, site hours, programme and cost reports. From £25 per user.",
   "kind": "json"
  },
  "b7aef5008827": {
@@ -427,6 +659,34 @@
   "en": "The I-Cost dashboard: projects, contract value, forecast margin, projects by stage and activity",
   "kind": "attr"
  },
+ "f2b5a71052e7": {
+  "en": "Show a package",
+  "kind": "attr"
+ },
+ "46efd654e24f": {
+  "en": "Screen 1",
+  "kind": "attr"
+ },
+ "a5cc00edc3aa": {
+  "en": "Screen 2",
+  "kind": "attr"
+ },
+ "6ffed50c7660": {
+  "en": "Screen 3",
+  "kind": "attr"
+ },
+ "52094e987856": {
+  "en": "Screen 4",
+  "kind": "attr"
+ },
+ "c6a7f2bc4e6b": {
+  "en": "Foreman links: a gang’s hours from a phone, no login",
+  "kind": "attr"
+ },
+ "09188a65a487": {
+  "en": "How the I-Cost packages fit together",
+  "kind": "attr"
+ },
  "a32d98c0efff": {
   "en": "Footer navigation",
   "kind": "attr"
@@ -443,8 +703,8 @@
   "en": "Project management",
   "kind": "json"
  },
- "f86d833b218e": {
-  "en": "Yes. You pay £35 per user per month with no set-up fee, so a team of two costs £70 a month, and you can start with a 7-day free trial on one live project.",
+ "70caab7f9d03": {
+  "en": "Yes. Three full users on one package cost £75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project.",
   "kind": "json"
  }
 }

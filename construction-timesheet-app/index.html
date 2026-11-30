@@ -35,6 +35,8 @@
   <script src="../assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="../assets/css/anim.css?v=20261120e">
   <script src="../assets/js/anim.js?v=20261120e" defer></script>
+  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130a">
+  <script src="../assets/js/blocks.js?v=20261130a" defer></script>
 
   <!-- i18n -->
   <link rel="alternate" hreflang="en-GB" href="https://i-cost.co.uk/construction-timesheet-app/">
@@ -86,6 +88,60 @@
     <section class="section light" aria-labelledby="steps-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Step by step</p><h2 id="steps-title">How timesheets work<br><span>in I-Cost.</span></h2></div>
       <ol class="how-grid start-grid four"><li><h3>Log</h3><p>Open "Log my hours" on a phone and tap the item and the time.</p></li><li><h3>Gangs</h3><p>Supervisors log the gang's hours in one go and adjust anyone who differs.</p></li><li><h3>Approve</h3><p>Approvers approve a week in one click, or send it back with a note.</p></li><li><h3>Cost</h3><p>Hours are costed into the project report, with approved hours shown and locked.</p></li></ol>
+    </div></section>
+
+    <section class="section light white mx-section" id="inside" aria-labelledby="inside-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">What you get</p><h2 id="inside-title">Inside Site &amp; Labour<br><span>step by step.</span></h2><p>What each package does, step by step, with the real screens.</p></div>
+      <div class="mx">
+        <div class="mx-panel mx-site" data-panel="site">
+          <div class="mx-text">
+            <p class="mx-name">Site &amp; Labour <small>&pound;25 per full user a month</small></p>
+            <p class="mx-lead">From the task list to approved hours on the programme and in the cost report.</p>
+            <ul class="mx-points"><li><strong>Tasks with their hours and rates.</strong> From the estimate, or your own task list imported from Excel.</li><li><strong>Hours from a phone.</strong> Staff log their own; a foreman link sends a gang&rsquo;s hours with no login.</li><li><strong>Approve hours before they count.</strong> Lock the week, then download the payroll file.</li><li><strong>A programme dated from the hours.</strong> Worked out from the hours and the gang size, then checked by you.</li><li><strong>Safety check and clock in on site.</strong> Before anyone starts, with how far they are from the site.</li></ul>
+          </div>
+          <div class="mx-show" aria-roledescription="slideshow">
+            <div class="mx-frame">
+              <figure class="mx-slide is-on"><img src="../assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Foreman links: a gang&rsquo;s hours from a phone, no login" loading="lazy" decoding="async"><figcaption>Foreman links: a gang&rsquo;s hours from a phone, no login</figcaption></figure>
+              <figure class="mx-slide"><img src="../assets/images/modules/site-phone.webp" width="780" height="1000" alt="The safety check on the phone before clocking in" loading="lazy" decoding="async"><figcaption>The safety check on the phone before clocking in</figcaption></figure>
+              <figure class="mx-slide"><img src="../assets/images/modules/site-programme.webp" width="1100" height="470" alt="The programme dated from the hours, ready to check" loading="lazy" decoding="async"><figcaption>The programme dated from the hours, ready to check</figcaption></figure>
+              <figure class="mx-slide"><img src="../assets/images/modules/../live/timesheet.webp" width="1100" height="607" alt="A week of hours, sent for approval" loading="lazy" decoding="async"><figcaption>A week of hours, sent for approval</figcaption></figure>
+            </div>
+            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div>
+            <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
+          </div>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section dark bx-section" id="packages" aria-labelledby="packages-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Site &amp; Labour, from &pound;25</p><h2 id="packages-title">Site &amp; Labour on its own,<br><span>or joined to the rest.</span></h2><p>Each package does one part of the job well and stands on the same core. Add another module for &pound;10 when you need it, or take Complete and have them all joined up.</p></div>
+      <figure class="bx" data-pkg="site" aria-label="How the I-Cost packages fit together">
+        <div class="bx-tabs" role="group" aria-label="Show a package">
+          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>&pound;25</small></button>
+          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>&pound;25</small></button>
+          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="true">Site &amp; Labour <small>&pound;25</small></button>
+          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="false">Complete <small>&pound;35</small></button>
+        </div>
+        <div class="bx-stage">
+          <div class="bx-row">
+            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+&pound;10</span><b>Estimating</b><small>BOQ import, estimate, client quote, budget, BIM model</small></div>
+            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>estimate lines become items to buy</span></div>
+            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+&pound;10</span><b>Procurement</b><small>supplier prices, orders, deliveries, invoices</small></div>
+            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>the programme sets order-by dates</span></div>
+            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+&pound;10</span><b>Site &amp; Labour</b><small>programme, timesheets, site checks</small></div>
+          </div>
+          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
+          <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><span class="bx-extra">Complete also has Carbon</span></div>
+          <ul class="bx-flows"><li data-link="est-proc">Estimate lines become the items to buy</li><li data-link="proc-site">The programme sets the order-by dates</li><li data-link="core">Everything adds up in one cost report</li></ul>
+        </div>
+        <figcaption class="bx-cap" aria-live="polite">
+          <span data-for="est">Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</span>
+          <span data-for="proc">Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</span>
+          <span data-for="site">Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</span>
+          <span data-for="complete">Complete: every module joined up, &pound;35 per full user a month.</span>
+        </figcaption>
+      </figure>
+      <p class="bx-more"><a class="button button-outline" href="../pricing/">SEE PRICES AND WHAT EACH PACKAGE HAS</a></p>
     </div></section>
 
     <section class="section faq-section" id="faq" aria-labelledby="faq-title"><div class="shell faq-grid">

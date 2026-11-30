@@ -287,6 +287,138 @@
   "en": "On every estimate line",
   "kind": "html"
  },
+ "8ac7aa173f26": {
+  "en": "What you get",
+  "kind": "html"
+ },
+ "cb5a10fa0fd5": {
+  "en": "Inside Estimating<1/><2>step by step.</2>",
+  "kind": "html"
+ },
+ "af83725d5240": {
+  "en": "What each package does, step by step, with the real screens.",
+  "kind": "html"
+ },
+ "9ad38813c42b": {
+  "en": "Estimating <1>&pound;25 per full user a month</1>",
+  "kind": "html"
+ },
+ "e7c2043aaa56": {
+  "en": "From the client&rsquo;s bill of quantities to a won job with a locked budget.",
+  "kind": "html"
+ },
+ "ac62455aa810": {
+  "en": "<1>Import the BOQ in any layout.</1> I-Cost finds the columns, keeps the sections and checks the total adds up.",
+  "kind": "html"
+ },
+ "16be2864b172": {
+  "en": "<1>Or start from the 3D model.</1> Import an IFC file or send from Revit, and follow every part in 3D.",
+  "kind": "html"
+ },
+ "48e85752ecb9": {
+  "en": "<1>Cost and selling rates on every line.</1> Your margin is added for you; AI guide prices help where you have no rate yet.",
+  "kind": "html"
+ },
+ "1af078ead507": {
+  "en": "<1>Client quotations as PDF.</1> Discounts, revisions and a summary page; the accepted one becomes the contract sum.",
+  "kind": "html"
+ },
+ "9418742fcb16": {
+  "en": "<1>Lock the won estimate as the budget.</1> Then watch the forecast margin in the cost report.",
+  "kind": "html"
+ },
+ "9485da345910": {
+  "en": "Import a BOQ: the preview checks the total before anything is saved",
+  "kind": "attr"
+ },
+ "27472365ddd9": {
+  "en": "The estimate: cost rate, selling rate and profit on every line",
+  "kind": "attr"
+ },
+ "b8b99e622c66": {
+  "en": "A client quotation with a negotiated discount and its total",
+  "kind": "attr"
+ },
+ "d51d7d95b665": {
+  "en": "The cost report: contract value, cost budget and forecast margin",
+  "kind": "attr"
+ },
+ "3414f9d9b598": {
+  "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
+  "kind": "html"
+ },
+ "e45ea7ed6af1": {
+  "en": "Estimating, from &pound;25",
+  "kind": "html"
+ },
+ "71d92178262d": {
+  "en": "Estimating on its own,<1/><2>or joined to the rest.</2>",
+  "kind": "html"
+ },
+ "9b84ba481394": {
+  "en": "Each package does one part of the job well and stands on the same core. Add another module for &pound;10 when you need it, or take Complete and have them all joined up.",
+  "kind": "html"
+ },
+ "75e87db59c61": {
+  "en": "Estimating <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "8c593846c56f": {
+  "en": "Procurement <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "8c33ee00d36e": {
+  "en": "Site &amp; Labour <1>&pound;25</1>",
+  "kind": "html"
+ },
+ "1b6101d560db": {
+  "en": "Complete <1>&pound;35</1>",
+  "kind": "html"
+ },
+ "f153329d9e11": {
+  "en": "<1>+&pound;10</1><2>Estimating</2><3>BOQ import, estimate, client quote, budget, BIM model</3>",
+  "kind": "html"
+ },
+ "bad731d17e7d": {
+  "en": "<1></1><2>estimate lines become items to buy</2>",
+  "kind": "html"
+ },
+ "14701903a661": {
+  "en": "<1>+&pound;10</1><2>Procurement</2><3>supplier prices, orders, deliveries, invoices</3>",
+  "kind": "html"
+ },
+ "ec2bcd146a35": {
+  "en": "<1></1><2>the programme sets order-by dates</2>",
+  "kind": "html"
+ },
+ "66011082f878": {
+  "en": "<1>+&pound;10</1><2>Site &amp; Labour</2><3>programme, timesheets, site checks</3>",
+  "kind": "html"
+ },
+ "0af1deb4d933": {
+  "en": "<1>I-Cost core, in every package</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Complete also has Carbon</3>",
+  "kind": "html"
+ },
+ "220a4ea6166d": {
+  "en": "Estimate lines become the items to buy",
+  "kind": "html"
+ },
+ "6d38e868a69a": {
+  "en": "The programme sets the order-by dates",
+  "kind": "html"
+ },
+ "1694baada7c8": {
+  "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "a8d8db5485e6": {
+  "en": "<1>Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</1> <2>Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</2> <3>Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</3> <4>Complete: every module joined up, &pound;35 per full user a month.</4>",
+  "kind": "html"
+ },
+ "b5efb958c133": {
+  "en": "<1>SEE PRICES AND WHAT EACH PACKAGE HAS</1>",
+  "kind": "html"
+ },
  "9a1fc1731f62": {
   "en": "Questions",
   "kind": "html"
@@ -437,6 +569,30 @@
  },
  "9b66539401f5": {
   "en": "I-Cost client quotation: estimate total, agreed contract sum, variations and quotation revisions",
+  "kind": "attr"
+ },
+ "46efd654e24f": {
+  "en": "Screen 1",
+  "kind": "attr"
+ },
+ "a5cc00edc3aa": {
+  "en": "Screen 2",
+  "kind": "attr"
+ },
+ "6ffed50c7660": {
+  "en": "Screen 3",
+  "kind": "attr"
+ },
+ "52094e987856": {
+  "en": "Screen 4",
+  "kind": "attr"
+ },
+ "09188a65a487": {
+  "en": "How the I-Cost packages fit together",
+  "kind": "attr"
+ },
+ "f2b5a71052e7": {
+  "en": "Show a package",
   "kind": "attr"
  },
  "a32d98c0efff": {

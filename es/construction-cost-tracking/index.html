@@ -123,6 +123,8 @@
   <script src="/assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="/assets/css/anim.css?v=20261120e">
   <script src="/assets/js/anim.js?v=20261120e" defer></script>
+  <link rel="stylesheet" href="/assets/css/blocks.css?v=20261130a">
+  <script src="/assets/js/blocks.js?v=20261130a" defer></script>
 
   <!-- i18n -->
   <link rel="alternate" hreflang="en-GB" href="https://i-cost.co.uk/construction-cost-tracking/">
@@ -180,6 +182,92 @@
       <div class="section-heading reveal"><p class="eyebrow">Hoja de cálculo o I-Cost</p><h2 id="compare-title">Hoja de control de costes<br><span>frente a I-Cost.</span></h2></div>
       <div class="compare-wrap"><table class="compare"><thead><tr><th scope="col">&nbsp;</th><th scope="col">Hoja de cálculo</th><th scope="col">I-Cost</th></tr></thead><tbody><tr><td>Actualización</td><td>Cuando alguien tiene tiempo</td><td>A medida que llegan pedidos, facturas y horas</td></tr><tr><td>Coste comprometido</td><td>Reconstruido a mano</td><td>A partir de pedidos enviados, facturas, personal y mano de obra</td></tr><tr><td>Margen previsto</td><td>Rara vez se calcula</td><td>Siempre visible, en libras y en porcentaje</td></tr><tr><td>Comprobar una cifra</td><td>Buscar entre archivos</td><td>Haga clic en ella para ver los registros que la respaldan</td></tr><tr><td>Versiones</td><td>Sobrescritas</td><td>Se conservan todos los presupuestos de costes aprobados</td></tr></tbody></table></div>
     </div></section>
+    <section class="section light white mx-section" id="inside" aria-labelledby="inside-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Lo que obtiene</p><h2 id="inside-title">Dentro de cada paquete,<br><span>paso a paso.</span></h2><p>Lo que hace cada paquete, paso a paso, con las pantallas reales.</p></div>
+      <div class="mx-tabs" role="group" aria-label="Mostrar un paquete"><button type="button" class="mx-tab" data-panel="est" aria-pressed="true">Estimating</button><button type="button" class="mx-tab" data-panel="proc" aria-pressed="false">Procurement</button><button type="button" class="mx-tab" data-panel="site" aria-pressed="false">Site &amp; Labour</button></div>
+      <div class="mx">
+        <div class="mx-panel mx-est" data-panel="est">
+          <div class="mx-text">
+            <p class="mx-name">Estimating <small>£25 por usuario completo al mes</small></p>
+            <p class="mx-lead">De las mediciones del cliente a una obra ganada con un presupuesto de costes fijado.</p>
+            <ul class="mx-points"><li><strong>Importe las mediciones con cualquier formato.</strong> I-Cost encuentra las columnas, conserva los capítulos y comprueba que el total cuadra.</li><li><strong>O parta del modelo 3D.</strong> Importe un archivo IFC o envíelo desde Revit, y siga cada elemento en 3D.</li><li><strong>Precios de coste y de venta en cada partida.</strong> Su margen se añade automáticamente; los precios orientativos con AI le ayudan cuando aún no tiene un precio.</li><li><strong>Ofertas al cliente en PDF.</strong> Descuentos, revisiones y una página de resumen; la oferta aceptada pasa a ser el importe del contrato.</li><li><strong>Fije el presupuesto ganado como presupuesto de costes.</strong> Después, siga el margen previsto en el informe de costes.</li></ul>
+          </div>
+          <div class="mx-show" aria-roledescription="slideshow">
+            <div class="mx-frame">
+              <figure class="mx-slide is-on"><img src="/assets/images/modules/est-import.webp" width="1100" height="849" alt="Importar mediciones: la vista previa comprueba el total antes de guardar nada" loading="lazy" decoding="async"><figcaption>Importar mediciones: la vista previa comprueba el total antes de guardar nada</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/est-estimate.webp" width="1100" height="849" alt="El presupuesto: precio de coste, precio de venta y beneficio en cada partida" loading="lazy" decoding="async"><figcaption>El presupuesto: precio de coste, precio de venta y beneficio en cada partida</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/est-quote.webp" width="1100" height="849" alt="Una oferta al cliente con un descuento negociado y su total" loading="lazy" decoding="async"><figcaption>Una oferta al cliente con un descuento negociado y su total</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/est-report.webp" width="1100" height="849" alt="El informe de costes: valor del contrato, presupuesto de costes y margen previsto" loading="lazy" decoding="async"><figcaption>El informe de costes: valor del contrato, presupuesto de costes y margen previsto</figcaption></figure>
+            </div>
+            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
+          </div>
+        </div>
+        <div class="mx-panel mx-proc" data-panel="proc" hidden>
+          <div class="mx-text">
+            <p class="mx-name">Procurement <small>£25 por usuario completo al mes</small></p>
+            <p class="mx-lead">De los artículos que hay que comprar a una entrega revisada y una factura aprobada.</p>
+            <ul class="mx-points"><li><strong>Escriba o importe los artículos que hay que comprar.</strong> Por zona, planta y paquete de obra, o directamente desde el presupuesto.</li><li><strong>Pida precios a varios proveedores a la vez.</strong> Cotizan en un portal de proveedores gratuito; se le avisa cuando llegan los precios.</li><li><strong>Compare y pida al mejor precio.</strong> Uno al lado del otro, con el más barato marcado, y el pedido enviado por correo electrónico de una vez.</li><li><strong>Entregas revisadas en obra.</strong> Etiquetas QR del proveedor; las líneas incompletas o dañadas se le devuelven directamente.</li><li><strong>Facturas revisadas y después aprobadas.</strong> Frente a lo pedido y lo entregado, con el Item tracker siguiendo cada artículo.</li></ul>
+          </div>
+          <div class="mx-show" aria-roledescription="slideshow">
+            <div class="mx-frame">
+              <figure class="mx-slide is-on"><img src="/assets/images/modules/proc-rfq.webp" width="1100" height="849" alt="Pida precios a los proveedores para los artículos que elija" loading="lazy" decoding="async"><figcaption>Pida precios a los proveedores para los artículos que elija</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/proc-compare.webp" width="1100" height="849" alt="Precios de proveedores uno al lado del otro, con el más barato marcado" loading="lazy" decoding="async"><figcaption>Precios de proveedores uno al lado del otro, con el más barato marcado</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/proc-delivery.webp" width="1100" height="849" alt="Revisar una entrega: lo que ha llegado y lo que falta" loading="lazy" decoding="async"><figcaption>Revisar una entrega: lo que ha llegado y lo que falta</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/proc-tracker.webp" width="1100" height="691" alt="El Item tracker: cada artículo desde la solicitud hasta la factura" loading="lazy" decoding="async"><figcaption>El Item tracker: cada artículo desde la solicitud hasta la factura</figcaption></figure>
+            </div>
+            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
+          </div>
+        </div>
+        <div class="mx-panel mx-site" data-panel="site" hidden>
+          <div class="mx-text">
+            <p class="mx-name">Site &amp; Labour <small>£25 por usuario completo al mes</small></p>
+            <p class="mx-lead">De la lista de tareas a las horas aprobadas en la planificación de obra y en el informe de costes.</p>
+            <ul class="mx-points"><li><strong>Tareas con sus horas y tarifas.</strong> Desde el presupuesto, o su propia lista de tareas importada desde Excel.</li><li><strong>Horas desde el móvil.</strong> El personal registra las suyas; con un enlace para el encargado se envían las horas de una cuadrilla sin iniciar sesión.</li><li><strong>Apruebe las horas antes de que cuenten.</strong> Cierre la semana y descargue el archivo para las nóminas.</li><li><strong>Una planificación de obra fechada a partir de las horas.</strong> Calculada a partir de las horas y del tamaño de la cuadrilla, y revisada después por usted.</li><li><strong>Control de seguridad y fichaje en obra.</strong> Antes de que nadie empiece, con la distancia a la que se encuentra de la obra.</li></ul>
+          </div>
+          <div class="mx-show" aria-roledescription="slideshow">
+            <div class="mx-frame">
+              <figure class="mx-slide is-on"><img src="/assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión" loading="lazy" decoding="async"><figcaption>Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/site-phone.webp" width="780" height="1000" alt="El control de seguridad en el móvil antes de fichar" loading="lazy" decoding="async"><figcaption>El control de seguridad en el móvil antes de fichar</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/modules/site-programme.webp" width="1100" height="470" alt="La planificación de obra fechada a partir de las horas, lista para revisar" loading="lazy" decoding="async"><figcaption>La planificación de obra fechada a partir de las horas, lista para revisar</figcaption></figure>
+              <figure class="mx-slide"><img src="/assets/images/live/timesheet.webp" width="1100" height="607" alt="Una semana de horas, enviada para su aprobación" loading="lazy" decoding="async"><figcaption>Una semana de horas, enviada para su aprobación</figcaption></figure>
+            </div>
+            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
+          </div>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section dark bx-section" id="packages" aria-labelledby="packages-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Complete, £35</p><h2 id="packages-title">El control de costes funciona mejor<br><span>con todos los módulos conectados.</span></h2><p>Cada paquete hace bien una parte del trabajo y se apoya en la misma base. Añada otro módulo por £10 cuando lo necesite, o elija Complete y téngalos todos conectados.</p></div>
+      <figure class="bx" data-pkg="complete" aria-label="Cómo encajan los paquetes de I-Cost">
+        <div class="bx-tabs" role="group" aria-label="Mostrar un paquete">
+          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>£25</small></button>
+          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>£25</small></button>
+          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="false">Site &amp; Labour <small>£25</small></button>
+          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="true">Complete <small>£35</small></button>
+        </div>
+        <div class="bx-stage">
+          <div class="bx-row">
+            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+£10</span><b>Estimating</b><small>importación de mediciones, presupuesto, oferta al cliente, presupuesto de costes, modelo BIM</small></div>
+            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>las partidas del presupuesto pasan a la lista de compra</span></div>
+            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+£10</span><b>Procurement</b><small>precios de proveedores, pedidos, entregas, facturas</small></div>
+            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>la planificación de obra fija las fechas de pedido</span></div>
+            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+£10</span><b>Site &amp; Labour</b><small>planificación de obra, partes de horas, inspecciones de obra</small></div>
+          </div>
+          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
+          <div class="bx-core"><b>Base de I-Cost, en todos los paquetes</b><small>Proyectos, equipo, documentos, panel y Control comercial: presupuestos de costes, el informe de costes y el margen previsto</small><span class="bx-extra">Complete incluye además Carbono</span></div>
+          <ul class="bx-flows"><li data-link="est-proc">Las partidas del presupuesto pasan a la lista de compra</li><li data-link="proc-site">La planificación de obra fija las fechas de pedido</li><li data-link="core">Todo se suma en un único informe de costes</li></ul>
+        </div>
+        <figcaption class="bx-cap" aria-live="polite">
+          <span data-for="est">Estimating: £25 por usuario completo al mes. Añada Procurement o Site &amp; Labour por £10 cada uno.</span> <span data-for="proc">Procurement: £25 por usuario completo al mes. Añada Estimating o Site &amp; Labour por £10 cada uno.</span> <span data-for="site">Site &amp; Labour: £25 por usuario completo al mes. Añada Estimating o Procurement por £10 cada uno.</span> <span data-for="complete">Complete: todos los módulos conectados, £35 por usuario completo al mes.</span>
+        </figcaption>
+      </figure>
+      <p class="bx-more"><a class="button button-outline" href="/es/pricing/">VER PRECIOS Y LO QUE INCLUYE CADA PAQUETE</a></p>
+    </div></section>
+
     <section class="section faq-section" id="faq" aria-labelledby="faq-title"><div class="shell faq-grid">
       <div class="reveal"><p class="eyebrow">Preguntas</p><h2 id="faq-title">Preguntas sobre control de costes</h2><p>¿Tiene otra duda? <a class="inline-link" href="/es/contact/">Pregúntenos</a>.</p></div>
       <div class="faq"><details><summary>¿Cómo se calcula el coste comprometido?</summary><p>Para cada pedido de compra enviado, el valor del pedido o el de sus facturas, lo que sea mayor, más las horas del personal a sus precios de coste y la mano de obra en obra a las tarifas de los operarios, con las horas aprobadas al lado. Un pedido cerrado solo cuenta lo facturado.</p></details><details><summary>¿Puedo exportar los informes de costes a Excel?</summary><p>Sí. Los informes se descargan en CSV para Excel, y el informe del proyecto también puede personalizarse y descargarse como documento Word o PDF con su logotipo.</p></details><details><summary>¿Se muestran las cifras sin IVA?</summary><p>Sí. El informe de costes del proyecto muestra todos los importes sin IVA.</p></details><details><summary>¿Puedo enviar las facturas de proveedores a mi programa de contabilidad?</summary><p>Sí, a Xero. La conexión en directo con Xero envía las facturas de proveedores a Xero como facturas de compra en borrador con un clic, o a medida que se aprueba cada una, y devuelve la fecha de pago a I-Cost; cuesta £10 al mes para toda su empresa y la activamos cuando nos la pide. O bien exporte gratis un archivo para la importación de facturas de Xero. Otros programas de contabilidad aún no son compatibles.</p></details><details><summary>¿En qué supera I-Cost a una hoja de cálculo de control de costes de obra?</summary><p>Una hoja de cálculo solo sabe lo que alguien ha tecleado en ella. En I-Cost, los pedidos, facturas, entregas y horas en obra actualizan el coste comprometido y el margen previsto en el momento en que se producen, y cada cifra enlaza con los registros que la respaldan.</p></details></div>
