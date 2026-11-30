@@ -1663,6 +1663,10 @@
   "en": "Complete <1>&pound;35</1>",
   "kind": "html"
  },
+ "7342ad2cee56": {
+  "en": "<1>BOQ</1><2>Supplier prices</2><3>Hours</3>",
+  "kind": "html"
+ },
  "f153329d9e11": {
   "en": "<1>+&pound;10</1><2>Estimating</2><3>BOQ import, estimate, client quote, budget, BIM model</3>",
   "kind": "html"
@@ -1697,6 +1701,30 @@
  },
  "1694baada7c8": {
   "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "5a53cdd97706": {
+  "en": "Every package stands on the same core: projects, your team, documents and the cost report.",
+  "kind": "html"
+ },
+ "2d80f0b846c0": {
+  "en": "Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.",
+  "kind": "html"
+ },
+ "a44b049fa76a": {
+  "en": "Procurement: estimate lines become the items to buy, priced by your suppliers.",
+  "kind": "html"
+ },
+ "bc909778b25f": {
+  "en": "Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.",
+  "kind": "html"
+ },
+ "3060975ec44b": {
+  "en": "Complete: all three joined up, for &pound;35 per full user a month.",
+  "kind": "html"
+ },
+ "86929baa6429": {
+  "en": "<1>Pause</1><2>Play the film</2>",
   "kind": "html"
  },
  "a8d8db5485e6": {
@@ -1763,17 +1791,85 @@
   "en": "Import a BOQ: the preview checks the total before anything is saved",
   "kind": "attr"
  },
+ "5bca9fe5095d": {
+  "en": "Fix structure automatically tidies a bill whose levels are muddled",
+  "kind": "html"
+ },
+ "4e321335f492": {
+  "en": "Totals check: the import must add up to the bill&rsquo;s own total",
+  "kind": "html"
+ },
+ "4305198473f9": {
+  "en": "Each row is a main section, a sub section or an item",
+  "kind": "html"
+ },
+ "3e00c402012c": {
+  "en": "Nothing is saved until you press Save to estimate",
+  "kind": "html"
+ },
  "27472365ddd9": {
   "en": "The estimate: cost rate, selling rate and profit on every line",
   "kind": "attr"
+ },
+ "2aebb00012aa": {
+  "en": "A ribbon for import, export, AI prices and more",
+  "kind": "html"
+ },
+ "3ead8255272e": {
+  "en": "A main section, with its total",
+  "kind": "html"
+ },
+ "245d20e96f37": {
+  "en": "A sub section, for example Substructure",
+  "kind": "html"
+ },
+ "be7b4c64c112": {
+  "en": "The selling rate is worked out from your margin",
+  "kind": "html"
+ },
+ "4744d33a223b": {
+  "en": "Open for editing until it is locked as the budget",
+  "kind": "html"
  },
  "b8b99e622c66": {
   "en": "A client quotation with a negotiated discount and its total",
   "kind": "attr"
  },
+ "79c1bcc2a782": {
+  "en": "The client, from the project",
+  "kind": "html"
+ },
+ "b66f288e9954": {
+  "en": "A negotiated discount, as a percentage or an amount",
+  "kind": "html"
+ },
+ "de0ece86bd51": {
+  "en": "The quotation total, worked out as you type",
+  "kind": "html"
+ },
+ "586e65682444": {
+  "en": "How much detail the client sees",
+  "kind": "html"
+ },
  "d51d7d95b665": {
   "en": "The cost report: contract value, cost budget and forecast margin",
   "kind": "attr"
+ },
+ "f698964eeb5f": {
+  "en": "Contract value, cost budget, committed and what is left",
+  "kind": "html"
+ },
+ "01bdcb7a6e88": {
+  "en": "Forecast final cost and forecast margin",
+  "kind": "html"
+ },
+ "0e7b719c6f13": {
+  "en": "Download it as PDF, Word or Excel",
+  "kind": "html"
+ },
+ "c1c1eea0283d": {
+  "en": "<1>Pause</1><2>Play</2>",
+  "kind": "html"
  },
  "3414f9d9b598": {
   "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
@@ -1811,17 +1907,65 @@
   "en": "Ask suppliers for prices for the items you choose",
   "kind": "attr"
  },
+ "77205958816b": {
+  "en": "Pick the items by area, level and package",
+  "kind": "html"
+ },
+ "d0252f902bd2": {
+  "en": "Delivery date and address come from the project",
+  "kind": "html"
+ },
+ "bdb8d3a7e77f": {
+  "en": "Tick the items to price, with drawings attached",
+  "kind": "html"
+ },
  "4ea71ee00746": {
   "en": "Supplier prices side by side, cheapest marked",
   "kind": "attr"
+ },
+ "7861eaf9e7b2": {
+  "en": "Each supplier who replied has a tab",
+  "kind": "html"
+ },
+ "76464ef6013c": {
+  "en": "Their rate and total for every item",
+  "kind": "html"
  },
  "f428f8dd4ac3": {
   "en": "Check a delivery in: what arrived, and what came short",
   "kind": "attr"
  },
+ "c11ce4ad1c16": {
+  "en": "Type what really arrived",
+  "kind": "html"
+ },
+ "b289366d82bb": {
+  "en": "Short, damaged or the wrong item",
+  "kind": "html"
+ },
+ "c55824a60abf": {
+  "en": "A note for the supplier",
+  "kind": "html"
+ },
+ "de8a65e099e3": {
+  "en": "Confirm: any problem goes straight back to the supplier",
+  "kind": "html"
+ },
  "c8ccdc0ca27c": {
   "en": "The Item tracker: every item from request to invoice",
   "kind": "attr"
+ },
+ "756700831672": {
+  "en": "How many items are at each stage",
+  "kind": "html"
+ },
+ "cdaf83788718": {
+  "en": "Show one stage only",
+  "kind": "html"
+ },
+ "1c3bcd99a2c3": {
+  "en": "Each item with its stage and how long it has waited",
+  "kind": "html"
  },
  "d8bc479c6510": {
   "en": "Site &amp; Labour <1>&pound;25 per full user a month</1>",
@@ -1855,13 +1999,57 @@
   "en": "Foreman links: a gang&rsquo;s hours from a phone, no login",
   "kind": "html"
  },
+ "1e2987787b60": {
+  "en": "The foreman&rsquo;s name",
+  "kind": "html"
+ },
+ "884cefc681ce": {
+  "en": "A 4-number PIN, asked once on each phone",
+  "kind": "html"
+ },
+ "81a96e38e1a0": {
+  "en": "How long the link works",
+  "kind": "html"
+ },
+ "1cb00357186c": {
+  "en": "The projects he can send hours to",
+  "kind": "html"
+ },
+ "ff196cbafb08": {
+  "en": "Make the link and send it by WhatsApp",
+  "kind": "html"
+ },
+ "99a2e9ec98a4": {
+  "en": "Stop or replace a link at any time",
+  "kind": "html"
+ },
  "333cd2ac7428": {
   "en": "The safety check on the phone before clocking in",
   "kind": "attr"
  },
+ "8caac0112ae0": {
+  "en": "Safety questions before anyone starts",
+  "kind": "html"
+ },
+ "6d187e56fe88": {
+  "en": "A No tells the supervisor straight away",
+  "kind": "html"
+ },
  "d5bf8daa0088": {
   "en": "The programme dated from the hours, ready to check",
   "kind": "attr"
+ },
+ "cb022890a33c": {
+  "en": "Fill dates from the hours and the gang size",
+  "kind": "html"
+ },
+ "34700d09a73e": {
+  "en": "Check them, then press They look right",
+  "kind": "html"
+ },
+ "fe23e6b55a38": {
+  "en": "Each task with its start, end and progress",
+  "kind": "html"
  },
  "4f30f5fef5ad": {
   "en": "A week of hours, sent for approval",

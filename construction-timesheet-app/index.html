@@ -35,8 +35,8 @@
   <script src="../assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="../assets/css/anim.css?v=20261120e">
   <script src="../assets/js/anim.js?v=20261120e" defer></script>
-  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130a">
-  <script src="../assets/js/blocks.js?v=20261130a" defer></script>
+  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130e">
+  <script src="../assets/js/blocks.js?v=20261130e" defer></script>
 
   <!-- i18n -->
   <link rel="alternate" hreflang="en-GB" href="https://i-cost.co.uk/construction-timesheet-app/">
@@ -101,12 +101,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="../assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Foreman links: a gang&rsquo;s hours from a phone, no login" loading="lazy" decoding="async"><figcaption>Foreman links: a gang&rsquo;s hours from a phone, no login</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/site-phone.webp" width="780" height="1000" alt="The safety check on the phone before clocking in" loading="lazy" decoding="async"><figcaption>The safety check on the phone before clocking in</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/site-programme.webp" width="1100" height="470" alt="The programme dated from the hours, ready to check" loading="lazy" decoding="async"><figcaption>The programme dated from the hours, ready to check</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/../live/timesheet.webp" width="1100" height="607" alt="A week of hours, sent for approval" loading="lazy" decoding="async"><figcaption>A week of hours, sent for approval</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="../assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Foreman links: a gang&rsquo;s hours from a phone, no login" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Foreman links: a gang&rsquo;s hours from a phone, no login</figcaption><ol class="mx-spots"><li data-x="1.7" data-y="32.1">The foreman&rsquo;s name</li><li data-x="48.3" data-y="32.0">A 4-number PIN, asked once on each phone</li><li data-x="71.7" data-y="32.0">How long the link works</li><li data-x="1.7" data-y="46.2">The projects he can send hours to</li><li data-x="1.7" data-y="53.7">Make the link and send it by WhatsApp</li><li data-x="64.6" data-y="77.5">Stop or replace a link at any time</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/site-phone-2.webp" width="780" height="602" alt="The safety check on the phone before clocking in" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The safety check on the phone before clocking in</figcaption><ol class="mx-spots"><li data-x="5.5" data-y="31.7">Safety questions before anyone starts</li><li data-x="94.9" data-y="43.9">A No tells the supervisor straight away</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/site-programme.webp" width="1100" height="470" alt="The programme dated from the hours, ready to check" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The programme dated from the hours, ready to check</figcaption><ol class="mx-spots"><li data-x="3.1" data-y="17.4">Fill dates from the hours and the gang size</li><li data-x="70.7" data-y="32.1">Check them, then press They look right</li><li data-x="1.7" data-y="58.3">Each task with its start, end and progress</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/../live/timesheet.webp" width="1100" height="607" alt="A week of hours, sent for approval" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>A week of hours, sent for approval</figcaption></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pause</span><span class="mx-pause-r">Play</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div></div>
             <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
           </div>
         </div>
@@ -115,7 +115,7 @@
 
     <section class="section dark bx-section" id="packages" aria-labelledby="packages-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Site &amp; Labour, from &pound;25</p><h2 id="packages-title">Site &amp; Labour on its own,<br><span>or joined to the rest.</span></h2><p>Each package does one part of the job well and stands on the same core. Add another module for &pound;10 when you need it, or take Complete and have them all joined up.</p></div>
-      <figure class="bx" data-pkg="site" aria-label="How the I-Cost packages fit together">
+      <figure class="bx" data-pkg="site" aria-label="How the I-Cost packages fit together" data-film="once">
         <div class="bx-tabs" role="group" aria-label="Show a package">
           <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>&pound;25</small></button>
           <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>&pound;25</small></button>
@@ -123,6 +123,7 @@
           <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="false">Complete <small>&pound;35</small></button>
         </div>
         <div class="bx-stage">
+          <span class="bx-fly" data-for="est" aria-hidden="true">BOQ</span><span class="bx-fly" data-for="proc" aria-hidden="true">Supplier prices</span><span class="bx-fly" data-for="site" aria-hidden="true">Hours</span>
           <div class="bx-row">
             <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+&pound;10</span><b>Estimating</b><small>BOQ import, estimate, client quote, budget, BIM model</small></div>
             <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>estimate lines become items to buy</span></div>
@@ -134,6 +135,9 @@
           <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><span class="bx-extra">Complete also has Carbon</span></div>
           <ul class="bx-flows"><li data-link="est-proc">Estimate lines become the items to buy</li><li data-link="proc-site">The programme sets the order-by dates</li><li data-link="core">Everything adds up in one cost report</li></ul>
         </div>
+        <p class="bx-sub" aria-live="polite"></p>
+        <ol class="bx-script" hidden><li>Every package stands on the same core: projects, your team, documents and the cost report.</li><li>Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.</li><li>Procurement: estimate lines become the items to buy, priced by your suppliers.</li><li>Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.</li><li>Complete: all three joined up, for &pound;35 per full user a month.</li></ol>
+        <div class="bx-film"><button type="button" class="bx-play" aria-pressed="false"><span class="bx-play-p">Pause</span><span class="bx-play-r">Play the film</span></button><div class="bx-prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
         <figcaption class="bx-cap" aria-live="polite">
           <span data-for="est">Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</span>
           <span data-for="proc">Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</span>

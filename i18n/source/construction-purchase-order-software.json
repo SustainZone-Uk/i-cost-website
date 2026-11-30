@@ -387,17 +387,69 @@
   "en": "Ask suppliers for prices for the items you choose",
   "kind": "attr"
  },
+ "77205958816b": {
+  "en": "Pick the items by area, level and package",
+  "kind": "html"
+ },
+ "d0252f902bd2": {
+  "en": "Delivery date and address come from the project",
+  "kind": "html"
+ },
+ "bdb8d3a7e77f": {
+  "en": "Tick the items to price, with drawings attached",
+  "kind": "html"
+ },
  "4ea71ee00746": {
   "en": "Supplier prices side by side, cheapest marked",
   "kind": "attr"
+ },
+ "7861eaf9e7b2": {
+  "en": "Each supplier who replied has a tab",
+  "kind": "html"
+ },
+ "76464ef6013c": {
+  "en": "Their rate and total for every item",
+  "kind": "html"
  },
  "f428f8dd4ac3": {
   "en": "Check a delivery in: what arrived, and what came short",
   "kind": "attr"
  },
+ "c11ce4ad1c16": {
+  "en": "Type what really arrived",
+  "kind": "html"
+ },
+ "b289366d82bb": {
+  "en": "Short, damaged or the wrong item",
+  "kind": "html"
+ },
+ "c55824a60abf": {
+  "en": "A note for the supplier",
+  "kind": "html"
+ },
+ "de8a65e099e3": {
+  "en": "Confirm: any problem goes straight back to the supplier",
+  "kind": "html"
+ },
  "c8ccdc0ca27c": {
   "en": "The Item tracker: every item from request to invoice",
   "kind": "attr"
+ },
+ "756700831672": {
+  "en": "How many items are at each stage",
+  "kind": "html"
+ },
+ "cdaf83788718": {
+  "en": "Show one stage only",
+  "kind": "html"
+ },
+ "1c3bcd99a2c3": {
+  "en": "Each item with its stage and how long it has waited",
+  "kind": "html"
+ },
+ "c1c1eea0283d": {
+  "en": "<1>Pause</1><2>Play</2>",
+  "kind": "html"
  },
  "3414f9d9b598": {
   "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
@@ -429,6 +481,10 @@
  },
  "1b6101d560db": {
   "en": "Complete <1>&pound;35</1>",
+  "kind": "html"
+ },
+ "7342ad2cee56": {
+  "en": "<1>BOQ</1><2>Supplier prices</2><3>Hours</3>",
   "kind": "html"
  },
  "f153329d9e11": {
@@ -465,6 +521,30 @@
  },
  "1694baada7c8": {
   "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "5a53cdd97706": {
+  "en": "Every package stands on the same core: projects, your team, documents and the cost report.",
+  "kind": "html"
+ },
+ "2d80f0b846c0": {
+  "en": "Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.",
+  "kind": "html"
+ },
+ "a44b049fa76a": {
+  "en": "Procurement: estimate lines become the items to buy, priced by your suppliers.",
+  "kind": "html"
+ },
+ "bc909778b25f": {
+  "en": "Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.",
+  "kind": "html"
+ },
+ "3060975ec44b": {
+  "en": "Complete: all three joined up, for &pound;35 per full user a month.",
+  "kind": "html"
+ },
+ "86929baa6429": {
+  "en": "<1>Pause</1><2>Play the film</2>",
   "kind": "html"
  },
  "a8d8db5485e6": {

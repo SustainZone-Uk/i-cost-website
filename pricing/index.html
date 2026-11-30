@@ -51,8 +51,8 @@
   <script src="../assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="../assets/css/anim.css?v=20261120f">
   <script src="../assets/js/anim.js?v=20261120e" defer></script>
-  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130a">
-  <script src="../assets/js/blocks.js?v=20261130a" defer></script>
+  <link rel="stylesheet" href="../assets/css/blocks.css?v=20261130e">
+  <script src="../assets/js/blocks.js?v=20261130e" defer></script>
 <!-- Look v2 -->
 
   <!-- i18n -->
@@ -78,37 +78,11 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="page-hero" aria-labelledby="page-title"><div class="shell">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Pricing</span></nav><div class="hero-split hero-split-live bx-hero"><div>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Pricing</span></nav><div class="hero-split hero-split-live"><div>
       <p class="eyebrow">I-Cost pricing</p>
       <h1 id="page-title">Pick your package.<span>Or have it all.</span></h1>
       <p class="hero-lead">Start with the part of the job you run: Estimating, Procurement or Site &amp; Labour, from &pound;25 per user a month. Add another module for &pound;10 when you need it, or take Complete, everything in one, for &pound;35. People who only look and approve, and your suppliers, are free.</p></div>
-      <figure class="bx" id="bx" data-pkg="complete" data-tour="1" aria-labelledby="bx-title">
-        <p class="bx-title" id="bx-title">How the packages fit together</p>
-        <div class="bx-tabs" role="group" aria-label="Show a package">
-          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>&pound;25</small></button>
-          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>&pound;25</small></button>
-          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="false">Site &amp; Labour <small>&pound;25</small></button>
-          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="true">Complete <small>&pound;35</small></button>
-        </div>
-        <div class="bx-stage">
-          <div class="bx-row">
-            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+&pound;10</span><b>Estimating</b><small>BOQ import, estimate, client quote, budget, BIM model</small></div>
-            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>estimate lines become items to buy</span></div>
-            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+&pound;10</span><b>Procurement</b><small>supplier prices, orders, deliveries, invoices</small></div>
-            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>the programme sets order-by dates</span></div>
-            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+&pound;10</span><b>Site &amp; Labour</b><small>programme, timesheets, site checks</small></div>
-          </div>
-          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
-          <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><span class="bx-extra">Complete also has Carbon</span></div>
-          <ul class="bx-flows"><li data-link="est-proc">Estimate lines become the items to buy</li><li data-link="proc-site">The programme sets the order-by dates</li><li data-link="core">Everything adds up in one cost report</li></ul>
-        </div>
-        <figcaption class="bx-cap" aria-live="polite">
-          <span data-for="est">Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</span>
-          <span data-for="proc">Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</span>
-          <span data-for="site">Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</span>
-          <span data-for="complete">Complete: every module joined up, &pound;35 per full user a month.</span>
-        </figcaption>
-      </figure></div>
+<figure class="ls ls-hero" data-ls="estimate"><div class="ls-frame"><div class="ls-bar" aria-hidden="true"><i></i><i></i><i></i><span>I-Cost &middot; Estimate</span><b>Live</b></div><div class="ls-shot"><img src="../assets/images/live/estimate.webp" width="1100" height="648" alt="An I-Cost estimate with cost rate, selling rate, profit and total on every line" decoding="async" fetchpriority="high"></div></div><figcaption class="product-caption">Real I-Cost screen &middot; Demonstration project data</figcaption></figure></div>
       <div class="plans four">
         <article class="price-card" aria-labelledby="plan-est">
           <p class="eyebrow">Estimating</p>
@@ -147,6 +121,40 @@
       </ul>
     </div></section>
 
+    <section class="section dark bx-section" id="packages" aria-labelledby="film-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">How it fits together</p><h2 id="film-title">Three packages,<br><span>one I-Cost.</span></h2><p>Watch how each package builds on the same core, and what joins them up. Press a package to see it on its own.</p></div>
+      <figure class="bx" id="bx" data-pkg="complete" data-tour="1" aria-labelledby="film-title" data-film="loop">
+                <div class="bx-tabs" role="group" aria-label="Show a package">
+          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>&pound;25</small></button>
+          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>&pound;25</small></button>
+          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="false">Site &amp; Labour <small>&pound;25</small></button>
+          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="true">Complete <small>&pound;35</small></button>
+        </div>
+        <div class="bx-stage">
+          <span class="bx-fly" data-for="est" aria-hidden="true">BOQ</span><span class="bx-fly" data-for="proc" aria-hidden="true">Supplier prices</span><span class="bx-fly" data-for="site" aria-hidden="true">Hours</span>
+          <div class="bx-row">
+            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+&pound;10</span><b>Estimating</b><small>BOQ import, estimate, client quote, budget, BIM model</small></div>
+            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>estimate lines become items to buy</span></div>
+            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+&pound;10</span><b>Procurement</b><small>supplier prices, orders, deliveries, invoices</small></div>
+            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>the programme sets order-by dates</span></div>
+            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+&pound;10</span><b>Site &amp; Labour</b><small>programme, timesheets, site checks</small></div>
+          </div>
+          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
+          <div class="bx-core"><b>I-Cost core, in every package</b><small>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</small><span class="bx-extra">Complete also has Carbon</span></div>
+          <ul class="bx-flows"><li data-link="est-proc">Estimate lines become the items to buy</li><li data-link="proc-site">The programme sets the order-by dates</li><li data-link="core">Everything adds up in one cost report</li></ul>
+        </div>
+        <p class="bx-sub" aria-live="polite"></p>
+        <ol class="bx-script" hidden><li>Every package stands on the same core: projects, your team, documents and the cost report.</li><li>Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.</li><li>Procurement: estimate lines become the items to buy, priced by your suppliers.</li><li>Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.</li><li>Complete: all three joined up, for &pound;35 per full user a month.</li></ol>
+        <div class="bx-film"><button type="button" class="bx-play" aria-pressed="false"><span class="bx-play-p">Pause</span><span class="bx-play-r">Play the film</span></button><div class="bx-prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <figcaption class="bx-cap" aria-live="polite">
+          <span data-for="est">Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</span>
+          <span data-for="proc">Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</span>
+          <span data-for="site">Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</span>
+          <span data-for="complete">Complete: every module joined up, &pound;35 per full user a month.</span>
+        </figcaption>
+      </figure>
+    </div></section>
+
     <section class="section light white mx-section" id="inside" aria-labelledby="inside-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Inside each package</p><h2 id="inside-title">See what you get<br><span>before you choose.</span></h2><p>What each package does, step by step, with the real screens.</p></div>
       <div class="mx-tabs" role="group" aria-label="Show a package"><button type="button" class="mx-tab" data-panel="est" aria-pressed="true">Estimating</button><button type="button" class="mx-tab" data-panel="proc" aria-pressed="false">Procurement</button><button type="button" class="mx-tab" data-panel="site" aria-pressed="false">Site &amp; Labour</button></div>
@@ -159,12 +167,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="../assets/images/modules/est-import.webp" width="1100" height="849" alt="Import a BOQ: the preview checks the total before anything is saved" loading="lazy" decoding="async"><figcaption>Import a BOQ: the preview checks the total before anything is saved</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/est-estimate.webp" width="1100" height="849" alt="The estimate: cost rate, selling rate and profit on every line" loading="lazy" decoding="async"><figcaption>The estimate: cost rate, selling rate and profit on every line</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/est-quote.webp" width="1100" height="849" alt="A client quotation with a negotiated discount and its total" loading="lazy" decoding="async"><figcaption>A client quotation with a negotiated discount and its total</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/est-report.webp" width="1100" height="849" alt="The cost report: contract value, cost budget and forecast margin" loading="lazy" decoding="async"><figcaption>The cost report: contract value, cost budget and forecast margin</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="../assets/images/modules/est-import.webp" width="1100" height="849" alt="Import a BOQ: the preview checks the total before anything is saved" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Import a BOQ: the preview checks the total before anything is saved</figcaption><ol class="mx-spots"><li data-x="46.7" data-y="13.2">Fix structure automatically tidies a bill whose levels are muddled</li><li data-x="66.6" data-y="25.3">Totals check: the import must add up to the bill&rsquo;s own total</li><li data-x="13.4" data-y="33.3">Each row is a main section, a sub section or an item</li><li data-x="29.2" data-y="96.0">Nothing is saved until you press Save to estimate</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/est-estimate.webp" width="1100" height="849" alt="The estimate: cost rate, selling rate and profit on every line" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The estimate: cost rate, selling rate and profit on every line</figcaption><ol class="mx-spots"><li data-x="1.4" data-y="21.7">A ribbon for import, export, AI prices and more</li><li data-x="2.3" data-y="41.7">A main section, with its total</li><li data-x="2.3" data-y="50.6">A sub section, for example Substructure</li><li data-x="64.2" data-y="50.5">The selling rate is worked out from your margin</li><li data-x="49.0" data-y="93.5">Open for editing until it is locked as the budget</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/est-quote.webp" width="1100" height="849" alt="A client quotation with a negotiated discount and its total" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>A client quotation with a negotiated discount and its total</figcaption><ol class="mx-spots"><li data-x="2.9" data-y="12.3">The client, from the project</li><li data-x="2.9" data-y="21.9">A negotiated discount, as a percentage or an amount</li><li data-x="4.0" data-y="44.5">The quotation total, worked out as you type</li><li data-x="2.9" data-y="54.5">How much detail the client sees</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/est-report.webp" width="1100" height="849" alt="The cost report: contract value, cost budget and forecast margin" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The cost report: contract value, cost budget and forecast margin</figcaption><ol class="mx-spots"><li data-x="2.7" data-y="33.3">Contract value, cost budget, committed and what is left</li><li data-x="4.2" data-y="60.3">Forecast final cost and forecast margin</li><li data-x="49.0" data-y="17.8">Download it as PDF, Word or Excel</li></ol></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pause</span><span class="mx-pause-r">Play</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div></div>
             <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
           </div>
         </div>
@@ -176,12 +184,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="../assets/images/modules/proc-rfq.webp" width="1100" height="849" alt="Ask suppliers for prices for the items you choose" loading="lazy" decoding="async"><figcaption>Ask suppliers for prices for the items you choose</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/proc-compare.webp" width="1100" height="849" alt="Supplier prices side by side, cheapest marked" loading="lazy" decoding="async"><figcaption>Supplier prices side by side, cheapest marked</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/proc-delivery.webp" width="1100" height="849" alt="Check a delivery in: what arrived, and what came short" loading="lazy" decoding="async"><figcaption>Check a delivery in: what arrived, and what came short</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/proc-tracker.webp" width="1100" height="691" alt="The Item tracker: every item from request to invoice" loading="lazy" decoding="async"><figcaption>The Item tracker: every item from request to invoice</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="../assets/images/modules/proc-rfq.webp" width="1100" height="849" alt="Ask suppliers for prices for the items you choose" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Ask suppliers for prices for the items you choose</figcaption><ol class="mx-spots"><li data-x="2.1" data-y="28.6">Pick the items by area, level and package</li><li data-x="2.1" data-y="50.4">Delivery date and address come from the project</li><li data-x="3.0" data-y="72.1">Tick the items to price, with drawings attached</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/proc-compare.webp" width="1100" height="849" alt="Supplier prices side by side, cheapest marked" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Supplier prices side by side, cheapest marked</figcaption><ol class="mx-spots"><li data-x="0.8" data-y="23.4">Each supplier who replied has a tab</li><li data-x="2.9" data-y="52.2">Their rate and total for every item</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/proc-delivery.webp" width="1100" height="849" alt="Check a delivery in: what arrived, and what came short" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Check a delivery in: what arrived, and what came short</figcaption><ol class="mx-spots"><li data-x="66.5" data-y="41.2">Type what really arrived</li><li data-x="90.5" data-y="41.3">Short, damaged or the wrong item</li><li data-x="16.1" data-y="54.8">A note for the supplier</li><li data-x="94.1" data-y="54.9">Confirm: any problem goes straight back to the supplier</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/proc-tracker.webp" width="1100" height="691" alt="The Item tracker: every item from request to invoice" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The Item tracker: every item from request to invoice</figcaption><ol class="mx-spots"><li data-x="1.4" data-y="23.3">How many items are at each stage</li><li data-x="57.2" data-y="33.0">Show one stage only</li><li data-x="1.4" data-y="56.9">Each item with its stage and how long it has waited</li></ol></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pause</span><span class="mx-pause-r">Play</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div></div>
             <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
           </div>
         </div>
@@ -193,12 +201,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="../assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Foreman links: a gang&rsquo;s hours from a phone, no login" loading="lazy" decoding="async"><figcaption>Foreman links: a gang&rsquo;s hours from a phone, no login</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/site-phone.webp" width="780" height="1000" alt="The safety check on the phone before clocking in" loading="lazy" decoding="async"><figcaption>The safety check on the phone before clocking in</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/site-programme.webp" width="1100" height="470" alt="The programme dated from the hours, ready to check" loading="lazy" decoding="async"><figcaption>The programme dated from the hours, ready to check</figcaption></figure>
-              <figure class="mx-slide"><img src="../assets/images/modules/../live/timesheet.webp" width="1100" height="607" alt="A week of hours, sent for approval" loading="lazy" decoding="async"><figcaption>A week of hours, sent for approval</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="../assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Foreman links: a gang&rsquo;s hours from a phone, no login" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Foreman links: a gang&rsquo;s hours from a phone, no login</figcaption><ol class="mx-spots"><li data-x="1.7" data-y="32.1">The foreman&rsquo;s name</li><li data-x="48.3" data-y="32.0">A 4-number PIN, asked once on each phone</li><li data-x="71.7" data-y="32.0">How long the link works</li><li data-x="1.7" data-y="46.2">The projects he can send hours to</li><li data-x="1.7" data-y="53.7">Make the link and send it by WhatsApp</li><li data-x="64.6" data-y="77.5">Stop or replace a link at any time</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/site-phone-2.webp" width="780" height="602" alt="The safety check on the phone before clocking in" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The safety check on the phone before clocking in</figcaption><ol class="mx-spots"><li data-x="5.5" data-y="31.7">Safety questions before anyone starts</li><li data-x="94.9" data-y="43.9">A No tells the supervisor straight away</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/site-programme.webp" width="1100" height="470" alt="The programme dated from the hours, ready to check" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>The programme dated from the hours, ready to check</figcaption><ol class="mx-spots"><li data-x="3.1" data-y="17.4">Fill dates from the hours and the gang size</li><li data-x="70.7" data-y="32.1">Check them, then press They look right</li><li data-x="1.7" data-y="58.3">Each task with its start, end and progress</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="../assets/images/modules/../live/timesheet.webp" width="1100" height="607" alt="A week of hours, sent for approval" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>A week of hours, sent for approval</figcaption></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pause</span><span class="mx-pause-r">Play</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Screen 1"></button><button type="button" class="mx-dot" aria-label="Screen 2"></button><button type="button" class="mx-dot" aria-label="Screen 3"></button><button type="button" class="mx-dot" aria-label="Screen 4"></button></div></div>
             <p class="mx-note">Real I-Cost screens from the user guide &middot; demonstration project data</p>
           </div>
         </div>
@@ -243,6 +251,33 @@
         <p class="what-changes">The UK's top 100 contractors average a 2.4% pre-tax margin, so one wrong price or one unchecked order can cost more than a year of I-Cost for the whole team. Work out what protecting even 1% of your turnover would be worth.</p>
         <a class="button button-outline" href="../benefits/#calculator">TRY THE CALCULATOR</a></div>
       <figure class="ls" data-ls="costreport"><div class="ls-frame"><div class="ls-bar" aria-hidden="true"><i></i><i></i><i></i><span>I-Cost &middot; Project cost report</span><b>Live</b></div><div class="ls-shot"><img src="../assets/images/live/cost-report-2.webp" width="1100" height="706" alt="I-Cost project cost report: contract value, cost budget, committed so far, budget remaining and the 3D model" loading="lazy" decoding="async"></div></div><figcaption class="product-caption">Real I-Cost screen &middot; Demonstration project data</figcaption></figure>
+    </div></section>
+
+    <section class="section video-section light white" id="video" aria-labelledby="video-title"><div class="shell video-grid">
+      <div class="section-heading reveal"><p class="eyebrow">See it working</p><h2 id="video-title">I-Cost in two minutes</h2><p>A client BOQ becomes a priced estimate, supplier quotes, purchase orders and a live cost report, in one place.</p><p class="video-note">Plays from YouTube when you press play. Nothing loads from YouTube before that.</p></div>
+      <figure class="video-figure">
+        <div class="product-frame"><div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>I-Cost / Product tour</span></div>
+          <div class="video-embed" data-video="wxgHpW9wiaE">
+            <img src="../assets/images/video-thumb-icost-640.webp" srcset="../assets/images/video-thumb-icost-640.webp 640w, ../assets/images/video-thumb-icost-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 700px" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <button class="video-play" type="button" aria-label="Play the two-minute I-Cost product video"><span aria-hidden="true">&#9654;</span> Play video (2:00)</button>
+          </div>
+        </div>
+        <figcaption class="product-caption"><a class="inline-link" href="https://www.youtube.com/watch?v=wxgHpW9wiaE" rel="noopener noreferrer" target="_blank">Watch on YouTube</a></figcaption>
+      </figure>
+      <script>
+        (() => {
+          const box = document.querySelector('.video-embed');
+          box.querySelector('.video-play').addEventListener('click', () => {
+            const f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.video + '?autoplay=1&rel=0';
+            f.title = 'I-Cost product video';
+            f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            f.allowFullscreen = true;
+            box.replaceChildren(f);
+            f.focus();
+          });
+        })();
+      </script>
     </div></section>
 
     <section class="section faq-section" id="faq" aria-labelledby="faq-title"><div class="shell faq-grid">

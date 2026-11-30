@@ -176,8 +176,8 @@
   <script src="/assets/js/homepage.js?v=df9e458f0c" defer></script>
   <link rel="stylesheet" href="/assets/css/anim.css?v=20261120f">
   <script src="/assets/js/anim.js?v=20261120e" defer></script>
-  <link rel="stylesheet" href="/assets/css/blocks.css?v=20261130a">
-  <script src="/assets/js/blocks.js?v=20261130a" defer></script>
+  <link rel="stylesheet" href="/assets/css/blocks.css?v=20261130e">
+  <script src="/assets/js/blocks.js?v=20261130e" defer></script>
 <!-- Look v2 -->
 
   <!-- i18n -->
@@ -203,34 +203,11 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="page-hero" aria-labelledby="page-title"><div class="shell">
-      <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/es/">Inicio</a><span aria-hidden="true">/</span><span>Precios</span></nav><div class="hero-split hero-split-live bx-hero"><div>
+      <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/es/">Inicio</a><span aria-hidden="true">/</span><span>Precios</span></nav><div class="hero-split hero-split-live"><div>
       <p class="eyebrow">Precios de I-Cost</p>
       <h1 id="page-title">Elija su paquete.<span>O lléveselo todo.</span></h1>
       <p class="hero-lead">Empiece por la parte del trabajo que usted lleva: Estimating, Procurement o Site &amp; Labour, desde £25 por usuario al mes. Añada otro módulo por £10 cuando lo necesite, o elija Complete, todo en uno, por £35. Quienes solo consultan y aprueban, y sus proveedores, no pagan.</p></div>
-      <figure class="bx" id="bx" data-pkg="complete" data-tour="1" aria-labelledby="bx-title">
-        <p class="bx-title" id="bx-title">Cómo encajan los paquetes</p>
-        <div class="bx-tabs" role="group" aria-label="Mostrar un paquete">
-          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>£25</small></button>
-          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>£25</small></button>
-          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="false">Site &amp; Labour <small>£25</small></button>
-          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="true">Complete <small>£35</small></button>
-        </div>
-        <div class="bx-stage">
-          <div class="bx-row">
-            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+£10</span><b>Estimating</b><small>importación de mediciones, presupuesto, oferta al cliente, presupuesto de costes, modelo BIM</small></div>
-            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>las partidas del presupuesto pasan a la lista de compra</span></div>
-            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+£10</span><b>Procurement</b><small>precios de proveedores, pedidos, entregas, facturas</small></div>
-            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>la planificación de obra fija las fechas de pedido</span></div>
-            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+£10</span><b>Site &amp; Labour</b><small>planificación de obra, partes de horas, inspecciones de obra</small></div>
-          </div>
-          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
-          <div class="bx-core"><b>Base de I-Cost, en todos los paquetes</b><small>Proyectos, equipo, documentos, panel y Control comercial: presupuestos de costes, el informe de costes y el margen previsto</small><span class="bx-extra">Complete incluye además Carbono</span></div>
-          <ul class="bx-flows"><li data-link="est-proc">Las partidas del presupuesto pasan a la lista de compra</li><li data-link="proc-site">La planificación de obra fija las fechas de pedido</li><li data-link="core">Todo se suma en un único informe de costes</li></ul>
-        </div>
-        <figcaption class="bx-cap" aria-live="polite">
-          <span data-for="est">Estimating: £25 por usuario completo al mes. Añada Procurement o Site &amp; Labour por £10 cada uno.</span> <span data-for="proc">Procurement: £25 por usuario completo al mes. Añada Estimating o Site &amp; Labour por £10 cada uno.</span> <span data-for="site">Site &amp; Labour: £25 por usuario completo al mes. Añada Estimating o Procurement por £10 cada uno.</span> <span data-for="complete">Complete: todos los módulos conectados, £35 por usuario completo al mes.</span>
-        </figcaption>
-      </figure></div>
+<figure class="ls ls-hero" data-ls="estimate"><div class="ls-frame"><div class="ls-bar" aria-hidden="true"><i></i><i></i><i></i><span>I-Cost &middot; Presupuesto</span><b>En directo</b></div><div class="ls-shot"><img src="/assets/images/live/estimate.webp" width="1100" height="648" alt="Un presupuesto de I-Cost con precio de coste, precio de venta, beneficio y total en cada línea" decoding="async" fetchpriority="high"></div></div><figcaption class="product-caption">Pantalla real de I-Cost &middot; Datos de un proyecto de demostración</figcaption></figure></div>
       <div class="plans four">
         <article class="price-card" aria-labelledby="plan-est">
           <p class="eyebrow">Estimating</p>
@@ -269,6 +246,37 @@
       </ul>
     </div></section>
 
+    <section class="section dark bx-section" id="packages" aria-labelledby="film-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Cómo encaja todo</p><h2 id="film-title">Tres paquetes,<br><span>un solo I-Cost.</span></h2><p>Vea cómo cada paquete se apoya en la misma base y qué los conecta. Pulse un paquete para verlo por separado.</p></div>
+      <figure class="bx" id="bx" data-pkg="complete" data-tour="1" aria-labelledby="film-title" data-film="loop">
+                <div class="bx-tabs" role="group" aria-label="Mostrar un paquete">
+          <button type="button" class="bx-tab" data-pkg="est" aria-pressed="false">Estimating <small>£25</small></button>
+          <button type="button" class="bx-tab" data-pkg="proc" aria-pressed="false">Procurement <small>£25</small></button>
+          <button type="button" class="bx-tab" data-pkg="site" aria-pressed="false">Site &amp; Labour <small>£25</small></button>
+          <button type="button" class="bx-tab is-all" data-pkg="complete" aria-pressed="true">Complete <small>£35</small></button>
+        </div>
+        <div class="bx-stage">
+          <span class="bx-fly" data-for="est" aria-hidden="true">BOQ</span><span class="bx-fly" data-for="proc" aria-hidden="true">Precios de proveedores</span><span class="bx-fly" data-for="site" aria-hidden="true">Horas</span>
+          <div class="bx-row">
+            <div class="bx-block bx-est" data-mod="est"><span class="bx-plus">+£10</span><b>Estimating</b><small>importación de mediciones, presupuesto, oferta al cliente, presupuesto de costes, modelo BIM</small></div>
+            <div class="bx-link" data-link="est-proc"><i aria-hidden="true"></i><span>las partidas del presupuesto pasan a la lista de compra</span></div>
+            <div class="bx-block bx-proc" data-mod="proc"><span class="bx-plus">+£10</span><b>Procurement</b><small>precios de proveedores, pedidos, entregas, facturas</small></div>
+            <div class="bx-link" data-link="proc-site"><i aria-hidden="true"></i><span>la planificación de obra fija las fechas de pedido</span></div>
+            <div class="bx-block bx-site" data-mod="site"><span class="bx-plus">+£10</span><b>Site &amp; Labour</b><small>planificación de obra, partes de horas, inspecciones de obra</small></div>
+          </div>
+          <div class="bx-drops" aria-hidden="true"><i data-mod="est"></i><i data-mod="proc"></i><i data-mod="site"></i></div>
+          <div class="bx-core"><b>Base de I-Cost, en todos los paquetes</b><small>Proyectos, equipo, documentos, panel y Control comercial: presupuestos de costes, el informe de costes y el margen previsto</small><span class="bx-extra">Complete incluye además Carbono</span></div>
+          <ul class="bx-flows"><li data-link="est-proc">Las partidas del presupuesto pasan a la lista de compra</li><li data-link="proc-site">La planificación de obra fija las fechas de pedido</li><li data-link="core">Todo se suma en un único informe de costes</li></ul>
+        </div>
+        <p class="bx-sub" aria-live="polite"></p>
+        <ol class="bx-script" hidden><li>Todos los paquetes se apoyan en la misma base: proyectos, su equipo, documentos y el informe de costes.</li><li>Estimating: las mediciones del cliente se convierten en un presupuesto valorado y una oferta.</li><li>Procurement: las partidas del presupuesto pasan a la lista de compra, con precios de sus proveedores.</li><li>Site &amp; Labour: tareas, horas y la planificación de obra, que fija las fechas de pedido.</li><li>Complete: los tres conectados, por £35 por usuario completo al mes.</li></ol>
+        <div class="bx-film"><button type="button" class="bx-play" aria-pressed="false"><span class="bx-play-p">Pausa</span><span class="bx-play-r">Reproducir la película</span></button><div class="bx-prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <figcaption class="bx-cap" aria-live="polite">
+          <span data-for="est">Estimating: £25 por usuario completo al mes. Añada Procurement o Site &amp; Labour por £10 cada uno.</span> <span data-for="proc">Procurement: £25 por usuario completo al mes. Añada Estimating o Site &amp; Labour por £10 cada uno.</span> <span data-for="site">Site &amp; Labour: £25 por usuario completo al mes. Añada Estimating o Procurement por £10 cada uno.</span> <span data-for="complete">Complete: todos los módulos conectados, £35 por usuario completo al mes.</span>
+        </figcaption>
+      </figure>
+    </div></section>
+
     <section class="section light white mx-section" id="inside" aria-labelledby="inside-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Dentro de cada paquete</p><h2 id="inside-title">Vea lo que obtiene<br><span>antes de elegir.</span></h2><p>Lo que hace cada paquete, paso a paso, con las pantallas reales.</p></div>
       <div class="mx-tabs" role="group" aria-label="Mostrar un paquete"><button type="button" class="mx-tab" data-panel="est" aria-pressed="true">Estimating</button><button type="button" class="mx-tab" data-panel="proc" aria-pressed="false">Procurement</button><button type="button" class="mx-tab" data-panel="site" aria-pressed="false">Site &amp; Labour</button></div>
@@ -281,12 +289,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="/assets/images/modules/est-import.webp" width="1100" height="849" alt="Importar mediciones: la vista previa comprueba el total antes de guardar nada" loading="lazy" decoding="async"><figcaption>Importar mediciones: la vista previa comprueba el total antes de guardar nada</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/est-estimate.webp" width="1100" height="849" alt="El presupuesto: precio de coste, precio de venta y beneficio en cada partida" loading="lazy" decoding="async"><figcaption>El presupuesto: precio de coste, precio de venta y beneficio en cada partida</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/est-quote.webp" width="1100" height="849" alt="Una oferta al cliente con un descuento negociado y su total" loading="lazy" decoding="async"><figcaption>Una oferta al cliente con un descuento negociado y su total</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/est-report.webp" width="1100" height="849" alt="El informe de costes: valor del contrato, presupuesto de costes y margen previsto" loading="lazy" decoding="async"><figcaption>El informe de costes: valor del contrato, presupuesto de costes y margen previsto</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="/assets/images/modules/est-import.webp" width="1100" height="849" alt="Importar mediciones: la vista previa comprueba el total antes de guardar nada" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Importar mediciones: la vista previa comprueba el total antes de guardar nada</figcaption><ol class="mx-spots"><li data-x="46.7" data-y="13.2">"Fix structure" ordena automáticamente unas mediciones con los niveles desordenados</li><li data-x="66.6" data-y="25.3">Comprobación de totales: la importación debe cuadrar con el total de las propias mediciones</li><li data-x="13.4" data-y="33.3">Cada fila es un capítulo, un subcapítulo o una partida</li><li data-x="29.2" data-y="96.0">No se guarda nada hasta que pulse "Save to estimate"</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/est-estimate.webp" width="1100" height="849" alt="El presupuesto: precio de coste, precio de venta y beneficio en cada partida" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>El presupuesto: precio de coste, precio de venta y beneficio en cada partida</figcaption><ol class="mx-spots"><li data-x="1.4" data-y="21.7">Una cinta de opciones para importar, exportar, precios con AI y más</li><li data-x="2.3" data-y="41.7">Un capítulo, con su total</li><li data-x="2.3" data-y="50.6">Un subcapítulo, por ejemplo Cimentación</li><li data-x="64.2" data-y="50.5">El precio de venta se calcula a partir de su margen</li><li data-x="49.0" data-y="93.5">Editable hasta que se fija como presupuesto de costes</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/est-quote.webp" width="1100" height="849" alt="Una oferta al cliente con un descuento negociado y su total" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Una oferta al cliente con un descuento negociado y su total</figcaption><ol class="mx-spots"><li data-x="2.9" data-y="12.3">El cliente, tomado del proyecto</li><li data-x="2.9" data-y="21.9">Un descuento negociado, como porcentaje o como importe</li><li data-x="4.0" data-y="44.5">El total de la oferta, calculado mientras escribe</li><li data-x="2.9" data-y="54.5">Cuánto detalle ve el cliente</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/est-report.webp" width="1100" height="849" alt="El informe de costes: valor del contrato, presupuesto de costes y margen previsto" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>El informe de costes: valor del contrato, presupuesto de costes y margen previsto</figcaption><ol class="mx-spots"><li data-x="2.7" data-y="33.3">Valor del contrato, presupuesto de costes, coste comprometido y lo que queda</li><li data-x="4.2" data-y="60.3">Coste final previsto y margen previsto</li><li data-x="49.0" data-y="17.8">Descárguelo en PDF, Word o Excel</li></ol></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pausa</span><span class="mx-pause-r">Reproducir</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div></div>
             <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
           </div>
         </div>
@@ -298,12 +306,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="/assets/images/modules/proc-rfq.webp" width="1100" height="849" alt="Pida precios a los proveedores para los artículos que elija" loading="lazy" decoding="async"><figcaption>Pida precios a los proveedores para los artículos que elija</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/proc-compare.webp" width="1100" height="849" alt="Precios de proveedores uno al lado del otro, con el más barato marcado" loading="lazy" decoding="async"><figcaption>Precios de proveedores uno al lado del otro, con el más barato marcado</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/proc-delivery.webp" width="1100" height="849" alt="Revisar una entrega: lo que ha llegado y lo que falta" loading="lazy" decoding="async"><figcaption>Revisar una entrega: lo que ha llegado y lo que falta</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/proc-tracker.webp" width="1100" height="691" alt="El Item tracker: cada artículo desde la solicitud hasta la factura" loading="lazy" decoding="async"><figcaption>El Item tracker: cada artículo desde la solicitud hasta la factura</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="/assets/images/modules/proc-rfq.webp" width="1100" height="849" alt="Pida precios a los proveedores para los artículos que elija" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Pida precios a los proveedores para los artículos que elija</figcaption><ol class="mx-spots"><li data-x="2.1" data-y="28.6">Elija los artículos por zona, planta y paquete de obra</li><li data-x="2.1" data-y="50.4">La fecha y la dirección de entrega se toman del proyecto</li><li data-x="3.0" data-y="72.1">Marque los artículos que quiere cotizar, con los planos adjuntos</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/proc-compare.webp" width="1100" height="849" alt="Precios de proveedores uno al lado del otro, con el más barato marcado" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Precios de proveedores uno al lado del otro, con el más barato marcado</figcaption><ol class="mx-spots"><li data-x="0.8" data-y="23.4">Cada proveedor que ha respondido tiene su pestaña</li><li data-x="2.9" data-y="52.2">Su precio y su total para cada artículo</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/proc-delivery.webp" width="1100" height="849" alt="Revisar una entrega: lo que ha llegado y lo que falta" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Revisar una entrega: lo que ha llegado y lo que falta</figcaption><ol class="mx-spots"><li data-x="66.5" data-y="41.2">Escriba lo que ha llegado realmente</li><li data-x="90.5" data-y="41.3">Incompleto, dañado o un artículo equivocado</li><li data-x="16.1" data-y="54.8">Una nota para el proveedor</li><li data-x="94.1" data-y="54.9">Confirme: cualquier problema se devuelve directamente al proveedor</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/proc-tracker.webp" width="1100" height="691" alt="El Item tracker: cada artículo desde la solicitud hasta la factura" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>El Item tracker: cada artículo desde la solicitud hasta la factura</figcaption><ol class="mx-spots"><li data-x="1.4" data-y="23.3">Cuántos artículos hay en cada fase</li><li data-x="57.2" data-y="33.0">Mostrar solo una fase</li><li data-x="1.4" data-y="56.9">Cada artículo con su fase y el tiempo que lleva esperando</li></ol></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pausa</span><span class="mx-pause-r">Reproducir</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div></div>
             <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
           </div>
         </div>
@@ -315,12 +323,12 @@
           </div>
           <div class="mx-show" aria-roledescription="slideshow">
             <div class="mx-frame">
-              <figure class="mx-slide is-on"><img src="/assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión" loading="lazy" decoding="async"><figcaption>Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/site-phone.webp" width="780" height="1000" alt="El control de seguridad en el móvil antes de fichar" loading="lazy" decoding="async"><figcaption>El control de seguridad en el móvil antes de fichar</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/modules/site-programme.webp" width="1100" height="470" alt="La planificación de obra fechada a partir de las horas, lista para revisar" loading="lazy" decoding="async"><figcaption>La planificación de obra fechada a partir de las horas, lista para revisar</figcaption></figure>
-              <figure class="mx-slide"><img src="/assets/images/live/timesheet.webp" width="1100" height="607" alt="Una semana de horas, enviada para su aprobación" loading="lazy" decoding="async"><figcaption>Una semana de horas, enviada para su aprobación</figcaption></figure>
+              <figure class="mx-slide is-on"><div class="mx-pic"><img src="/assets/images/modules/site-foreman.webp" width="1100" height="760" alt="Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Enlaces para el encargado: las horas de una cuadrilla desde el móvil, sin iniciar sesión</figcaption><ol class="mx-spots"><li data-x="1.7" data-y="32.1">El nombre del encargado</li><li data-x="48.3" data-y="32.0">Un PIN de 4 cifras, que se pide una vez en cada móvil</li><li data-x="71.7" data-y="32.0">Cuánto tiempo funciona el enlace</li><li data-x="1.7" data-y="46.2">Los proyectos a los que puede enviar horas</li><li data-x="1.7" data-y="53.7">Cree el enlace y envíelo por WhatsApp</li><li data-x="64.6" data-y="77.5">Desactive o sustituya un enlace en cualquier momento</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/site-phone-2.webp" width="780" height="602" alt="El control de seguridad en el móvil antes de fichar" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>El control de seguridad en el móvil antes de fichar</figcaption><ol class="mx-spots"><li data-x="5.5" data-y="31.7">Preguntas de seguridad antes de que nadie empiece</li><li data-x="94.9" data-y="43.9">Un No avisa al supervisor al instante</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/modules/site-programme.webp" width="1100" height="470" alt="La planificación de obra fechada a partir de las horas, lista para revisar" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>La planificación de obra fechada a partir de las horas, lista para revisar</figcaption><ol class="mx-spots"><li data-x="3.1" data-y="17.4">Rellene las fechas a partir de las horas y del tamaño de la cuadrilla</li><li data-x="70.7" data-y="32.1">Revíselas y pulse "They look right"</li><li data-x="1.7" data-y="58.3">Cada tarea con su inicio, su fin y su avance</li></ol></figure>
+              <figure class="mx-slide"><div class="mx-pic"><img src="/assets/images/live/timesheet.webp" width="1100" height="607" alt="Una semana de horas, enviada para su aprobación" loading="lazy" decoding="async"><span class="mx-ring" aria-hidden="true"></span><span class="mx-card" aria-hidden="true"></span></div><figcaption>Una semana de horas, enviada para su aprobación</figcaption></figure>
             </div>
-            <div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div>
+            <div class="mx-ctl"><button type="button" class="mx-pause" aria-pressed="false"><span class="mx-pause-p">Pausa</span><span class="mx-pause-r">Reproducir</span></button><div class="mx-dots"><button type="button" class="mx-dot is-on" aria-label="Pantalla 1"></button><button type="button" class="mx-dot" aria-label="Pantalla 2"></button><button type="button" class="mx-dot" aria-label="Pantalla 3"></button><button type="button" class="mx-dot" aria-label="Pantalla 4"></button></div></div>
             <p class="mx-note">Pantallas reales de I-Cost de la guía de usuario &middot; datos de un proyecto de demostración</p>
           </div>
         </div>
@@ -365,6 +373,33 @@
         <p class="what-changes">Los 100 mayores contratistas del Reino Unido tienen un margen medio antes de impuestos del 2,4%, así que un solo precio erróneo o un pedido sin revisar puede costar más que un año de I-Cost para todo el equipo. Calcule cuánto valdría proteger aunque solo sea un 1% de su facturación.</p>
         <a class="button button-outline" href="/es/benefits/#calculator">PROBAR LA CALCULADORA</a></div>
       <figure class="ls" data-ls="costreport"><div class="ls-frame"><div class="ls-bar" aria-hidden="true"><i></i><i></i><i></i><span>I-Cost &middot; Informe de costes del proyecto</span><b>En directo</b></div><div class="ls-shot"><img src="/assets/images/live/cost-report-2.webp" width="1100" height="706" alt="Informe de costes del proyecto en I-Cost: importe del contrato, presupuesto de costes, comprometido hasta ahora, presupuesto restante y el modelo 3D" loading="lazy" decoding="async"></div></div><figcaption class="product-caption">Pantalla real de I-Cost &middot; Datos de un proyecto de demostración</figcaption></figure>
+    </div></section>
+
+    <section class="section video-section light white" id="video" aria-labelledby="video-title"><div class="shell video-grid">
+      <div class="section-heading reveal"><p class="eyebrow">Véalo en acción</p><h2 id="video-title">I-Cost en dos minutos</h2><p>Unas mediciones del cliente se convierten en un presupuesto valorado, ofertas de proveedores, pedidos de compra y un informe de costes en directo, en un solo lugar.</p><p class="video-note">Se reproduce desde YouTube cuando pulsa reproducir. Antes de eso no se carga nada de YouTube.</p></div>
+      <figure class="video-figure">
+        <div class="product-frame"><div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>I-Cost / Recorrido por el producto</span></div>
+          <div class="video-embed" data-video="wxgHpW9wiaE">
+            <img src="/assets/images/video-thumb-icost-640.webp" srcset="/assets/images/video-thumb-icost-640.webp 640w, /assets/images/video-thumb-icost-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 700px" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <button class="video-play" type="button" aria-label="Reproducir el vídeo de dos minutos del producto I-Cost"><span aria-hidden="true">&#9654;</span> Ver vídeo (2:00)</button>
+          </div>
+        </div>
+        <figcaption class="product-caption"><a class="inline-link" href="https://www.youtube.com/watch?v=wxgHpW9wiaE" rel="noopener noreferrer" target="_blank">Ver en YouTube</a></figcaption>
+      </figure>
+      <script>
+        (() => {
+          const box = document.querySelector('.video-embed');
+          box.querySelector('.video-play').addEventListener('click', () => {
+            const f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.video + '?autoplay=1&rel=0';
+            f.title = 'I-Cost product video';
+            f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            f.allowFullscreen = true;
+            box.replaceChildren(f);
+            f.focus();
+          });
+        })();
+      </script>
     </div></section>
 
     <section class="section faq-section" id="faq" aria-labelledby="faq-title"><div class="shell faq-grid">

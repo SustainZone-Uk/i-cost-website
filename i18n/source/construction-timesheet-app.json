@@ -243,17 +243,65 @@
   "en": "Foreman links: a gang&rsquo;s hours from a phone, no login",
   "kind": "html"
  },
+ "1e2987787b60": {
+  "en": "The foreman&rsquo;s name",
+  "kind": "html"
+ },
+ "884cefc681ce": {
+  "en": "A 4-number PIN, asked once on each phone",
+  "kind": "html"
+ },
+ "81a96e38e1a0": {
+  "en": "How long the link works",
+  "kind": "html"
+ },
+ "1cb00357186c": {
+  "en": "The projects he can send hours to",
+  "kind": "html"
+ },
+ "ff196cbafb08": {
+  "en": "Make the link and send it by WhatsApp",
+  "kind": "html"
+ },
+ "99a2e9ec98a4": {
+  "en": "Stop or replace a link at any time",
+  "kind": "html"
+ },
  "333cd2ac7428": {
   "en": "The safety check on the phone before clocking in",
   "kind": "attr"
+ },
+ "8caac0112ae0": {
+  "en": "Safety questions before anyone starts",
+  "kind": "html"
+ },
+ "6d187e56fe88": {
+  "en": "A No tells the supervisor straight away",
+  "kind": "html"
  },
  "d5bf8daa0088": {
   "en": "The programme dated from the hours, ready to check",
   "kind": "attr"
  },
+ "cb022890a33c": {
+  "en": "Fill dates from the hours and the gang size",
+  "kind": "html"
+ },
+ "34700d09a73e": {
+  "en": "Check them, then press They look right",
+  "kind": "html"
+ },
+ "fe23e6b55a38": {
+  "en": "Each task with its start, end and progress",
+  "kind": "html"
+ },
  "4f30f5fef5ad": {
   "en": "A week of hours, sent for approval",
   "kind": "attr"
+ },
+ "c1c1eea0283d": {
+  "en": "<1>Pause</1><2>Play</2>",
+  "kind": "html"
  },
  "3414f9d9b598": {
   "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
@@ -285,6 +333,10 @@
  },
  "1b6101d560db": {
   "en": "Complete <1>&pound;35</1>",
+  "kind": "html"
+ },
+ "7342ad2cee56": {
+  "en": "<1>BOQ</1><2>Supplier prices</2><3>Hours</3>",
   "kind": "html"
  },
  "f153329d9e11": {
@@ -321,6 +373,30 @@
  },
  "1694baada7c8": {
   "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "5a53cdd97706": {
+  "en": "Every package stands on the same core: projects, your team, documents and the cost report.",
+  "kind": "html"
+ },
+ "2d80f0b846c0": {
+  "en": "Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.",
+  "kind": "html"
+ },
+ "a44b049fa76a": {
+  "en": "Procurement: estimate lines become the items to buy, priced by your suppliers.",
+  "kind": "html"
+ },
+ "bc909778b25f": {
+  "en": "Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.",
+  "kind": "html"
+ },
+ "3060975ec44b": {
+  "en": "Complete: all three joined up, for &pound;35 per full user a month.",
+  "kind": "html"
+ },
+ "86929baa6429": {
+  "en": "<1>Pause</1><2>Play the film</2>",
   "kind": "html"
  },
  "a8d8db5485e6": {
