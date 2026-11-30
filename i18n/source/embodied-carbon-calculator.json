@@ -299,8 +299,8 @@
   "en": "Is the carbon calculator included in the price?",
   "kind": "json"
  },
- "17c1441247f6": {
-  "en": "Yes. Carbon is part of the one plan at &pound;35 per user per month, with a 7-day free trial.",
+ "0f952242bddd": {
+  "en": "Yes. Carbon is included in Complete, everything in one, at &pound;35 per full user per month, with a 7-day free trial of everything.",
   "kind": "html"
  },
  "60756af26962": {
@@ -427,8 +427,8 @@
   "en": "A carbon library of UK Government material factors and ÖKOBAUDAT datasets (to EN 15804+A2), plus your own EPD or company figures, per estimate line. Match with AI only matches your lines to materials in that library; it never supplies carbon figures.",
   "kind": "json"
  },
- "a62a37605a57": {
-  "en": "Yes. Carbon is part of the one plan at £35 per user per month, with a 7-day free trial.",
+ "661c6f749663": {
+  "en": "Yes. Carbon is included in Complete, everything in one, at £35 per full user per month, with a 7-day free trial of everything.",
   "kind": "json"
  }
 }
