@@ -31,12 +31,12 @@
   "en": "<1>Estimating, supplier quotes, purchase orders, deliveries, site hours, programme, carbon and reports. One system, not six tools and a spreadsheet.</1>I-Cost runs the commercial side of every job, from the client's BOQ to the final account. Your estimate becomes the budget, every order and delivery lands on a budget line, and your forecast margin is live from day one, while there is still time to act.",
   "kind": "html"
  },
- "a562b90f1cac": {
-  "en": "<1>START FREE TRIAL <2>&#8599;</2></1><3>SEE HOW I-COST WORKS</3>",
+ "9bfc87f034d3": {
+  "en": "<1>Start Your 7-Day Free Trial <2>&#8599;</2></1><3>Book a Demo</3>",
   "kind": "html"
  },
- "936407875fb7": {
-  "en": "7-DAY FREE TRIAL &middot; NO BANK CARD REQUIRED &middot; &pound;35 / USER / MONTH &middot; WORKS ON PHONE, TABLET AND PC &middot; <1>ALIGNING WITH ISO 27001</1>",
+ "f7fc59a48c2d": {
+  "en": "7-DAY FREE TRIAL &middot; NO BANK CARD REQUIRED &middot; &pound;35 / USER / MONTH FOR EVERYTHING &middot; MODULES FROM &pound;25 &middot; WORKS ON PHONE, TABLET AND PC &middot; <1>ALIGNING WITH ISO 27001</1>",
   "kind": "html"
  },
  "aac11cd33f26": {
@@ -375,8 +375,8 @@
   "en": "Tenders now ask for carbon figures, and consultants are expensive.",
   "kind": "html"
  },
- "4f2af66a5c2c": {
-  "en": "Embodied carbon from the same estimate, and whole life carbon assessments (beta), free in every package.",
+ "385a38f63a90": {
+  "en": "Embodied carbon from the same estimate, and whole life carbon assessments (beta) from the same project quantities.",
   "kind": "html"
  },
  "21c69c24363d": {
@@ -1147,8 +1147,8 @@
   "en": "Two ways, and you choose. <1>Automatic:</1> the live Xero connection sends approved supplier invoices to Xero as draft bills, with one click or by themselves as each one is approved, and brings the paid date back into I-Cost. <2>Manual:</2> download a file in Xero's bill import layout and import it yourself, free.",
   "kind": "html"
  },
- "8d81a1ba285a": {
-  "en": "The live connection is &pound;10 a month for your whole company, on top of your users. Ask for it from inside I-Cost and we switch it on; your admin then connects your own Xero. <1>Xero set-up guide</1>",
+ "ae734fe15e08": {
+  "en": "Connect your own Xero to keep approved supplier invoices and paid dates linked to the commercial picture. <1>Xero set-up guide</1>",
   "kind": "html"
  },
  "5a55e1025006": {
@@ -1399,8 +1399,8 @@
   "en": "Cost and carbon<1/><2>from one estimate.</2>",
   "kind": "html"
  },
- "4da680b680e0": {
-  "en": "Each estimate line carries its price and its embodied carbon, matched from a carbon database (UK Government and &Ouml;KOBAUDAT, or your own EPD figures), so commercial and sustainability teams work from the same quantities. Layered walls and floors are worked out as build-ups, material by material. When a tender or planning condition asks for more, whole life carbon assessments (beta) cover stages A1&ndash;A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978. They are free and unlimited in every package, and Match with AI links the estimate items to carbon materials for you.",
+ "2b9605d1c56a": {
+  "en": "Each estimate line carries its price and its embodied carbon, matched from a carbon database (UK Government and &Ouml;KOBAUDAT, or your own EPD figures), so commercial and sustainability teams work from the same quantities. Layered walls and floors are worked out as build-ups, material by material. When a tender or planning condition asks for more, whole life carbon assessments (beta) cover stages A1&ndash;A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978. Match with AI links the estimate items to carbon materials for you.",
   "kind": "html"
  },
  "de5f014d87b8": {
@@ -1639,116 +1639,16 @@
   "en": "<1>MSc Space Science &amp; Engineering, UCL &middot; BEng Mechanical Engineering, University of Greenwich</1>",
   "kind": "html"
  },
- "0a999012ffb8": {
-  "en": "Packages",
+ "b39750260600": {
+  "en": "Connected workflows",
   "kind": "html"
  },
- "c28b37bf87cf": {
-  "en": "Pick your package.<1/><2>Or have it all.</2>",
+ "1b4fa1ecba4e": {
+  "en": "From estimate to site.<1/><2>One commercial picture.</2>",
   "kind": "html"
  },
- "128c0b69cc5b": {
-  "en": "Start with Estimating, Procurement or Site &amp; Labour from &pound;25 per user a month, or take Complete, everything in one, for &pound;35. Add a module later for &pound;10. People who only look and approve, and your suppliers, are free.",
-  "kind": "html"
- },
- "75e87db59c61": {
-  "en": "Estimating <1>&pound;25</1>",
-  "kind": "html"
- },
- "8c593846c56f": {
-  "en": "Procurement <1>&pound;25</1>",
-  "kind": "html"
- },
- "8c33ee00d36e": {
-  "en": "Site &amp; Labour <1>&pound;25</1>",
-  "kind": "html"
- },
- "1b6101d560db": {
-  "en": "Complete <1>&pound;35</1>",
-  "kind": "html"
- },
- "7342ad2cee56": {
-  "en": "<1>BOQ</1><2>Supplier prices</2><3>Hours</3>",
-  "kind": "html"
- },
- "f153329d9e11": {
-  "en": "<1>+&pound;10</1><2>Estimating</2><3>BOQ import, estimate, client quote, budget, BIM model</3>",
-  "kind": "html"
- },
- "bad731d17e7d": {
-  "en": "<1></1><2>estimate lines become items to buy</2>",
-  "kind": "html"
- },
- "14701903a661": {
-  "en": "<1>+&pound;10</1><2>Procurement</2><3>supplier prices, orders, deliveries, invoices</3>",
-  "kind": "html"
- },
- "ec2bcd146a35": {
-  "en": "<1></1><2>the programme sets order-by dates</2>",
-  "kind": "html"
- },
- "66011082f878": {
-  "en": "<1>+&pound;10</1><2>Site &amp; Labour</2><3>programme, timesheets, site checks</3>",
-  "kind": "html"
- },
- "97443dcb1a17": {
-  "en": "<1>I-Cost core, in every package</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Whole-Life: RICS whole life carbon assessments, free and unlimited, with Match with AI</3><4>Complete also has Carbon</4>",
-  "kind": "html"
- },
- "220a4ea6166d": {
-  "en": "Estimate lines become the items to buy",
-  "kind": "html"
- },
- "6d38e868a69a": {
-  "en": "The programme sets the order-by dates",
-  "kind": "html"
- },
- "1694baada7c8": {
-  "en": "Everything adds up in one cost report",
-  "kind": "html"
- },
- "37af65a15a41": {
-  "en": "Every package stands on the same core: projects, your team, documents, the cost report and free whole life carbon assessments.",
-  "kind": "html"
- },
- "2d80f0b846c0": {
-  "en": "Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.",
-  "kind": "html"
- },
- "a44b049fa76a": {
-  "en": "Procurement: estimate lines become the items to buy, priced by your suppliers.",
-  "kind": "html"
- },
- "bc909778b25f": {
-  "en": "Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.",
-  "kind": "html"
- },
- "3060975ec44b": {
-  "en": "Complete: all three joined up, for &pound;35 per full user a month.",
-  "kind": "html"
- },
- "86929baa6429": {
-  "en": "<1>Pause</1><2>Play the film</2>",
-  "kind": "html"
- },
- "a8d8db5485e6": {
-  "en": "<1>Estimating: &pound;25 per full user a month. Add Procurement or Site &amp; Labour for &pound;10 each.</1> <2>Procurement: &pound;25 per full user a month. Add Estimating or Site &amp; Labour for &pound;10 each.</2> <3>Site &amp; Labour: &pound;25 per full user a month. Add Estimating or Procurement for &pound;10 each.</3> <4>Complete: every module joined up, &pound;35 per full user a month.</4>",
-  "kind": "html"
- },
- "b5efb958c133": {
-  "en": "<1>SEE PRICES AND WHAT EACH PACKAGE HAS</1>",
-  "kind": "html"
- },
- "45148d8493e2": {
-  "en": "Inside each package",
-  "kind": "html"
- },
- "bd7ac3815a48": {
-  "en": "See what you get<1/><2>before you choose.</2>",
-  "kind": "html"
- },
- "af83725d5240": {
-  "en": "What each package does, step by step, with the real screens.",
+ "97345b58cd5b": {
+  "en": "Connect estimating, procurement and site delivery. Carry quantities, budgets and commitments through each stage, with cost, margin and carbon visible in one place.",
   "kind": "html"
  },
  "b5d8543df314": {
@@ -1763,12 +1663,96 @@
   "en": "Site &amp; Labour",
   "kind": "html"
  },
- "56f652858bc1": {
-  "en": "Whole-Life &middot; free",
+ "1f5a1abf2f08": {
+  "en": "Complete",
   "kind": "html"
  },
- "9ad38813c42b": {
-  "en": "Estimating <1>&pound;25 per full user a month</1>",
+ "7342ad2cee56": {
+  "en": "<1>BOQ</1><2>Supplier prices</2><3>Hours</3>",
+  "kind": "html"
+ },
+ "c8ec7782e4c8": {
+  "en": "<1>Estimating</1><2>BOQ import, estimate, client quote, budget, BIM model</2>",
+  "kind": "html"
+ },
+ "bad731d17e7d": {
+  "en": "<1></1><2>estimate lines become items to buy</2>",
+  "kind": "html"
+ },
+ "8a175a13d938": {
+  "en": "<1>Procurement</1><2>supplier prices, orders, deliveries, invoices</2>",
+  "kind": "html"
+ },
+ "ec2bcd146a35": {
+  "en": "<1></1><2>the programme sets order-by dates</2>",
+  "kind": "html"
+ },
+ "4b70ee6b851c": {
+  "en": "<1>Site &amp; Labour</1><2>programme, timesheets, site checks</2>",
+  "kind": "html"
+ },
+ "f3d0653cad26": {
+  "en": "<1>A shared commercial foundation</1><2>Projects, team, documents, dashboard and Commercial Control: budgets, the cost report and the forecast margin</2><3>Whole-Life: RICS whole life carbon assessments, with Match with AI</3><4>Cost and carbon, connected</4>",
+  "kind": "html"
+ },
+ "220a4ea6166d": {
+  "en": "Estimate lines become the items to buy",
+  "kind": "html"
+ },
+ "6d38e868a69a": {
+  "en": "The programme sets the order-by dates",
+  "kind": "html"
+ },
+ "1694baada7c8": {
+  "en": "Everything adds up in one cost report",
+  "kind": "html"
+ },
+ "4d60cf8f40e6": {
+  "en": "Every workflow shares projects, your team, documents, the cost report and whole life carbon assessments.",
+  "kind": "html"
+ },
+ "2d80f0b846c0": {
+  "en": "Estimating: the client&rsquo;s bill of quantities becomes a priced estimate and a quotation.",
+  "kind": "html"
+ },
+ "a44b049fa76a": {
+  "en": "Procurement: estimate lines become the items to buy, priced by your suppliers.",
+  "kind": "html"
+ },
+ "bc909778b25f": {
+  "en": "Site &amp; Labour: tasks, hours and the programme, which sets the order-by dates.",
+  "kind": "html"
+ },
+ "2c03846f0073": {
+  "en": "Complete: estimating, procurement and site delivery joined up, with cost and carbon in one place.",
+  "kind": "html"
+ },
+ "86929baa6429": {
+  "en": "<1>Pause</1><2>Play the film</2>",
+  "kind": "html"
+ },
+ "73edd5132ec7": {
+  "en": "<1>Estimating: turn the BOQ into a priced estimate, client quotation and approved budget.</1> <2>Procurement: connect supplier quotes, orders, deliveries and invoices to the budget.</2> <3>Site &amp; Labour: bring approved hours and programme dates into the commercial picture.</3> <4>Complete: follow cost, margin and carbon across estimating, procurement and site delivery.</4>",
+  "kind": "html"
+ },
+ "8259f130d826": {
+  "en": "<1>Explore the Platform</1>",
+  "kind": "html"
+ },
+ "6762fb3ac7e9": {
+  "en": "Inside the platform",
+  "kind": "html"
+ },
+ "bd8e544be12a": {
+  "en": "See the workflows<1/><2>in action.</2>",
+  "kind": "html"
+ },
+ "e93143c22744": {
+  "en": "Follow each workflow step by step, with real I-Cost screens.",
+  "kind": "html"
+ },
+ "9b10893f5e25": {
+  "en": "Whole-Life",
   "kind": "html"
  },
  "e7c2043aaa56": {
@@ -1887,10 +1871,6 @@
   "en": "Real I-Cost screens from the user guide &middot; demonstration project data",
   "kind": "html"
  },
- "06c3e6aacf04": {
-  "en": "Procurement <1>&pound;25 per full user a month</1>",
-  "kind": "html"
- },
  "4327dbae40be": {
   "en": "From the items to buy to a checked delivery and an approved invoice.",
   "kind": "html"
@@ -1983,10 +1963,6 @@
   "en": "Each item with its stage and how long it has waited",
   "kind": "html"
  },
- "d8bc479c6510": {
-  "en": "Site &amp; Labour <1>&pound;25 per full user a month</1>",
-  "kind": "html"
- },
  "18f69d4f0aeb": {
   "en": "From the task list to approved hours on the programme and in the cost report.",
   "kind": "html"
@@ -2075,12 +2051,8 @@
   "en": "A week of hours, sent for approval",
   "kind": "attr"
  },
- "44b6cf8a8728": {
-  "en": "Whole-Life <1>Free and unlimited in every package</1>",
-  "kind": "html"
- },
- "ec7c2dbc8a79": {
-  "en": "A RICS whole life carbon assessment from the items you already have, free in every package.",
+ "7430be585244": {
+  "en": "A RICS whole life carbon assessment from the items you already have in your project.",
   "kind": "html"
  },
  "f2cbd1885d07": {
@@ -2215,8 +2187,8 @@
   "en": "Does I-Cost work with Xero?",
   "kind": "json"
  },
- "7721407b3e47": {
-  "en": "Yes. The live <1>Xero connection</1> sends supplier invoices to Xero as draft bills and brings paid dates back, for &pound;10 a month for your whole company; ask for it from inside I-Cost. Or download a file for Xero's bill import, free. QuickBooks and Sage aren't supported yet.",
+ "f427d06896a9": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. QuickBooks and Sage aren't supported yet. <1>Explore the Xero connection</1>.",
   "kind": "html"
  },
  "873507242765": {
@@ -2239,8 +2211,8 @@
   "en": "How much does I-Cost cost?",
   "kind": "json"
  },
- "72dfafedfa7f": {
-  "en": "&pound;35 per user per month after a 7-day free trial. No bank card is needed to start the trial. <1>See pricing</1>",
+ "83f6f15c4504": {
+  "en": "&pound;35 per user per month for everything (Complete), or modules from &pound;25 per user per month: Estimating, Procurement or Site &amp; Labour. Start with a 7-day free trial of the full platform; no bank card is needed. Light users and suppliers are free. <1>See pricing</1> or <2>Book a Demo</2>.",
   "kind": "html"
  },
  "f805de2e39ac": {
@@ -2255,9 +2227,9 @@
   "en": "Is I-Cost suitable for small construction businesses?",
   "kind": "json"
  },
- "718e2a1bb304": {
-  "en": "Yes. Three full users on one package cost &pound;75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project. Suppliers use the portal free.",
-  "kind": "html"
+ "6100c54a3ead": {
+  "en": "Yes. Connect your BOQ, estimate, supplier orders and site hours on one project, then follow costs and forecast margin as the job develops. Start with a 7-day free trial on one live project.",
+  "kind": "json"
  },
  "c5c2a2b2c8cd": {
   "en": "How is I-Cost better than a construction cost tracking spreadsheet?",
@@ -2295,14 +2267,6 @@
   "en": "No bank card required",
   "kind": "html"
  },
- "7e71131bbbc8": {
-  "en": "<1>START FREE TRIAL <2>&#8599;</2></1><3>Book a Demo</3>",
-  "kind": "html"
- },
- "91b79319080c": {
-  "en": "&pound;35 per user / month after trial. <1>View pricing</1>",
-  "kind": "html"
- },
  "84c9053883ff": {
   "en": "Protect the margin you already won.",
   "kind": "html"
@@ -2323,24 +2287,20 @@
   "en": "Seven days of the full platform with your own BOQ and suppliers. No bank card needed.",
   "kind": "html"
  },
- "063582c5620c": {
-  "en": "<1>START FREE TRIAL <2>&#8599;</2></1>",
+ "6ecf2822805e": {
+  "en": "<1>Start Your 7-Day Free Trial <2>&#8599;</2></1>",
   "kind": "html"
  },
- "68c2779c9004": {
-  "en": "Request a quote",
+ "08ea61e971d2": {
+  "en": "Explore the platform",
   "kind": "html"
  },
- "94e64eb118f7": {
-  "en": "For your team size, a 12 or 24 month term, help importing your existing data, or training.",
+ "034ce087058a": {
+  "en": "Follow the tools for estimating, supplier management, site hours, cost control and carbon.",
   "kind": "html"
  },
- "03eb25a9727c": {
-  "en": "<1>REQUEST A QUOTE</1>",
-  "kind": "html"
- },
- "3144e2d82f7d": {
-  "en": "Book a demo or health check",
+ "c85b2214c6c8": {
+  "en": "Discuss your project",
   "kind": "html"
  },
  "22e3406151b1": {
@@ -2379,16 +2339,12 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "de4e209aa6cd": {
-  "en": "Stop margin leaking between tender and final account. Estimating, supplier quotes, POs, site timesheets and carbon in one place for UK contractors. From £25/user.",
+ "f32f94344d7c": {
+  "en": "Construction estimating, procurement, cost control and carbon in one platform for UK contractors. Try the full platform free for 7 days, no bank card required.",
   "kind": "attr"
  },
  "3586ade7002f": {
   "en": "Construction Estimating & Cost Control Software UK | I-Cost",
-  "kind": "attr"
- },
- "f074a16f8a72": {
-  "en": "Price it. Buy it. Build it. Protect your profit. Estimating, supplier quotes, purchase orders, deliveries, site hours, carbon and reports in one system for UK contractors.",
   "kind": "attr"
  },
  "b7aef5008827": {
@@ -2479,12 +2435,12 @@
   "en": "Site engineer checking a tablet on a construction site",
   "kind": "attr"
  },
- "09188a65a487": {
-  "en": "How the I-Cost packages fit together",
+ "0272213a9b22": {
+  "en": "How the I-Cost workflows fit together",
   "kind": "attr"
  },
- "f2b5a71052e7": {
-  "en": "Show a package",
+ "38d5ac181227": {
+  "en": "Explore a workflow",
   "kind": "attr"
  },
  "46efd654e24f": {
@@ -2511,12 +2467,8 @@
   "en": "Footer navigation",
   "kind": "attr"
  },
- "f84ed11be40a": {
-  "en": "Construction estimating, procurement, cost control and carbon software for UK contractors: BOQ and BIM import, client quotations, supplier quotes, purchase orders, site timesheets, programme, forecast margin and whole life carbon in one place.",
-  "kind": "json"
- },
- "867e3110e69a": {
-  "en": "Estimating, Procurement or Site & Labour from £25, or Complete £35, per full user per month after a 7-day free trial (no bank card needed). Light users and suppliers free.",
+ "78d094a14120": {
+  "en": "Construction estimating, procurement, cost control and carbon software for UK contractors: BOQ and BIM import, client quotations, supplier quotes, purchase orders, site timesheets, programme, forecast margin and whole life carbon in one place. Start with a 7-day free trial of the full platform. No bank card required.",
   "kind": "json"
  },
  "97be4b2e9206": {
@@ -2527,20 +2479,16 @@
   "en": "Yes. Choose an IFC file exported from Revit, ArchiCAD, Tekla or a similar program. I-Cost adds up the quantities in your browser and shows them in the same preview as a BOQ import. The model itself is not uploaded to our server. Working in Revit 2023 to 2027? The free I-Cost Model Link add-in sends the quantities straight from Revit, with no IFC export.",
   "kind": "json"
  },
- "9e1660f24e37": {
-  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back, for £10 a month for your whole company; ask for it from inside I-Cost. Or download a file for Xero's bill import, free. QuickBooks and Sage aren't supported yet.",
+ "89afe145fd8a": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. QuickBooks and Sage aren't supported yet.",
   "kind": "json"
  },
  "dac1c874aba5": {
   "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your data is backed up off-site every hour, with a UK standby server ready to take over. I-Cost is Cyber Essentials certified (November 2026), the UK government-backed security scheme. We are also aligning our information security with ISO/IEC 27001, the international standard; we are not certified.",
   "kind": "json"
  },
- "e08682026000": {
-  "en": "From £25 per user per month for one package (Estimating, Procurement or Site & Labour), or £35 for Complete with everything, after a 7-day free trial. No bank card is needed to start the trial. Light users and suppliers are free.",
-  "kind": "json"
- },
- "d7a5eeba3bd1": {
-  "en": "Yes. Three full users on one package cost £75 a month with no set-up fee, and everyone else can be a free light user. Start with a 7-day free trial on one live project. Suppliers use the portal free.",
+ "4fc1e69de903": {
+  "en": "£35 per user per month for everything (Complete), or modules from £25 per user per month: Estimating, Procurement or Site & Labour. Start with a 7-day free trial of the full platform; no bank card is needed. Light users and suppliers are free.",
   "kind": "json"
  }
 }

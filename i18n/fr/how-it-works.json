@@ -144,5 +144,6 @@
  "15622c21487f": "Vous choisissez une formule et vous vous abonnez par carte : à partir de &pound;25 par utilisateur complet et par mois, ou &pound;35 pour Complete. La facturation se gère dans l'application via Stripe, où vous pouvez changer de carte, télécharger vos factures ou résilier ; un abonnement résilié prend fin à l'issue du mois déjà payé.",
  "9e44f3b37653": "Vous choisissez une formule et vous vous abonnez par carte : à partir de £25 par utilisateur complet et par mois, ou £35 pour Complete. La facturation se gère dans l'application via Stripe, où vous pouvez changer de carte, télécharger vos factures ou résilier ; un abonnement résilié prend fin à l'issue du mois déjà payé.",
  "4d155b1c8d78": "Chargez le DQE Excel ou CSV du client, une maquette IFC ou des métrés exportés de Bluebeam, vérifiez le total et enregistrez-le dans le chiffrage.",
- "5df7bd27af6a": "Chargez le DQE Excel ou CSV du client, une maquette IFC ou des métrés exportés de Bluebeam, vérifiez l'aperçu et le total, et enregistrez-le dans le chiffrage."
+ "5df7bd27af6a": "Chargez le DQE Excel ou CSV du client, une maquette IFC ou des métrés exportés de Bluebeam, vérifiez l'aperçu et le total, et enregistrez-le dans le chiffrage.",
+ "9451e64e3a8a": "Que se passe-t-il après l’essai gratuit ?"
 }

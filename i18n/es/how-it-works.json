@@ -144,5 +144,6 @@
  "15622c21487f": "Usted elige un paquete y se suscribe con tarjeta: desde &pound;25 por usuario completo al mes, o &pound;35 con Complete. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada finaliza al terminar el mes ya pagado.",
  "9e44f3b37653": "Usted elige un paquete y se suscribe con tarjeta: desde £25 por usuario completo al mes, o £35 con Complete. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada finaliza al terminar el mes ya pagado.",
  "4d155b1c8d78": "Suba las mediciones del cliente en Excel o CSV, un modelo IFC o mediciones exportadas desde Bluebeam, compruebe el total y guárdelas en el presupuesto.",
- "5df7bd27af6a": "Suba las mediciones del cliente en Excel o CSV, un modelo IFC o mediciones exportadas desde Bluebeam, revise la vista previa y el total, y guárdelas en el presupuesto."
+ "5df7bd27af6a": "Suba las mediciones del cliente en Excel o CSV, un modelo IFC o mediciones exportadas desde Bluebeam, revise la vista previa y el total, y guárdelas en el presupuesto.",
+ "9451e64e3a8a": "¿Qué ocurre después de la prueba gratuita?"
 }

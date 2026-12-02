@@ -175,8 +175,8 @@
   "en": "The same price as one package plus one add-on",
   "kind": "html"
  },
- "a83f80b1604a": {
-  "en": "<1>Every trial has everything.</1> Seven days, no bank card. You choose your package when the trial ends.",
+ "363d49ee7341": {
+  "en": "<1>Every free trial has everything.</1> Seven days, no bank card. You choose your package when the free trial ends.",
   "kind": "html"
  },
  "1c6e35e65c15": {
@@ -1031,8 +1031,8 @@
   "en": "Try it first",
   "kind": "html"
  },
- "790f02a61cad": {
-  "en": "Seven days of everything with your own BOQ and suppliers, and no bank card needed to start. Choose your package when the trial ends.",
+ "42baef0f6117": {
+  "en": "Seven days of everything with your own BOQ and suppliers, and no bank card needed to start. Choose your package when the free trial ends.",
   "kind": "html"
  },
  "00fb631bb8eb": {
@@ -1115,8 +1115,8 @@
   "en": "Is there a free trial?",
   "kind": "json"
  },
- "bc3030b53e73": {
-  "en": "Yes. You get 7 days of everything, and you do not need a bank card to start. You choose your package when the trial ends.",
+ "a2675b7223ca": {
+  "en": "Yes. You get 7 days of everything, and you do not need a bank card to start. You choose your package when the free trial ends.",
   "kind": "json"
  },
  "72a2540faa4f": {
