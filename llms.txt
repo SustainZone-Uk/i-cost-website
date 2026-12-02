@@ -60,3 +60,4 @@ Why real prices matter: AI tools can help draft an estimate but do not know toda
 - [Start a free trial](https://www.i-cost.co.uk/uat/public/register)
 - [Request a quote](https://www.i-cost.co.uk/uat/public/get-a-quote)
 - [Security & trust](https://i-cost.co.uk/security/): how I-Cost protects customer data (separate workspaces, two-step login, security log, private files, hourly backups, UK standby); aligning with ISO/IEC 27001, not certified.
+- [Accessibility statement](https://i-cost.co.uk/accessibility/): I-Cost aims to meet WCAG 2.2 level AA; what was tested on 2 December 2026, how it works with a keyboard and screen readers, known gaps, and how to report a problem (info@i-cost.co.uk, reply within 5 working days)
