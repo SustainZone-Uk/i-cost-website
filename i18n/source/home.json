@@ -375,8 +375,8 @@
   "en": "Tenders now ask for carbon figures, and consultants are expensive.",
   "kind": "html"
  },
- "385a38f63a90": {
-  "en": "Embodied carbon from the same estimate, and whole life carbon assessments (beta) from the same project quantities.",
+ "d27152d9537f": {
+  "en": "Embodied carbon from the same estimate, and whole life carbon assessments from the same project quantities.",
   "kind": "html"
  },
  "21c69c24363d": {
@@ -1119,8 +1119,8 @@
   "en": "UK Government, ÖKOBAUDAT and your own EPD factors",
   "kind": "html"
  },
- "d331be8cc1aa": {
-  "en": "Whole life carbon assessment, A1&ndash;A5 to D <1>Beta</1>",
+ "b2de03670385": {
+  "en": "Whole life carbon assessment, A1&ndash;A5 to D",
   "kind": "html"
  },
  "e8d4c3201912": {
@@ -1133,6 +1133,18 @@
  },
  "41b7f3389d6b": {
   "en": "<1>See every feature in one list <2>→</2></1>",
+  "kind": "html"
+ },
+ "a7881cac6e64": {
+  "en": "Integrations",
+  "kind": "html"
+ },
+ "a9b695a15444": {
+  "en": "Works with the tools<1/><2>you already use.</2>",
+  "kind": "html"
+ },
+ "1f43c1876d26": {
+  "en": "Your accounts, design models, your team's chat and calendars, live checks and AI. I-Cost connects them, so nobody types the same thing twice.",
   "kind": "html"
  },
  "97ec536dcb06": {
@@ -1343,8 +1355,8 @@
   "en": "Carbon reports",
   "kind": "html"
  },
- "64d157863302": {
-  "en": "Embodied carbon by estimate line and material, and whole life carbon results by life-cycle stage <1>Beta</1>",
+ "7fbf6c2f7665": {
+  "en": "Embodied carbon by estimate line and material, and whole life carbon results by life-cycle stage",
   "kind": "html"
  },
  "9a1f522ca8a5": {
@@ -1399,8 +1411,8 @@
   "en": "Cost and carbon<1/><2>from one estimate.</2>",
   "kind": "html"
  },
- "2b9605d1c56a": {
-  "en": "Each estimate line carries its price and its embodied carbon, matched from a carbon database (UK Government and &Ouml;KOBAUDAT, or your own EPD figures), so commercial and sustainability teams work from the same quantities. Layered walls and floors are worked out as build-ups, material by material. When a tender or planning condition asks for more, whole life carbon assessments (beta) cover stages A1&ndash;A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978. Match with AI links the estimate items to carbon materials for you.",
+ "3516274534ae": {
+  "en": "Each estimate line carries its price and its embodied carbon, matched from a carbon database (UK Government and &Ouml;KOBAUDAT, or your own EPD figures), so commercial and sustainability teams work from the same quantities. Layered walls and floors are worked out as build-ups, material by material. When a tender or planning condition asks for more, whole life carbon assessments cover stages A1&ndash;A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978. Match with AI links the estimate items to carbon materials for you.",
   "kind": "html"
  },
  "de5f014d87b8": {
@@ -2175,8 +2187,8 @@
   "en": "Does I-Cost work out embodied carbon?",
   "kind": "json"
  },
- "1c236ff31c4f": {
-  "en": "Yes. Each estimate line is matched to a material in I-Cost's carbon library, built from UK Government and ÖKOBAUDAT data, or you use your own EPD figures. Where a description is unclear, AI picks the closest material from that library; it never makes up a carbon figure, and every match shows its source. Whole life carbon assessments (beta) cover life-cycle stages A1 to A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978.",
+ "0a5c0e7b6fee": {
+  "en": "Yes. Each estimate line is matched to a material in I-Cost's carbon library, built from UK Government and ÖKOBAUDAT data, or you use your own EPD figures. Where a description is unclear, AI picks the closest material from that library; it never makes up a carbon figure, and every match shows its source. Whole life carbon assessments cover life-cycle stages A1 to A5 through to D, following the RICS Professional Standard (2nd edition) and BS EN 15978.",
   "kind": "json"
  },
  "5a13e605c1f4": {
@@ -2319,8 +2331,8 @@
   "en": "<1>Platform</1><2>Who it's for</2><3>Benefits</3><4>How it works</4><5>Pricing</5><6>Blogs &amp; Insights</6><7>About</7><8>Contact</8><9>7 Day Free Trial</9>",
   "kind": "html"
  },
- "ce157cfc9e54": {
-  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9>",
+ "a6043cca26ba": {
+  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9><10>Integrations</10>",
   "kind": "html"
  },
  "c12663c63c46": {

@@ -148,5 +148,6 @@
  "9451e64e3a8a": "Was passiert nach der kostenlosen Testphase?",
  "d02e36f70309": "Die Daten jedes Unternehmens werden getrennt gehalten, Personen sehen nur die Projekte, die ihnen zugewiesen sind, und Rollen legen fest, was jede Person ändern darf. Die Datenbank und hochgeladene Dokumente sind auf unseren Servern verschlüsselt. Alles wird stündlich extern gesichert, ein Standby-Server steht bereit, und Sie können jederzeit alle Daten Ihres Unternehmens herunterladen.",
  "108399713f06": "Datenbank und hochgeladene Dokumente verschlüsselt (256 Bit)",
- "e6e2f22d2c0d": "Die Daten jedes Unternehmens werden getrennt gehalten, Personen sehen nur die Projekte, die ihnen zugewiesen sind, die Datenbank und hochgeladene Dokumente sind auf unseren Servern verschlüsselt, und die Daten werden stündlich extern gesichert, mit einem bereitstehenden Standby-Server. Sie können jederzeit alle Daten Ihres Unternehmens herunterladen."
+ "e6e2f22d2c0d": "Die Daten jedes Unternehmens werden getrennt gehalten, Personen sehen nur die Projekte, die ihnen zugewiesen sind, die Datenbank und hochgeladene Dokumente sind auf unseren Servern verschlüsselt, und die Daten werden stündlich extern gesichert, mit einem bereitstehenden Standby-Server. Sie können jederzeit alle Daten Ihres Unternehmens herunterladen.",
+ "a6043cca26ba": "<1>Lösungen</1><2>Projektmanagement</2><3>Kalkulation &amp; LV</3><4>Lieferantenmanagement</4><5>Bestellungen</5><6>Kostenverfolgung</6><7>Stundenzettel-App</7><8>CO₂-Rechner</8><9>Revit-Add-in</9><10>Integrationen</10>"
 }

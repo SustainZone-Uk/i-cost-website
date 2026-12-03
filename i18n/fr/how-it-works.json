@@ -148,5 +148,6 @@
  "9451e64e3a8a": "Que se passe-t-il après l’essai gratuit ?",
  "d02e36f70309": "Les données de chaque entreprise sont séparées, chacun ne voit que les projets qui lui sont attribués, et les rôles déterminent ce que chaque personne peut modifier. La base de données et les documents téléversés sont chiffrés sur nos serveurs. Tout est sauvegardé hors site toutes les heures, avec un serveur de secours prêt, et vous pouvez télécharger toutes les données de votre entreprise à tout moment.",
  "108399713f06": "Base de données et documents téléversés chiffrés (256 bits)",
- "e6e2f22d2c0d": "Les données de chaque entreprise sont séparées, chacun ne voit que les projets qui lui sont attribués, la base de données et les documents téléversés sont chiffrés sur nos serveurs, et les données sont sauvegardées hors site toutes les heures, avec un serveur de secours prêt. Vous pouvez télécharger toutes les données de votre entreprise à tout moment."
+ "e6e2f22d2c0d": "Les données de chaque entreprise sont séparées, chacun ne voit que les projets qui lui sont attribués, la base de données et les documents téléversés sont chiffrés sur nos serveurs, et les données sont sauvegardées hors site toutes les heures, avec un serveur de secours prêt. Vous pouvez télécharger toutes les données de votre entreprise à tout moment.",
+ "a6043cca26ba": "<1>Solutions</1><2>Gestion de projet</2><3>Chiffrage et DQE</3><4>Gestion des fournisseurs</4><5>Bons de commande</5><6>Suivi des coûts</6><7>Feuilles de temps</7><8>Calcul carbone</8><9>Complément Revit</9><10>Intégrations</10>"
 }

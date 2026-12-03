@@ -39,8 +39,8 @@
   "en": "An embodied carbon calculator<1>built into your estimate.</1>",
   "kind": "html"
  },
- "bf2cedc694c1": {
-  "en": "Work out embodied carbon from the quantities you have already priced. Every estimate line can carry a carbon factor, and whole life carbon assessments (beta) cover the full life of the building, free and unlimited with every I-Cost package.",
+ "5a0baaf7c5d0": {
+  "en": "Work out embodied carbon from the quantities you have already priced. Every estimate line can carry a carbon factor, and whole life carbon assessments cover the full life of the building, free and unlimited with every I-Cost package.",
   "kind": "html"
  },
  "0d9002916e40": {
@@ -127,8 +127,8 @@
   "en": "Only the product stage gets counted.",
   "kind": "html"
  },
- "3e1749fcbc02": {
-  "en": "Whole life carbon covers A1 to D (beta).",
+ "bafc2bb8232c": {
+  "en": "Whole life carbon covers A1 to D.",
   "kind": "html"
  },
  "466283b1eabc": {
@@ -139,8 +139,8 @@
   "en": "Cost and carbon<1/><2>from the same quantities.</2>",
   "kind": "html"
  },
- "56603db601ef": {
-  "en": "Each estimate line can carry an embodied carbon factor from UK Government and &Ouml;KOBAUDAT data or your own EPDs. For a full assessment, whole life carbon (beta) links estimate items to materials and covers stages A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 and D, following the RICS Professional Standard (2nd edition) and BS EN 15978. You confirm any uncertain match.",
+ "a174c81eb657": {
+  "en": "Each estimate line can carry an embodied carbon factor from UK Government and &Ouml;KOBAUDAT data or your own EPDs. For a full assessment, whole life carbon links estimate items to materials and covers stages A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 and D, following the RICS Professional Standard (2nd edition) and BS EN 15978. You confirm any uncertain match.",
   "kind": "html"
  },
  "67c65e07af11": {
@@ -151,8 +151,8 @@
   "en": "UK Government, &Ouml;KOBAUDAT and your own EPD factors",
   "kind": "html"
  },
- "64af56aaa936": {
-  "en": "Whole life carbon, A1&ndash;A5 to D <1>Beta</1>",
+ "e447ac87c187": {
+  "en": "Whole life carbon, A1&ndash;A5 to D",
   "kind": "html"
  },
  "b3740b560e2e": {
@@ -307,8 +307,8 @@
   "en": "Is the whole life carbon assessment RICS compliant?",
   "kind": "json"
  },
- "a5f79deb2883": {
-  "en": "It follows the RICS Professional Standard for whole life carbon assessment (2nd edition) and BS EN 15978 life-cycle stages. It is in beta, and formal submissions should still be reviewed by a qualified assessor.",
+ "1e682619a3c4": {
+  "en": "It follows the RICS Professional Standard for whole life carbon assessment (2nd edition) and BS EN 15978 life-cycle stages. Formal submissions should still be reviewed by a qualified assessor.",
   "kind": "json"
  },
  "b4e1ead195c9": {
@@ -367,8 +367,8 @@
   "en": "<1>Platform</1><2>Who it's for</2><3>Benefits</3><4>How it works</4><5>Pricing</5><6>Insights</6><7>Contact</7><8>7 Day Free Trial</8>",
   "kind": "html"
  },
- "ce157cfc9e54": {
-  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9>",
+ "a6043cca26ba": {
+  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9><10>Integrations</10>",
   "kind": "html"
  },
  "c12663c63c46": {

@@ -331,8 +331,8 @@
   "en": "Lines matched to carbon factors, with a match strictness you set <1>Smart</1>",
   "kind": "html"
  },
- "f6603befe325": {
-  "en": "Whole life carbon assessment, stages A1&ndash;A5 to D <1>Beta</1>",
+ "8c5601dbef0a": {
+  "en": "Whole life carbon assessment, stages A1&ndash;A5 to D",
   "kind": "html"
  },
  "0f636d9b0751": {
@@ -363,8 +363,8 @@
   "en": "Self-serve billing: add users or cancel any time",
   "kind": "html"
  },
- "2e4e6701a6a2": {
-  "en": "<1>Smart</1> checks your work using your own data. <2>New</2> added in the last few months. <3>Beta</3> included and still being improved.",
+ "b082a28b01b3": {
+  "en": "<1>Smart</1> checks your work using your own data. <2>New</2> added in the last few months.",
   "kind": "html"
  },
  "2622f4cb256d": {
@@ -571,8 +571,8 @@
   "en": "Carbon figures come from the same quantities as the cost, without a separate model.",
   "kind": "html"
  },
- "ac13155052fd": {
-  "en": "Embodied carbon per line · whole life carbon (beta)",
+ "f793c84fa11a": {
+  "en": "Embodied carbon per line · whole life carbon",
   "kind": "html"
  },
  "535cbe502b32": {
@@ -655,8 +655,8 @@
   "en": "<1>Platform</1><2>Who it's for</2><3>Benefits</3><4>How it works</4><5>Pricing</5><6>Insights</6><7>Contact</7><8>7 Day Free Trial</8>",
   "kind": "html"
  },
- "ce157cfc9e54": {
-  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9>",
+ "a6043cca26ba": {
+  "en": "<1>Solutions</1><2>Project management</2><3>Estimating &amp; BOQ</3><4>Supplier management</4><5>Purchase orders</5><6>Cost tracking</6><7>Timesheet app</7><8>Carbon calculator</8><9>Revit add-in</9><10>Integrations</10>",
   "kind": "html"
  },
  "c12663c63c46": {
