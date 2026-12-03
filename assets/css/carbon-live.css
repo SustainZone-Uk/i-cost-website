@@ -194,3 +194,10 @@
   .cl-facts li.cl-pop { animation: clPop .5s cubic-bezier(.2,.8,.2,1) both !important; } .cl-drawn .cl-mix svg { animation: clSpin 1.3s cubic-bezier(.2,.8,.2,1) both !important; }
   .cl-live::before, .cl .cl-nowring { animation: none !important; }
 }
+
+/* easy to find (3 Dec 2026): the link under the carbon page heading, and the button on the short block */
+.cl-jump { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 9px 16px 9px 10px; border-radius: 999px; background: rgba(79,212,223,.1); border: 1px solid rgba(79,212,223,.45); color: #fff; font: 700 14px/1.3 Inter, sans-serif; text-decoration: none; transition: background .25s ease, transform .25s ease; }
+.cl-jump:hover, .cl-jump:focus-visible { background: rgba(79,212,223,.22); transform: translateY(-1px); }
+.cl-jump .cl-live { font: 800 11px Inter, sans-serif; letter-spacing: .07em; text-transform: uppercase; background: rgba(95,211,138,.16); color: #5fd38a; border-radius: 99px; padding: 3px 9px 3px 8px; }
+.cl-more { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 11px 18px; border-radius: 999px; background: linear-gradient(90deg, #3fd6c4, #4fd4df); color: #061b2a; font: 800 14px Inter, sans-serif; text-decoration: none; box-shadow: 0 10px 24px -10px rgba(79,212,223,.7); transition: transform .25s ease, box-shadow .25s ease; }
+.cl-more:hover, .cl-more:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 28px -10px rgba(79,212,223,.85); color: #061b2a; }

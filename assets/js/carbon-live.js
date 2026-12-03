@@ -340,7 +340,7 @@
       ? '<div class="cl-quick"><div><p class="cl-k">Construction · embodied carbon</p><h3>How big is the carbon to build it?</h3><p class="cl-lead">The carbon of making the materials and building it, not the energy a building uses day to day. Pick an example, or type your project\'s figure.</p>'
         + '<div class="cl-chips" role="group" aria-label="Examples"><button type="button" data-ex="b:house:95">3-bed house</button><button type="button" data-ex="b:office:5000">5-storey office</button><button type="button" data-ex="b:school:2500">Primary school</button><button type="button" data-ex="m:concrete:100">100 m³ concrete</button><button type="button" data-ex="m:steel:120">120 t steel</button></div>'
         + '<label class="cl-l" for="clT_' + root._id + '">Or your project\'s figure (tonnes CO₂e)</label><input type="number" min="0" step="any" inputmode="decimal" id="clT_' + root._id + '" data-cl-t placeholder="e.g. 250">'
-        + '<p class="cl-note"><a class="inline-link" href="' + esc(root.getAttribute('data-full') || '/embodied-carbon-calculator/#carbon-live') + '" style="color:#4fd4df">Live graphs, the full calculator and email the result →</a></p></div>'
+        + '<a class="cl-more" href="' + esc(root.getAttribute('data-full') || '/embodied-carbon-calculator/#carbon-live') + '">See the live graphs and the full calculator <span aria-hidden="true">→</span></a></div>'
         + '<div>' + resultHtml(true) + '<div class="cl-cta">' + trial + '</div></div></div>'
       : '<div class="cl-calc"><div class="cl-in"><p class="cl-k">Construction · embodied carbon</p><h3>How big is the carbon to build it?</h3><p class="cl-lead">The carbon of making the materials, getting them to site and building it. Not the heating, lighting or other energy a building uses day to day. Try a building, the materials on a job, or your project\'s own figure.</p>'
         + '<div class="cl-tabs" role="tablist" aria-label="What to measure"><button type="button" role="tab" aria-selected="true" data-tab="b">A building</button><button type="button" role="tab" aria-selected="false" data-tab="m">Materials</button><button type="button" role="tab" aria-selected="false" data-tab="t">I know my figure</button></div>'
@@ -452,6 +452,7 @@
   // English pages only: the /es/ /fr/ /de/ copies (i18n.py) drop the block rather than show English text
   if (!/^en/i.test(document.documentElement.lang || 'en')) {
     document.querySelectorAll('.cl[data-cl]').forEach(function (root) { var sec = root.closest('#carbon-live'); (sec || root).remove(); });
+    document.querySelectorAll('.cl-jump').forEach(function (a) { a.remove(); });
     return;
   }
   document.querySelectorAll('.cl[data-cl]').forEach(function (root) {
