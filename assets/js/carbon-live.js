@@ -234,14 +234,14 @@
 
   // ------------------------------------------------------------------ result (shared)
   function resultHtml(compact) {
-    return '<div class="cl-k">Your carbon</div>'
+    return '<div class="cl-k">Carbon to build it</div>'
       + '<div class="cl-big" data-cl-big aria-live="polite">–</div><div class="cl-note" data-cl-what></div>'
       + '<ul class="cl-facts">'
       + '<li><span class="cl-ic" aria-hidden="true">⏱</span><span data-cl-f1></span></li>'
       + '<li><span class="cl-ic" aria-hidden="true">UK</span><span data-cl-f2></span></li>'
       + (compact ? '' : '<li><span class="cl-ic" aria-hidden="true">%</span><span data-cl-f3></span></li>')
       + '</ul>'
-      + (compact ? '' : '<div class="cl-ladder" data-cl-ladder role="img" aria-label="Your carbon next to a UK person, the UK, world construction and the world"></div>'
+      + (compact ? '' : '<div class="cl-ladder" data-cl-ladder role="img" aria-label="The carbon to build it next to a UK person, the UK, world construction and the world"></div>'
         + '<div class="cl-note" style="margin-top:4px">Bars on a ×1,000 scale, so the small ones still show.</div>');
   }
   function update(root, t, what) {
@@ -278,20 +278,20 @@
     var chipsM = '<div class="cl-chips" role="group" aria-label="Examples"><button type="button" data-ex="m:concrete:100">Ground slab · 100 m³ concrete</button><button type="button" data-ex="m:steel:120">Steel frame · 120 t</button><button type="button" data-ex="m:brick:10000">10,000 facing bricks</button><button type="button" data-ex="m:board:2000">2,000 m² plasterboard</button></div>';
     var trial = '<a class="cl-btn" href="https://www.i-cost.co.uk/uat/public/register">Measure it properly: free trial</a>';
     var inner = compact
-      ? '<div class="cl-quick"><div><h3>How big is your project\'s carbon?</h3><p class="cl-lead">Pick an example, or type your own figure.</p>'
+      ? '<div class="cl-quick"><div><p class="cl-k">Construction · embodied carbon</p><h3>How big is the carbon to build it?</h3><p class="cl-lead">The carbon of making the materials and building it, not the energy a building uses day to day. Pick an example, or type your project\'s figure.</p>'
         + '<div class="cl-chips" role="group" aria-label="Examples"><button type="button" data-ex="b:house:95">3-bed house</button><button type="button" data-ex="b:office:5000">5-storey office</button><button type="button" data-ex="b:school:2500">Primary school</button><button type="button" data-ex="m:concrete:100">100 m³ concrete</button><button type="button" data-ex="m:steel:120">120 t steel</button></div>'
-        + '<label class="cl-l" for="clT_' + root._id + '">Or your figure (tonnes CO₂e)</label><input type="number" min="0" step="any" inputmode="decimal" id="clT_' + root._id + '" data-cl-t placeholder="e.g. 250">'
+        + '<label class="cl-l" for="clT_' + root._id + '">Or your project\'s figure (tonnes CO₂e)</label><input type="number" min="0" step="any" inputmode="decimal" id="clT_' + root._id + '" data-cl-t placeholder="e.g. 250">'
         + '<p class="cl-note"><a class="inline-link" href="' + esc(root.getAttribute('data-full') || '/embodied-carbon-calculator/#carbon-live') + '" style="color:#4fd4df">Live graphs, the full calculator and email the result →</a></p></div>'
         + '<div>' + resultHtml(true) + '<div class="cl-cta">' + trial + '</div></div></div>'
-      : '<div class="cl-calc"><div class="cl-in"><h3>How big is your carbon?</h3><p class="cl-lead">A building, the materials on a job, or a figure you already have.</p>'
+      : '<div class="cl-calc"><div class="cl-in"><p class="cl-k">Construction · embodied carbon</p><h3>How big is the carbon to build it?</h3><p class="cl-lead">The carbon of making the materials, getting them to site and building it. Not the heating, lighting or other energy a building uses day to day. Try a building, the materials on a job, or your project\'s own figure.</p>'
         + '<div class="cl-tabs" role="tablist" aria-label="What to measure"><button type="button" role="tab" aria-selected="true" data-tab="b">A building</button><button type="button" role="tab" aria-selected="false" data-tab="m">Materials</button><button type="button" role="tab" aria-selected="false" data-tab="t">I know my figure</button></div>'
         + '<div class="cl-pane" data-pane="b" role="tabpanel">' + chipsB + '<div class="cl-row2"><div><label class="cl-l" for="clB_' + root._id + '">Type of building</label><select id="clB_' + root._id + '" data-cl-btype>' + bOpts + '</select></div>'
         + '<div><label class="cl-l" for="clA_' + root._id + '">Floor area (m²)</label><input type="number" min="0" step="any" inputmode="decimal" id="clA_' + root._id + '" data-cl-area value="95"></div></div>'
-        + '<p class="cl-note">Upfront carbon of building it (A1–A5), at a typical figure for today. Most UK projects come in at 450–650 kg CO₂e per m² (RICS).</p></div>'
+        + '<p class="cl-note">Upfront embodied carbon (A1–A5): materials, transport and construction, at a typical figure for today. Most UK projects come in at 450–650 kg CO₂e per m² (RICS). Day-to-day energy once it is in use is not included.</p></div>'
         + '<div class="cl-pane" data-pane="m" role="tabpanel" hidden>' + chipsM + '<div data-cl-mats></div><button type="button" class="cl-add" data-cl-addmat>+ Another material</button>'
-        + '<p class="cl-note">Making the materials (A1–A3), from I-Cost\'s own carbon library (ÖKOBAUDAT and UK Government figures).</p></div>'
-        + '<div class="cl-pane" data-pane="t" role="tabpanel" hidden><label class="cl-l" for="clT_' + root._id + '">Your carbon (tonnes CO₂e)</label><input type="number" min="0" step="any" inputmode="decimal" id="clT_' + root._id + '" data-cl-t placeholder="e.g. a project\'s or your company\'s year">'
-        + '<p class="cl-note">From a carbon report, an EPD, or your company\'s own footprint.</p></div></div>'
+        + '<p class="cl-note">The embodied carbon of making these materials (A1–A3), from I-Cost\'s own carbon library (ÖKOBAUDAT and UK Government figures).</p></div>'
+        + '<div class="cl-pane" data-pane="t" role="tabpanel" hidden><label class="cl-l" for="clT_' + root._id + '">Your project\'s embodied carbon (tonnes CO₂e)</label><input type="number" min="0" step="any" inputmode="decimal" id="clT_' + root._id + '" data-cl-t placeholder="e.g. 1200">'
+        + '<p class="cl-note">From a project carbon report, a whole life carbon assessment or EPDs for its materials.</p></div></div>'
         + '<div class="cl-out">' + resultHtml(false)
         + '<div class="cl-cta">' + trial + '<button type="button" class="cl-btn ghost" data-cl-mailopen aria-expanded="false">Email me this</button></div>'
         + '<p class="cl-note">I-Cost works out the carbon of every line of your estimate, from the same quantities as the cost.</p>'
@@ -317,10 +317,10 @@
       if (compact || current === 't') {
         var tv = parseFloat((root.querySelector('[data-cl-t]') || {}).value);
         if (compact && root._ex) { t = root._ex.t; what = root._ex.what; }
-        if (tv > 0) { t = tv; what = 'Your figure.'; }
+        if (tv > 0) { t = tv; what = 'Your project\'s figure.'; }
       } else if (current === 'b') {
         var b = BUILDINGS.filter(function (x) { return x.k === root.querySelector('[data-cl-btype]').value; })[0], a = parseFloat(root.querySelector('[data-cl-area]').value) || 0;
-        t = a * b.rate / 1000; what = b.n + ', ' + nf(a) + ' m² × ' + b.rate + ' kg CO₂e/m² (typical today)';
+        t = a * b.rate / 1000; what = b.n + ', ' + nf(a) + ' m² × ' + b.rate + ' kg CO₂e/m² (typical carbon to build)';
       } else {
         var parts = [];
         mats.querySelectorAll('.cl-mat').forEach(function (r) {
@@ -337,7 +337,7 @@
       root.querySelectorAll('[data-ex]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-ex') === code); });
       if (compact) {
         var t = 0, w = '';
-        if (p[0] === 'b') { var b = BUILDINGS.filter(function (x) { return x.k === p[1]; })[0]; t = p[2] * b.rate / 1000; w = b.n + ', ' + nf(p[2]) + ' m² (typical today)'; }
+        if (p[0] === 'b') { var b = BUILDINGS.filter(function (x) { return x.k === p[1]; })[0]; t = p[2] * b.rate / 1000; w = b.n + ', ' + nf(p[2]) + ' m² (typical carbon to build)'; }
         else { var m = MATERIALS.filter(function (x) { return x.k === p[1]; })[0]; t = p[2] * m.f / 1000; w = nf(p[2]) + ' ' + m.u + ' ' + m.n; }
         root._ex = { t: t, what: w }; root.querySelector('[data-cl-t]').value = ''; calc(); return;
       }
