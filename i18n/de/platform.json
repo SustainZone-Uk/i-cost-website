@@ -211,5 +211,8 @@
  "fe37726f933d": "IFC-Dateien aus Revit, ArchiCAD, Vectorworks, Tekla oder anderen BIM-Programmen. Mit Revit 2023 bis 2027 ist kein Export nötig: Das kostenlose Add-in I-Cost Model Link sendet die Mengen direkt aus Revit.",
  "bb8ed370badb": "Import von Bluebeam-Aufmaßen",
  "aef655bb27eb": "Ja, aus einem BIM-Modell: Importieren Sie eine IFC-Datei oder senden Sie die Mengen mit dem Add-in I-Cost Model Link aus Revit, und I-Cost summiert die Mengen für Ihre Kalkulation, mit den Geschossen. Sie arbeiten mit PDF-Plänen? Messen Sie sie in Bluebeam Revu und importieren Sie den Export der Markups List (CSV oder XML): I-Cost summiert die Aufmaße nach Plan und Ebene. Oder importieren Sie das vorhandene Leistungsverzeichnis aus Excel oder CSV.",
- "108399713f06": "Datenbank und hochgeladene Dokumente verschlüsselt (256 Bit)"
+ "108399713f06": "Datenbank und hochgeladene Dokumente verschlüsselt (256 Bit)",
+ "250cbd3f9d18": "Jede Kalkulationszeile kann einen Faktor für graue Emissionen aus Daten der britischen Regierung und ÖKOBAUDAT oder aus Ihren eigenen EPDs tragen. Für eine vollständige Bilanz verknüpft die Lebenszyklus-Emissionsbilanz Kalkulationspositionen mit Materialien, berechnet die Gewichte für Sie und deckt die Phasen A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 und D ab, nach dem RICS Professional Standard (2. Auflage) und BS EN 15978. Die Zuordnung kommt mit Tippfehlern und LV-Kürzeln zurecht, und alles Unsichere bestätigen Sie selbst.",
+ "b8c67793efe5": "Lebenszyklus-Emissionen",
+ "a9373864e1aa": "Lebenszyklus-Emissionsbilanzen umfassen die Lebenszyklusphasen A1 bis A5, B1 bis B7, C1 bis C4 und D, nach dem RICS Professional Standard (2. Auflage) und BS EN 15978, mit den Mengen, die bereits in Ihrer Kalkulation stehen."
 }

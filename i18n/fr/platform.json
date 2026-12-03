@@ -211,5 +211,8 @@
  "fe37726f933d": "Les fichiers IFC exportés depuis Revit, ArchiCAD, Vectorworks, Tekla ou d'autres logiciels BIM. Avec Revit 2023 à 2027, inutile d'exporter : le complément gratuit I-Cost Model Link envoie les quantités directement depuis Revit.",
  "bb8ed370badb": "Import des métrés Bluebeam",
  "aef655bb27eb": "Oui, à partir d'une maquette BIM : importez un fichier IFC, ou envoyez les quantités depuis Revit avec le complément I-Cost Model Link, et I-Cost totalise les quantités, en conservant les niveaux, pour votre chiffrage. Vous travaillez sur des plans PDF ? Métrez-les dans Bluebeam Revu et importez l'export de la Markups List (CSV ou XML) : I-Cost totalise les métrés par plan et par calque. Ou importez le DQE dont vous disposez déjà depuis Excel ou CSV.",
- "108399713f06": "Base de données et documents téléversés chiffrés (256 bits)"
+ "108399713f06": "Base de données et documents téléversés chiffrés (256 bits)",
+ "250cbd3f9d18": "Chaque ligne de chiffrage peut porter un facteur de carbone intrinsèque issu des données du gouvernement britannique et d'ÖKOBAUDAT, ou de vos propres EPD. Pour une évaluation complète, le carbone sur le cycle de vie relie les articles du chiffrage aux matériaux, calcule les masses pour vous et couvre les phases A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 et D, selon le RICS Professional Standard (2e édition) et la norme BS EN 15978. L'association tolère les fautes de frappe et les abréviations des DQE, et vous confirmez tout ce qui est incertain.",
+ "b8c67793efe5": "Carbone sur le cycle de vie",
+ "a9373864e1aa": "Les évaluations du carbone sur le cycle de vie couvrent les phases A1 à A5, B1 à B7, C1 à C4 et D, selon le RICS Professional Standard (2e édition) et la norme BS EN 15978, à partir des quantités déjà présentes dans votre chiffrage."
 }

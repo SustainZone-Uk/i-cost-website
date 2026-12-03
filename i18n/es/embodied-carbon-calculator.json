@@ -115,5 +115,10 @@
  "65c821a596ce": "En directo",
  "06d094217887": "El carbono del mundo, ahora mismo.<1/><2>Y el tamaño del suyo.</2>",
  "ee921ebf6cbe": "Cifras en directo de NOAA y National Grid, y una calculadora rápida para un edificio, sus materiales o una cifra que ya tenga.",
- "05ca20684e10": "<1><2>En directo</2> El carbono del mundo ahora mismo, y el tamaño del de su edificio <3>&darr;</3></1>"
+ "05ca20684e10": "<1><2>En directo</2> El carbono del mundo ahora mismo, y el tamaño del de su edificio <3>&darr;</3></1>",
+ "5a0baaf7c5d0": "Calcule el carbono incorporado a partir de las cantidades que ya ha valorado. Cada línea del presupuesto puede llevar un factor de carbono, y las evaluaciones de carbono del ciclo de vida completo abarcan toda la vida del edificio, gratis y sin límite con cualquier paquete de I-Cost.",
+ "bafc2bb8232c": "El carbono del ciclo de vida completo abarca de A1 a D.",
+ "a174c81eb657": "Cada línea del presupuesto puede llevar un factor de carbono incorporado procedente de datos del Gobierno del Reino Unido y de &Ouml;KOBAUDAT, o de sus propias EPD. Para una evaluación completa, el carbono del ciclo de vida completo vincula las partidas del presupuesto con materiales y abarca las etapas A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 y D, siguiendo el RICS Professional Standard (2.ª edición) y la norma BS EN 15978. Usted confirma cualquier asignación dudosa.",
+ "e447ac87c187": "Carbono del ciclo de vida completo, de A1&ndash;A5 a D",
+ "1e682619a3c4": "Sigue el RICS Professional Standard para la evaluación del carbono del ciclo de vida completo (2.ª edición) y las etapas del ciclo de vida de la norma BS EN 15978. Las presentaciones formales deben seguir siendo revisadas por un evaluador cualificado."
 }

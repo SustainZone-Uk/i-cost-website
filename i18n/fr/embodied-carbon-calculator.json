@@ -115,5 +115,10 @@
  "65c821a596ce": "En direct",
  "06d094217887": "Le carbone du monde, en ce moment.<1/><2>Et la taille du vôtre.</2>",
  "ee921ebf6cbe": "Des chiffres en direct de la NOAA et de National Grid, et un calculateur rapide pour un bâtiment, ses matériaux ou un chiffre que vous avez déjà.",
- "05ca20684e10": "<1><2>En direct</2> Le carbone du monde en ce moment, et la taille de celui de votre bâtiment <3>&darr;</3></1>"
+ "05ca20684e10": "<1><2>En direct</2> Le carbone du monde en ce moment, et la taille de celui de votre bâtiment <3>&darr;</3></1>",
+ "5a0baaf7c5d0": "Calculez le carbone intrinsèque à partir des quantités que vous avez déjà chiffrées. Chaque ligne du chiffrage peut porter un facteur carbone, et les analyses du carbone sur le cycle de vie couvrent toute la durée de vie du bâtiment, gratuites et illimitées avec chaque formule I-Cost.",
+ "bafc2bb8232c": "Le carbone sur le cycle de vie couvre de A1 à D.",
+ "a174c81eb657": "Chaque ligne du chiffrage peut porter un facteur de carbone intrinsèque issu des données du gouvernement britannique et d'&Ouml;KOBAUDAT, ou de vos propres EPD. Pour une analyse complète, le carbone sur le cycle de vie relie les postes du chiffrage aux matériaux et couvre les étapes A1&ndash;A5, B1&ndash;B7, C1&ndash;C4 et D, conformément au RICS Professional Standard (2e édition) et à la norme BS EN 15978. Vous confirmez toute correspondance incertaine.",
+ "e447ac87c187": "Carbone sur le cycle de vie, de A1&ndash;A5 à D",
+ "1e682619a3c4": "Elle suit le RICS Professional Standard pour l'analyse du carbone sur le cycle de vie (2e édition) et les étapes du cycle de vie de la norme BS EN 15978. Les dossiers officiels doivent toujours être relus par un évaluateur qualifié."
 }
