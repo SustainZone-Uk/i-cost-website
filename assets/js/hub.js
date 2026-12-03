@@ -23,13 +23,13 @@
     { k: 'design', n: 'Design & programme', c: '#9b8cff', side: 'l', items: [
       { k: 'revit', n: 'Autodesk® Revit®', m: 'R', s: 'free', home: 1, dir: 'in', pulse: ['Walls, floors, doors → estimate'],
         d: 'I-Cost Model Link, a free add-in on the Autodesk App Store, sends your model’s quantities by level and type into the estimate. The model stays on your computer.', w: 'My Account › Connected apps' },
-      { k: 'ifc', n: 'IFC / BIM models', m: 'IFC', s: 'free', dir: 'in', pulse: ['IFC model → quantities'],
+      { k: 'ifc', sn: 'IFC models', n: 'IFC / BIM models', m: 'IFC', s: 'free', dir: 'in', pulse: ['IFC model → quantities'],
         d: 'Open an IFC model in the browser, turn it into estimate lines, then see the model coloured by buying stage or carbon.', w: 'Estimate › Import BIM model' },
       { k: 'bluebeam', n: 'Bluebeam Revu', m: 'BB', s: 'free', home: 1, dir: 'in', pulse: ['Markups → BOQ lines'],
         d: 'Import a Revu Markups List (CSV or XML) as BOQ lines or items, with a preview before anything is saved.', w: 'Estimate › Import BOQ' },
-      { k: 'msproject', n: 'Microsoft Project', m: 'MP', s: 'free', dir: 'out', pulse: ['Programme → MS Project'],
+      { k: 'msproject', sn: 'Microsoft Project', n: 'Microsoft Project', m: 'MP', s: 'free', dir: 'out', pulse: ['Programme → MS Project'],
         d: 'Send the programme to Microsoft Project as an XML file and bring its updated dates back.', w: 'Programme' },
-      { k: 'excel', n: 'Excel, Word & PDF', m: 'XL', s: 'free', home: 1, dir: 'in', pulse: ['BOQ spreadsheet → estimate'],
+      { k: 'excel', sn: 'Excel & PDF', n: 'Excel, Word & PDF', m: 'XL', s: 'free', home: 1, dir: 'in', pulse: ['BOQ spreadsheet → estimate'],
         d: 'Import BOQs and item lists from Excel or CSV; download estimates, orders and reports as Excel, Word or PDF.', w: 'Estimate › Import BOQ, and every report' }
     ] },
     { k: 'ai', n: 'AI assistants', c: '#f0559a', side: 'l', items: [
@@ -45,23 +45,23 @@
         d: 'The same news in a Slack channel of your choice.', w: 'My Account › Connected apps' },
       { k: 'gchat', n: 'Google Chat', m: 'GC', s: 'free', dir: 'out', pulse: ['Delivery booked → Google Chat'],
         d: 'The same news in a Google Chat space.', w: 'My Account › Connected apps' },
-      { k: 'calendar', n: 'Outlook, Google & iPhone calendars', m: 'Cal', s: 'free', home: 1, dir: 'out', pulse: ['Delivery Tue 8:00 → your calendar'],
+      { k: 'calendar', sn: 'Calendars', n: 'Outlook, Google & iPhone calendars', m: 'Cal', s: 'free', home: 1, dir: 'out', pulse: ['Delivery Tue 8:00 → your calendar'],
         d: 'Deliveries and due dates appear in the calendar you already use, and keep themselves up to date.', w: 'My Account › Connected apps' },
-      { k: 'whatsapp', n: 'WhatsApp & email', m: 'WA', s: 'free', home: 1, dir: 'out', pulse: ['PO 0142 shared on WhatsApp'],
+      { k: 'whatsapp', sn: 'WhatsApp & email', n: 'WhatsApp & email', m: 'WA', s: 'free', home: 1, dir: 'out', pulse: ['PO 0142 shared on WhatsApp'],
         d: 'Share an order or a site request by WhatsApp, email or your phone’s share button, with a PDF.', w: 'Purchase orders and site requests › Share' },
-      { k: 'push', n: 'Phone notifications', m: '🔔', s: 'free', dir: 'out', pulse: ['Delivery arriving → your phone'],
+      { k: 'push', sn: 'Phone alerts', n: 'Phone notifications', m: '🔔', s: 'free', dir: 'out', pulse: ['Delivery arriving → your phone'],
         d: 'I-Cost’s notices pop up on your phone like a text message.', w: 'My Account › Connected apps' },
-      { k: 'maps', n: 'Google Maps directions', m: 'GM', s: 'free', dir: 'out', pulse: ['Directions to site'],
+      { k: 'maps', sn: 'Google Maps', n: 'Google Maps directions', m: 'GM', s: 'free', dir: 'out', pulse: ['Directions to site'],
         d: 'Directions to the site from orders, site requests and delivery scans.', w: 'Orders, site requests, deliveries' },
-      { k: 'google', n: 'Sign in with Google', m: 'G', s: 'free', dir: 'in', pulse: ['Signed in with Google ✓'],
+      { k: 'google', sn: 'Google sign-in', n: 'Sign in with Google', m: 'G', s: 'free', dir: 'in', pulse: ['Signed in with Google ✓'],
         d: 'Sign in with your Google account instead of a password.', w: 'Sign-in page' }
     ] },
     { k: 'data', n: 'Checks & live data', c: '#f5b942', side: 'r', items: [
       { k: 'ch', n: 'Companies House', m: 'CH', s: 'free', home: 1, dir: 'in', pulse: ['Supplier: Active ✓'],
         d: 'Check a supplier’s company in one click when you find suppliers nearby.', w: 'Suppliers › Find suppliers nearby' },
-      { k: 'postcode', n: 'Postcode lookup', m: 'PC', s: 'free', dir: 'in', pulse: ['AL10 9AB → Hatfield'],
+      { k: 'postcode', sn: 'Postcodes', n: 'Postcode lookup', m: 'PC', s: 'free', dir: 'in', pulse: ['AL10 9AB → Hatfield'],
         d: 'Type a postcode and the town fills itself in on the project form.', w: 'Projects › New project' },
-      { k: 'weather', n: 'Weather forecast', m: '☁', s: 'free', home: 1, dir: 'in', pulse: ['Frost Thursday: pour Friday'],
+      { k: 'weather', sn: 'Weather', n: 'Weather forecast', m: '☁', s: 'free', home: 1, dir: 'in', pulse: ['Frost Thursday: pour Friday'],
         d: 'The delivery calendar shows the weather at each site, with frost, heavy rain and strong wind warnings (MET Norway).', w: 'Orders & deliveries › Delivery calendar' }
     ] }
   ];
@@ -132,7 +132,7 @@
     var free = all.filter(function (x) { return x.it.s !== 'soon'; }).length, soon = all.length - free;
     var card = function (x) {
       return '<div class="hub-g" data-g="' + x.g.k + '" style="--gc:' + x.g.c + '"><h3><i></i>' + esc(x.g.n) + '</h3><div class="hub-chips">'
-        + x.items.map(function (it) { return '<button type="button" class="hub-n" data-k="' + it.k + '">' + badge(it, x.g) + '<span class="hub-nn">' + esc(it.n) + '</span>' + tag(it) + '</button>'; }).join('')
+        + x.items.map(function (it) { return '<button type="button" class="hub-n" data-k="' + it.k + '">' + badge(it, x.g) + '<span class="hub-nn">' + esc(it.sn || it.n) + '</span>' + tag(it) + '</button>'; }).join('')
         + '</div></div>';
     };
     var side = function (s) { return groups.filter(function (x) { return x.g.side === s; }).map(card).join(''); };
