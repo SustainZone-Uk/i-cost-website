@@ -412,7 +412,7 @@
       root.querySelectorAll('.cl-chart').forEach(function (c) { c.classList.add('cl-drawn'); });
     };
     if (reduced || !('IntersectionObserver' in window)) { show(); return; }
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { show(); io.disconnect(); } }); }, { threshold: 0.15 });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { show(); io.disconnect(); } }); }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });   // any part in view (a tall block on a short screen never reaches 15%)
     io.observe(root);
   });
 })();
