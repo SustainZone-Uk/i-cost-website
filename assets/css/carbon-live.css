@@ -1,0 +1,171 @@
+/* Carbon, live: live figures + "how big is your carbon" calculator (carbon page full, homepage compact).
+   Works with homepage.css (fonts, .shell, .section.dark). All colours meet WCAG AA on the dark panel. */
+.cl { --cl-bg: #061b2a; --cl-panel: #0a2637; --cl-panel2: #0d3042; --cl-line: rgba(255,255,255,.12); --cl-text: #e6eef3; --cl-muted: #a9bac5;
+  --cl-cyan: #4fd4df; --cl-teal: #3fd6c4; --cl-pink: #f0559a; --cl-amber: #f5b942; --cl-red: #ff7a7a; --cl-green: #5fd38a; color: var(--cl-text); }
+.cl * { box-sizing: border-box; }
+.cl-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 26px 0 22px; }
+.cl-tile { position: relative; background: var(--cl-panel); border: 1px solid var(--cl-line); border-radius: 16px; padding: 16px 18px 14px; min-height: 150px; overflow: hidden; }
+.cl-tile .cl-k { font: 700 12px/1.3 Inter, Arial, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--cl-muted); display: flex; align-items: center; gap: 8px; }
+.cl-live { display: inline-flex; align-items: center; gap: 5px; color: var(--cl-green); font-weight: 800; }
+.cl-live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cl-green); box-shadow: 0 0 0 0 rgba(95,211,138,.6); animation: clPulse 1.8s infinite; }
+@keyframes clPulse { 0% { box-shadow: 0 0 0 0 rgba(95,211,138,.55); } 70% { box-shadow: 0 0 0 8px rgba(95,211,138,0); } 100% { box-shadow: 0 0 0 0 rgba(95,211,138,0); } }
+.cl-tile .cl-v { font: 800 clamp(26px, 2.6vw, 38px)/1.05 "Barlow Condensed", Inter, sans-serif; color: #fff; margin: 10px 0 4px; font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+.cl-tile .cl-v small { font-size: .5em; font-weight: 700; color: var(--cl-muted); margin-left: 4px; }
+.cl-tile .cl-s { font: 500 13px/1.45 Inter, Arial, sans-serif; color: var(--cl-muted); }
+.cl-tile .cl-s b { color: var(--cl-text); font-weight: 650; }
+.cl-spark { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; opacity: .55; pointer-events: none; }
+.cl-tile.has-spark { padding-bottom: 52px; }
+.cl-tile.has-spark .cl-s { position: relative; z-index: 1; }
+.cl-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font: 800 11px/1.6 Inter, sans-serif; text-transform: uppercase; letter-spacing: .04em; vertical-align: 3px; }
+.cl-bar34 { height: 8px; border-radius: 99px; background: rgba(255,255,255,.1); margin: 10px 0 8px; overflow: hidden; }
+.cl-bar34 i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--cl-teal), var(--cl-cyan)); border-radius: 99px; transition: width 1.3s cubic-bezier(.2,.8,.2,1) .2s; }
+.cl-on .cl-bar34 i { width: 34%; }
+.cl-yr { height: 3px; border-radius: 99px; background: rgba(255,255,255,.08); margin: 2px 0 8px; overflow: hidden; }
+.cl-yr i { display: block; height: 100%; background: linear-gradient(90deg, #4fd4df, #f0559a); }
+.cl-spark { opacity: .8; }
+.cl-spark .cl-area, .cl-chart .cl-area { fill: rgba(79,212,223,.12); stroke: none; opacity: 0; transition: opacity 1s ease .9s; }
+.cl-on .cl-area { opacity: 1; }
+.cl .cl-draw { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.cl-on .cl-draw { animation: clDraw 1.6s cubic-bezier(.4,0,.2,1) forwards; }
+.cl-on .cl-draw.slow { animation-duration: 2.4s; }
+@keyframes clDraw { to { stroke-dashoffset: 0; } }
+
+/* entrance: tiles and panels slide in, one after another */
+.cl .cl-tile, .cl .cl-chart, .cl .cl-calc, .cl .cl-quick { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.cl.cl-on .cl-tile, .cl.cl-on .cl-chart, .cl.cl-on .cl-calc, .cl.cl-on .cl-quick { opacity: 1; transform: none; }
+.cl.cl-on .cl-tile:nth-child(2) { transition-delay: .1s; } .cl.cl-on .cl-tile:nth-child(3) { transition-delay: .2s; } .cl.cl-on .cl-tile:nth-child(4) { transition-delay: .3s; }
+.cl.cl-on .cl-chart:nth-child(1) { transition-delay: .25s; } .cl.cl-on .cl-chart:nth-child(2) { transition-delay: .35s; } .cl.cl-on .cl-chart:nth-child(3) { transition-delay: .45s; }
+.cl.cl-on .cl-calc, .cl.cl-on .cl-quick { transition-delay: .3s; }
+.cl-facts li.cl-pop { animation: clPop .5s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes clPop { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+.cl-chips button.on { background: rgba(79,212,223,.28); border-color: var(--cl-cyan); color: #fff; }
+
+/* live graphs */
+.cl-charts { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 14px; margin: 0 0 22px; }
+.cl-chart { margin: 0; background: var(--cl-panel); border: 1px solid var(--cl-line); border-radius: 18px; padding: 16px 18px 12px; }
+.cl-chart.wide { grid-column: 1 / -1; }
+.cl-chart figcaption { display: grid; gap: 2px; margin-bottom: 6px; }
+.cl-chart figcaption b { font: 800 18px/1.2 "Barlow Condensed", Inter, sans-serif; color: #fff; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; }
+.cl-chart figcaption b .cl-live { font: 800 11px Inter, sans-serif; letter-spacing: .07em; text-transform: uppercase; }
+.cl-chart figcaption span { font: 500 12.5px/1.4 Inter, sans-serif; color: var(--cl-muted); }
+.cl-plot { position: relative; }
+.cl-plot svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+.cl-chart .cl-gl { stroke: rgba(255,255,255,.07); stroke-width: 1; }
+.cl-chart .cl-ax { fill: #8fa3b1; font: 600 11px Inter, sans-serif; }
+.cl-chart .cl-lab { fill: #fff; font: 700 12px Inter, sans-serif; }
+.cl-chart .cl-fc { fill: none; stroke: #f5b942; stroke-width: 2; stroke-dasharray: 5 5; opacity: 0; transition: opacity .8s ease 1.4s; }
+.cl-on .cl-chart .cl-fc { opacity: .7; }
+.cl-chart .cl-nowline { stroke: rgba(255,255,255,.25); stroke-dasharray: 3 4; }
+.cl .cl-now { fill: #4fd4df; } .cl .cl-now.amber { fill: #f5b942; }
+.cl .cl-nowring { fill: none; stroke: #4fd4df; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: clRing 2s ease-out infinite; }
+.cl .cl-nowring.amber { stroke: #f5b942; }
+@keyframes clRing { from { transform: scale(1); opacity: .9; } to { transform: scale(3.2); opacity: 0; } }
+.cl .cl-best { fill: #5fd38a; stroke: #061b2a; stroke-width: 2; }
+.cl .cl-guide { stroke: rgba(255,255,255,.35); stroke-width: 1; opacity: 0; }
+.cl .cl-hdot { fill: #fff; stroke: #061b2a; stroke-width: 2; opacity: 0; }
+.cl-hovering .cl-guide, .cl-hovering .cl-hdot { opacity: 1; }
+.cl-tip { position: absolute; transform: translate(-50%, -100%); background: #fff; color: #0b1b31; padding: 5px 9px; border-radius: 8px; font: 500 12.5px Inter, sans-serif; white-space: nowrap; pointer-events: none; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.cl-tip b { font-weight: 800; }
+.cl-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.cl-mix { display: grid; grid-template-columns: 150px 1fr; gap: 16px; align-items: center; margin-top: 6px; }
+.cl-mix svg { width: 150px; height: 150px; }
+.cl-drawn .cl-mix svg { animation: clSpin 1.3s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes clSpin { from { transform: rotate(-160deg) scale(.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.cl .cl-arc { fill: none; stroke-width: 16; transform: rotate(-90deg); transform-origin: 60px 60px; }
+.cl .cl-mixv { fill: #fff; font: 800 24px "Barlow Condensed", Inter, sans-serif; }
+.cl .cl-mixs { fill: #a9bac5; font: 600 8.5px Inter, sans-serif; }
+.cl-mix ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cl-mix li { display: flex; align-items: center; font: 600 13px Inter, sans-serif; color: var(--cl-text); }
+.cl-mix li b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.cl-out .cl-k, .cl-quick .cl-k { font: 700 12px Inter, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--cl-muted); }
+
+/* calculator */
+.cl-calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 0; background: var(--cl-panel); border: 1px solid var(--cl-line); border-radius: 20px; overflow: hidden; }
+.cl-in { padding: 22px 24px; border-right: 1px solid var(--cl-line); }
+.cl-out { padding: 22px 24px; background: linear-gradient(160deg, #0b2d40 0%, #082233 100%); }
+.cl h3 { font: 800 24px/1.15 "Barlow Condensed", Inter, sans-serif; color: #fff; margin: 0 0 4px; letter-spacing: .01em; }
+.cl .cl-lead { margin: 0 0 14px; color: var(--cl-muted); font: 500 14px/1.5 Inter, sans-serif; }
+.cl-tabs { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+.cl-tabs button { flex: 1 1 auto; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--cl-line); background: transparent; color: var(--cl-text); font: 700 14px Inter, sans-serif; cursor: pointer; }
+.cl-tabs button[aria-selected="true"] { background: var(--cl-cyan); border-color: var(--cl-cyan); color: #052030; }
+.cl-tabs button:focus-visible, .cl-chips button:focus-visible, .cl input:focus-visible, .cl select:focus-visible, .cl .cl-btn:focus-visible { outline: 3px solid #ffd166; outline-offset: 2px; }
+.cl-pane[hidden] { display: none; }
+.cl label.cl-l { display: block; font: 700 13px Inter, sans-serif; color: var(--cl-text); margin: 10px 0 5px; }
+.cl input[type=number], .cl input[type=text], .cl input[type=email], .cl select { width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.22); background: #071e2c; color: #fff; font: 500 15px Inter, sans-serif; }
+.cl select option { color: #0b1b31; }
+.cl-row2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; }
+.cl-mat { display: grid; grid-template-columns: 1.6fr 1fr auto; gap: 8px; align-items: end; margin-bottom: 8px; }
+.cl-mat .cl-l { white-space: nowrap; }
+.cl-mat .cl-unit { font: 600 12px Inter, sans-serif; color: var(--cl-muted); display: block; margin-top: 4px; }
+.cl-mat .cl-x { border: 0; background: transparent; color: var(--cl-muted); font-size: 20px; line-height: 1; padding: 10px 6px; cursor: pointer; }
+.cl-add { border: 1px dashed rgba(255,255,255,.3); background: transparent; color: var(--cl-cyan); border-radius: 10px; padding: 8px 12px; font: 700 13px Inter, sans-serif; cursor: pointer; }
+.cl-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
+.cl-chips button { padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(79,212,223,.45); background: rgba(79,212,223,.08); color: var(--cl-text); font: 600 12.5px Inter, sans-serif; cursor: pointer; }
+.cl-chips button:hover { background: rgba(79,212,223,.18); }
+.cl-note { font: 500 12px/1.45 Inter, sans-serif; color: var(--cl-muted); margin: 8px 0 0; }
+
+.cl-big { font: 800 clamp(40px, 4.6vw, 60px)/1 "Barlow Condensed", Inter, sans-serif; color: #fff; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+.cl-big small { font-size: .42em; color: var(--cl-muted); font-weight: 700; margin-left: 6px; }
+.cl-facts { list-style: none; padding: 0; margin: 12px 0 16px; display: grid; gap: 8px; }
+.cl-facts li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; font: 500 14.5px/1.45 Inter, sans-serif; color: var(--cl-text); }
+.cl-facts li b { color: #fff; }
+.cl-facts .cl-ic { width: 30px; height: 30px; border-radius: 9px; background: rgba(79,212,223,.12); color: var(--cl-cyan); display: grid; place-items: center; font: 800 14px Inter, sans-serif; }
+
+/* scale: every step x1,000 */
+.cl-scale { position: relative; margin: 8px 0 6px; padding: 44px 0 40px; }
+.cl-scale .cl-axis { position: relative; height: 10px; border-radius: 99px; background: linear-gradient(90deg, #12a39a 0%, #1fb3d6 45%, #f5b942 75%, #ff7a7a 100%); opacity: .9; }
+.cl-scale .cl-tick { position: absolute; top: 12px; transform: translateX(-50%); font: 600 10.5px Inter, sans-serif; color: var(--cl-muted); white-space: nowrap; }
+.cl-pin { position: absolute; top: 0; transform: translateX(-50%); text-align: center; white-space: nowrap; font: 700 11.5px/1.2 Inter, sans-serif; color: var(--cl-text); transition: left .6s cubic-bezier(.2,.8,.2,1); }
+.cl-pin::after { content: ""; display: block; width: 2px; height: 14px; background: currentColor; margin: 3px auto 0; opacity: .7; }
+.cl-pin.below { top: auto; bottom: 0; }
+.cl-pin.below::after { display: none; }
+.cl-pin.below::before { content: ""; display: block; width: 2px; height: 14px; background: currentColor; margin: 0 auto 3px; opacity: .7; }
+.cl-pin.you { color: #fff; z-index: 2; }
+.cl-pin.you span { background: var(--cl-pink); color: #fff; padding: 2px 8px; border-radius: 999px; }
+
+.cl-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 6px; }
+.cl .cl-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 12px; border: 0; background: #c8125e; color: #fff; font: 800 15px Inter, sans-serif; text-decoration: none; cursor: pointer; }
+.cl .cl-btn:hover { background: #ad0f52; }
+.cl .cl-btn.ghost { background: transparent; border: 1px solid rgba(255,255,255,.35); }
+.cl-mail { margin-top: 14px; padding: 14px; border: 1px solid var(--cl-line); border-radius: 14px; background: rgba(255,255,255,.03); }
+.cl-mail[hidden] { display: none; }
+.cl-mail .cl-row2 { margin-bottom: 4px; }
+.cl-mail .cl-consent { display: flex; gap: 8px; align-items: flex-start; font: 500 12.5px/1.4 Inter, sans-serif; color: var(--cl-muted); margin: 8px 0 10px; }
+.cl-ok { color: var(--cl-green); font: 700 14px Inter, sans-serif; margin-top: 8px; }
+.cl-src { margin-top: 18px; font: 500 12.5px/1.55 Inter, sans-serif; color: var(--cl-muted); }
+.cl-src summary { cursor: pointer; color: var(--cl-text); font-weight: 700; }
+.cl-src ul { margin: 8px 0 0 18px; padding: 0; }
+.cl-src a { color: var(--cl-cyan); }
+
+/* ladder: yours next to a UK person, the UK, world construction, the world (log scale) */
+.cl-ladder { display: grid; gap: 7px; margin: 6px 0 2px; }
+.cl-rung { display: grid; grid-template-columns: minmax(118px, 34%) 1fr auto; gap: 10px; align-items: center; font: 600 12.5px/1.3 Inter, sans-serif; color: var(--cl-muted); }
+.cl-rt { height: 10px; border-radius: 99px; background: rgba(255,255,255,.07); overflow: hidden; }
+.cl-rt i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #1fb3d6, #4fd4df); transition: width .6s cubic-bezier(.2,.8,.2,1); }
+.cl-rv { font-variant-numeric: tabular-nums; color: var(--cl-text); min-width: 64px; text-align: right; }
+.cl-rung.you { color: #fff; }
+.cl-rung.you .cl-rl { font-weight: 800; }
+.cl-rung.you .cl-rt i { background: linear-gradient(90deg, #c8125e, #f0559a); }
+
+/* compact (homepage) */
+.cl.compact .cl-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 18px; }
+.cl.compact .cl-quick { background: var(--cl-panel); border: 1px solid var(--cl-line); border-radius: 18px; padding: 18px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: center; }
+.cl.compact .cl-quick .cl-big { font-size: clamp(34px, 3.6vw, 48px); }
+.cl.compact .cl-facts { margin: 8px 0 10px; }
+
+@media (max-width: 1100px) { .cl-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cl.compact .cl-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .cl-charts { grid-template-columns: 1fr; } .cl-mix { grid-template-columns: 120px 1fr; } .cl-mix svg { width: 120px; height: 120px; } .cl-calc, .cl.compact .cl-quick { grid-template-columns: 1fr; } .cl-in { border-right: 0; border-bottom: 1px solid var(--cl-line); } .cl.compact .cl-tiles { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .cl-tiles { grid-template-columns: 1fr; } .cl-in, .cl-out { padding: 18px 16px; } .cl-row2 { grid-template-columns: 1fr; } .cl-pin { font-size: 10px; } }
+/* Reduced motion: homepage.css switches every animation off (!important), and the owner's PC has reduced motion on.
+   As anim.css does, the gentle ones come back here: fades, graph lines drawing, bars filling. The looping pulses stay off. */
+@media (prefers-reduced-motion: reduce) {
+  .cl .cl-tile, .cl .cl-chart, .cl .cl-calc, .cl .cl-quick { transition: opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1) !important; }
+  .cl.cl-on .cl-tile:nth-child(2) { transition-delay: .1s !important; } .cl.cl-on .cl-tile:nth-child(3) { transition-delay: .2s !important; } .cl.cl-on .cl-tile:nth-child(4) { transition-delay: .3s !important; }
+  .cl.cl-on .cl-chart:nth-child(1) { transition-delay: .25s !important; } .cl.cl-on .cl-chart:nth-child(2) { transition-delay: .35s !important; } .cl.cl-on .cl-chart:nth-child(3) { transition-delay: .45s !important; }
+  .cl.cl-on .cl-calc, .cl.cl-on .cl-quick { transition-delay: .3s !important; }
+  .cl-on .cl-draw { animation: clDraw 1.6s cubic-bezier(.4,0,.2,1) forwards !important; } .cl-on .cl-draw.slow { animation-duration: 2.4s !important; }
+  .cl-spark .cl-area, .cl-chart .cl-area { transition: opacity 1s ease .9s !important; } .cl-chart .cl-fc { transition: opacity .8s ease 1.4s !important; }
+  .cl-bar34 i { transition: width 1.3s cubic-bezier(.2,.8,.2,1) .2s !important; } .cl-rt i { transition: width .6s cubic-bezier(.2,.8,.2,1) !important; } .cl-pin { transition: left .6s cubic-bezier(.2,.8,.2,1) !important; }
+  .cl-facts li.cl-pop { animation: clPop .5s cubic-bezier(.2,.8,.2,1) both !important; } .cl-drawn .cl-mix svg { animation: clSpin 1.3s cubic-bezier(.2,.8,.2,1) both !important; }
+  .cl-live::before, .cl .cl-nowring { animation: none !important; }
+}
