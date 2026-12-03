@@ -13,7 +13,7 @@
 .cl-tile .cl-v small { font-size: .5em; font-weight: 700; color: var(--cl-muted); margin-left: 4px; }
 .cl-tile .cl-s { font: 500 13px/1.45 Inter, Arial, sans-serif; color: var(--cl-muted); }
 .cl-tile .cl-s b { color: var(--cl-text); font-weight: 650; }
-.cl-spark { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; opacity: .55; pointer-events: none; }
+.cl-spark { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 46px; border-radius: 0 0 17px 17px; opacity: .55; pointer-events: none; }
 .cl-tile.has-spark { padding-bottom: 52px; }
 .cl-tile.has-spark .cl-s { position: relative; z-index: 1; }
 .cl-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font: 800 11px/1.6 Inter, sans-serif; text-transform: uppercase; letter-spacing: .04em; vertical-align: 3px; }
