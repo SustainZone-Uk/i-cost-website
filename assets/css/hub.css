@@ -169,3 +169,4 @@
 .int-hero .hub-detail { margin-top: 18px; }
 @media (max-width: 1100px) { .int-hero .hub-stage { grid-template-columns: minmax(0, 1fr) 160px minmax(0, 1fr); gap: 36px; } }
 @media (max-width: 860px) { .int-hero .hub-stage { grid-template-columns: 1fr; gap: 12px; } .int-hero .hub-core { width: 160px; } }
+@media (max-width: 1320px) and (min-width: 1101px) { .int-hero .hub-stage { grid-template-columns: minmax(0, 1fr) 170px minmax(0, 1fr); gap: 34px; } .int-hero .hub-n { font-size: 12px; } }
