@@ -271,4 +271,31 @@
     io.observe(root);
   }
   document.querySelectorAll('.hub[data-hub]').forEach(mount);
+  // the header picture on the Integrations page: I-Cost's own screens for each kind of integration, one after another,
+  // with the apps it works with popping up around the frame (no third-party screens or logos: their rules)
+  var SCREENS = [
+    { img: '/assets/images/live/xero.webp', w: 1100, h: 692, t: 'I-Cost · Bills for Xero', cap: 'Approved invoices go straight to your accounts', apps: ['xero', 'sage', 'qbo'] },
+    { img: '/assets/images/live/revit-send.webp', w: 620, h: 708, t: 'I-Cost Model Link · in Revit', cap: 'Model quantities into the estimate', apps: ['revit', 'ifc'] },
+    { img: '/assets/images/modules/est-import.webp', w: 1100, h: 849, t: 'I-Cost · Import BOQ', cap: 'Spreadsheets and markups become priced lines', apps: ['excel', 'bluebeam'] },
+    { img: '/assets/images/live/programme.webp', w: 1100, h: 473, t: 'I-Cost · Programme', cap: 'Dates out to Project, news to your team', apps: ['msproject', 'calendar', 'teams'] }
+  ];
+  function screens(o) {
+    var find = function (k) { var r = null; G.forEach(function (g) { g.items.forEach(function (it) { if (it.k === k) r = { it: it, g: g }; }); }); return r; };
+    o.innerHTML = '<div class="hs-frame"><div class="hs-bar"><i></i><i></i><i></i><span data-hs-t>' + esc(SCREENS[0].t) + '</span><b>Live</b></div><div class="hs-shots">'
+      + SCREENS.map(function (s, i) { return '<img src="' + s.img + '" alt="" width="' + s.w + '" height="' + s.h + '"' + (i ? ' loading="lazy"' : '') + ' class="' + (s.h > s.w ? 'tall' : '') + '">'; }).join('')
+      + '</div><p class="hs-cap" data-hs-cap></p></div><div class="hs-chips" data-hs-chips></div><div class="hs-dots">' + SCREENS.map(function () { return '<i></i>'; }).join('') + '</div>';
+    var shots = o.querySelectorAll('.hs-shots img'), dots = o.querySelectorAll('.hs-dots i'), chips = o.querySelector('[data-hs-chips]'), i = -1;
+    var spots = ['left:0;top:14%', 'right:0;top:30%', 'left:2%;top:68%', 'right:2%;top:80%'];   // inside the picture's edges, never off the page
+    function go() {
+      i = (i + 1) % SCREENS.length; var s = SCREENS[i];
+      shots.forEach(function (im, j) { im.classList.toggle('on', j === i); }); dots.forEach(function (d, j) { d.classList.toggle('on', j === i); });
+      o.querySelector('[data-hs-t]').textContent = s.t;
+      var cap = o.querySelector('[data-hs-cap]'); cap.textContent = s.cap; cap.classList.remove('go'); void cap.offsetWidth; cap.classList.add('go');
+      chips.innerHTML = s.apps.map(function (k, j) { var x = find(k); if (!x) return ''; var sp = spots[j % spots.length];
+        return '<span class="hs-chip" style="' + sp + ';--gc:' + x.g.c + ';animation-delay:' + (0.5 + j * 0.35) + 's">' + badge(x.it, x.g) + esc(x.it.n) + '</span>'; }).join('');
+    }
+    go(); setInterval(function () { if (!document.hidden) go(); }, 4800);
+  }
+  document.querySelectorAll('[data-hub-screens]').forEach(screens);
+
 })();
