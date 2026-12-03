@@ -85,6 +85,44 @@
     var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), r = (hi - lo) || 1;
     return [lo - r * (padFrac || 0.12), hi + r * (padFrac || 0.12)];
   }
+  // smooth line through the points (monotone cubic: no bumps above or below the real values)
+  function smooth(xy) {
+    var n = xy.length, f = function (v) { return v.toFixed(1); };
+    if (n < 3) return xy.map(function (c, i) { return (i ? 'L' : 'M') + f(c[0]) + ',' + f(c[1]); }).join('');
+    var m = [], t = [], i;
+    for (i = 0; i < n - 1; i++) m[i] = (xy[i + 1][1] - xy[i][1]) / ((xy[i + 1][0] - xy[i][0]) || 1e-6);
+    t[0] = m[0]; t[n - 1] = m[n - 2];
+    for (i = 1; i < n - 1; i++) t[i] = m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2;
+    for (i = 0; i < n - 1; i++) {
+      if (m[i] === 0) { t[i] = t[i + 1] = 0; continue; }
+      var a = t[i] / m[i], b = t[i + 1] / m[i], s = a * a + b * b;
+      if (s > 9) { var k = 3 / Math.sqrt(s); t[i] = k * a * m[i]; t[i + 1] = k * b * m[i]; }
+    }
+    var d = 'M' + f(xy[0][0]) + ',' + f(xy[0][1]);
+    for (i = 0; i < n - 1; i++) {
+      var dx = (xy[i + 1][0] - xy[i][0]) / 3;
+      d += 'C' + f(xy[i][0] + dx) + ',' + f(xy[i][1] + t[i] * dx) + ' ' + f(xy[i + 1][0] - dx) + ',' + f(xy[i + 1][1] - t[i + 1] * dx) + ' ' + f(xy[i + 1][0]) + ',' + f(xy[i + 1][1]);
+    }
+    return d;
+  }
+  // a top-to-bottom fade for the area under a line
+  function fade(id, col, top) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + col + '" stop-opacity="' + (top || 0.38) + '"/><stop offset="1" stop-color="' + col + '" stop-opacity="0"/></linearGradient>'; }
+  // a white label in a rounded pill
+  function pill(x, y, text, anchor) {
+    var w = text.length * 6.6 + 16, x0 = anchor === 'end' ? x - w : anchor === 'middle' ? x - w / 2 : x;
+    return '<g class="cl-pill"><rect x="' + x0.toFixed(1) + '" y="' + (y - 13) + '" width="' + w.toFixed(1) + '" height="21" rx="10.5"/><text x="' + (x0 + w / 2).toFixed(1) + '" y="' + (y + 1.5) + '" text-anchor="middle">' + text + '</text></g>';
+  }
+  // UK grid colours: red when dirty, amber, then green and cyan when clean (g CO2/kWh)
+  var GRID_STOPS = [[320, '#ff6b6b'], [230, '#f5b942'], [150, '#d4dc55'], [90, '#5fd38a'], [40, '#4fd4df']];
+  function gridCol(v) {   // blended between the stops, like the line's own gradient
+    var S = GRID_STOPS, hex = function (c) { return [1, 3, 5].map(function (k) { return parseInt(c.substr(k, 2), 16); }); };
+    if (v >= S[0][0]) return S[0][1]; if (v <= S[S.length - 1][0]) return S[S.length - 1][1];
+    for (var i = 0; i < S.length - 1; i++) if (v <= S[i][0] && v >= S[i + 1][0]) {
+      var f = (S[i][0] - v) / (S[i][0] - S[i + 1][0]), a = hex(S[i][1]), b = hex(S[i + 1][1]);
+      return '#' + a.map(function (x, k) { return ('0' + Math.round(x + (b[k] - x) * f).toString(16)).slice(-2); }).join('');
+    }
+    return S[0][1];
+  }
 
   // ------------------------------------------------------------------ live tiles
   function tiles(root, compact) {
@@ -118,7 +156,8 @@
       if (s.length > 2) {
         var vs = s.map(function (x) { return x[1]; }), r = niceRange(vs, 0.05);
         var pl = plot(vs.map(function (y, i) { return [i / (vs.length - 1), y]; }), { w: 300, h: 46, pad: [4, 0, 2, 0] }, r[0], r[1]);
-        root.querySelector('[data-cl-spark]').innerHTML = '<path class="cl-area" d="' + pl.d + 'L300,46L0,46Z"/><path class="cl-draw" pathLength="1" d="' + pl.d + '" stroke="#4fd4df"/>';
+        var sd = smooth(pl.xy), sid = 'clsp' + root._id;
+        root.querySelector('[data-cl-spark]').innerHTML = '<defs>' + fade(sid, '#4fd4df', 0.32) + '</defs><path class="cl-area" style="fill:url(#' + sid + ')" d="' + sd + 'L300,46L0,46Z"/><path class="cl-draw cl-glow" pathLength="1" d="' + sd + '" stroke="#4fd4df"/>';
         if (!compact) co2Chart(root, d);
       }
     }).catch(function () { var v = root.querySelector('[data-cl-ppm]'); v.innerHTML = '431<small>ppm</small>'; root.querySelector('[data-cl-ppm-s]').textContent = 'About 431 ppm (NOAA, December 2026).'; });
@@ -132,12 +171,19 @@
       g += '<line class="cl-gl" x1="' + box.pad[3] + '" x2="' + (box.w - box.pad[1]) + '" y1="' + yy + '" y2="' + yy + '"/><text class="cl-ax" x="' + (box.pad[3] - 8) + '" y="' + (yy + 4) + '" text-anchor="end">' + nf(yv) + '</text>'; }
     var months = '', seen = {};
     s.forEach(function (p, i) { var dt = new Date(p[0] + 'T12:00:00Z'), key = dt.getUTCFullYear() + '-' + dt.getUTCMonth();
-      if (!seen[key] && dt.getUTCDate() <= 4 && dt.getUTCMonth() % 2 === 0) { seen[key] = 1; months += '<text class="cl-ax" x="' + pl.xy[i][0] + '" y="' + (box.h - 8) + '" text-anchor="middle">' + dt.toLocaleDateString('en-GB', { month: 'short' }) + (dt.getUTCMonth() === 0 ? ' ' + dt.getUTCFullYear() : '') + '</text>'; } });
-    var last = pl.xy[pl.xy.length - 1];
-    svg.innerHTML = g + months + '<path class="cl-area big" d="' + pl.d + 'L' + pl.right + ',' + pl.base + 'L' + pl.left + ',' + pl.base + 'Z"/>'
-      + '<path class="cl-draw slow" pathLength="1" d="' + pl.d + '" stroke="#4fd4df" stroke-width="2.5"/>'
+      if (!seen[key] && i > 0 && dt.getUTCMonth() % 2 === 0) { seen[key] = 1; months += '<text class="cl-ax" x="' + pl.xy[i][0] + '" y="' + (box.h - 8) + '" text-anchor="middle">' + dt.toLocaleDateString('en-GB', { month: 'short' }) + (dt.getUTCMonth() === 0 ? ' ' + dt.getUTCFullYear() : '') + '</text>'; } });
+    var last = pl.xy[pl.xy.length - 1], sd = smooth(pl.xy), gid = 'clpc' + root._id, yago = '';
+    // a year ago, as a dashed line across the graph
+    if (d.year_ago_ppm && d.year_ago_ppm > r[0] && d.year_ago_ppm < r[1]) {
+      var yy0 = box.pad[0] + (1 - (d.year_ago_ppm - r[0]) / (r[1] - r[0])) * (box.h - box.pad[0] - box.pad[2]);
+      yago = '<line class="cl-yago" x1="' + pl.left + '" x2="' + pl.right + '" y1="' + yy0.toFixed(1) + '" y2="' + yy0.toFixed(1) + '"/>'
+        + '<text class="cl-yagot" x="' + (pl.left + 8) + '" y="' + (yy0 - 7).toFixed(1) + '">A year ago: ' + nf1(d.year_ago_ppm) + ' ppm</text>';
+    }
+    svg.innerHTML = '<defs>' + fade(gid, '#4fd4df', 0.42) + '</defs>' + g + months
+      + '<path class="cl-area big" style="fill:url(#' + gid + ')" d="' + sd + 'L' + pl.right + ',' + pl.base + 'L' + pl.left + ',' + pl.base + 'Z"/>'
+      + '<path class="cl-draw slow cl-glow" pathLength="1" d="' + sd + '" stroke="#4fd4df" stroke-width="2.8"/>' + yago
       + '<circle class="cl-now" cx="' + last[0] + '" cy="' + last[1] + '" r="5"/><circle class="cl-nowring" cx="' + last[0] + '" cy="' + last[1] + '" r="5"/>'
-      + '<text class="cl-lab" x="' + (last[0] - 10) + '" y="' + (last[1] - 12) + '" text-anchor="end">' + nf1(d.latest.ppm) + ' ppm</text>';
+      + pill(last[0] - 12, last[1] - 16, nf1(d.latest.ppm) + ' ppm' + (d.year_ago_ppm ? ' · +' + nf1(d.latest.ppm - d.year_ago_ppm) + ' in a year' : ''), 'end');
     root.querySelector('[data-cl-pc-fig]').setAttribute('aria-label', 'CO₂ in the air over the last 12 months, from ' + nf1(vs[0]) + ' to ' + nf1(d.latest.ppm) + ' ppm, rising with a seasonal wiggle.');
     hover(svg, s.map(function (p, i) { return { x: pl.xy[i][0], y: pl.xy[i][1], t: new Date(p[0] + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) + ': <b>' + nf1(p[1]) + ' ppm</b>' }; }), box);
   }
@@ -156,7 +202,8 @@
         root.querySelector('[data-cl-grid-s]').innerHTML = '<span class="cl-badge" style="background:' + (INDEX_COL[idx] || '#a9bac5') + ';color:#061b2a">' + esc(idx) + '</span> National Grid, ' + hhmm(cur.from) + '–' + hhmm(cur.to) + '. Lower = cleaner power for site cabins and tools.';
         var vals = rows.map(function (x) { return x.intensity.actual || x.intensity.forecast; }), r = niceRange(vals, 0.15);
         var pl = plot(vals.map(function (y, i) { return [i / (vals.length - 1), y]; }), { w: 300, h: 46, pad: [4, 0, 2, 0] }, r[0], r[1]);
-        root.querySelector('[data-cl-gspark]').innerHTML = '<path class="cl-area" d="' + pl.d + 'L300,46L0,46Z" style="fill:rgba(245,185,66,.12)"/><path class="cl-draw" pathLength="1" d="' + pl.d + '" stroke="#f5b942"/>';
+        var gsd = smooth(pl.xy), gsid = 'clgs' + root._id, gcol = gridCol(val);
+        root.querySelector('[data-cl-gspark]').innerHTML = '<defs>' + fade(gsid, gcol, 0.3) + '</defs><path class="cl-area" style="fill:url(#' + gsid + ')" d="' + gsd + 'L300,46L0,46Z"/><path class="cl-draw cl-glow" pathLength="1" d="' + gsd + '" stroke="' + gcol + '"/>';
         if (!compact) gridChart(root, rows, cur);
       }).catch(function () { root.querySelector('[data-cl-grid]').innerHTML = '–<small>g CO₂/kWh</small>'; root.querySelector('[data-cl-grid-s]').textContent = 'Live figure not available just now.'; });
       if (!compact) fetch(GRID + '/generation').then(function (r) { return r.json(); }).then(function (j) { mixChart(root, j.data); }).catch(function () {});
@@ -170,22 +217,31 @@
     var ci = rows.indexOf(cur), actIdx = rows.reduce(function (a, x, i) { return x.intensity.actual ? i : a; }, -1);
     var all = plot(vals.map(function (y, i) { return [i / (n - 1), y]; }), box, r[0], r[1]);
     var act = all.xy.slice(0, actIdx + 1), fc = all.xy.slice(Math.max(0, actIdx));
-    var path = function (xy) { return xy.map(function (c, i) { return (i ? 'L' : 'M') + c[0].toFixed(1) + ',' + c[1].toFixed(1); }).join(''); };
-    var g = '';
+    var path = smooth;
+    // the line's colour follows how clean the power is (same scale every day), the area under it fades out
+    var H = box.h - box.pad[0] - box.pad[2], yOf = function (v) { return box.pad[0] + (1 - (v - r[0]) / (r[1] - r[0])) * H; };
+    var u = 'clgt' + root._id, top = GRID_STOPS[0][0], bot = GRID_STOPS[GRID_STOPS.length - 1][0];
+    var defs = '<defs><linearGradient id="' + u + 'c" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="' + yOf(top).toFixed(1) + '" y2="' + yOf(bot).toFixed(1) + '">'
+      + GRID_STOPS.map(function (s) { return '<stop offset="' + ((top - s[0]) / (top - bot)).toFixed(3) + '" stop-color="' + s[1] + '"/>'; }).join('') + '</linearGradient>'
+      + '<linearGradient id="' + u + 'f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+      + '<mask id="' + u + 'm" maskUnits="userSpaceOnUse" x="0" y="0" width="' + box.w + '" height="' + box.h + '"><rect x="0" y="' + box.pad[0] + '" width="' + box.w + '" height="' + H + '" fill="url(#' + u + 'f)"/></mask></defs>';
+    var g = defs;
     for (var k = 0; k <= 3; k++) { var yv = r[0] + (r[1] - r[0]) * k / 3, yy = box.pad[0] + (1 - k / 3) * (box.h - box.pad[0] - box.pad[2]);
       g += '<line class="cl-gl" x1="' + box.pad[3] + '" x2="' + (box.w - box.pad[1]) + '" y1="' + yy + '" y2="' + yy + '"/><text class="cl-ax" x="' + (box.pad[3] - 8) + '" y="' + (yy + 4) + '" text-anchor="end">' + nf(yv) + '</text>'; }
     [0, 12, 24, 36, 47].forEach(function (i) { g += '<text class="cl-ax" x="' + all.xy[i][0] + '" y="' + (box.h - 8) + '" text-anchor="middle">' + (i === 47 ? '24:00' : hhmm(rows[i].from)) + '</text>'; });
     var nowP = all.xy[Math.max(0, ci)];
     // cleanest half-hour still to come today
     var best = null; rows.forEach(function (x, i) { if (i >= ci && (!best || vals[i] < vals[best])) best = i; });
+    var nowCol = gridCol(vals[Math.max(0, ci)]), area = function (xy, cls) { return '<path class="' + cls + '" style="fill:url(#' + u + 'c)" mask="url(#' + u + 'm)" d="' + path(xy) + 'L' + xy[xy.length - 1][0].toFixed(1) + ',' + all.base + 'L' + xy[0][0].toFixed(1) + ',' + all.base + 'Z"/>'; };
+    var bx = best != null ? all.xy[best] : null;
     svg.innerHTML = g
-      + (act.length > 1 ? '<path class="cl-area" style="fill:rgba(245,185,66,.14)" d="' + path(act) + 'L' + act[act.length - 1][0] + ',' + all.base + 'L' + act[0][0] + ',' + all.base + 'Z"/>' : '')
-      + (act.length > 1 ? '<path class="cl-draw" pathLength="1" d="' + path(act) + '" stroke="#f5b942" stroke-width="2.5"/>' : '')
-      + (fc.length > 1 ? '<path class="cl-fc" d="' + path(fc) + '"/>' : '')
+      + (act.length > 1 ? area(act, 'cl-area') : '') + (fc.length > 1 ? area(fc, 'cl-area cl-fcarea') : '')
+      + (act.length > 1 ? '<path class="cl-draw cl-glow" pathLength="1" d="' + path(act) + '" stroke="url(#' + u + 'c)" stroke-width="3"/>' : '')
+      + (fc.length > 1 ? '<path class="cl-fc" style="stroke:url(#' + u + 'c)" d="' + path(fc) + '"/>' : '')
       + '<line class="cl-nowline" x1="' + nowP[0] + '" x2="' + nowP[0] + '" y1="' + box.pad[0] + '" y2="' + all.base + '"/>'
-      + '<circle class="cl-now amber" cx="' + nowP[0] + '" cy="' + nowP[1] + '" r="5"/><circle class="cl-nowring amber" cx="' + nowP[0] + '" cy="' + nowP[1] + '" r="5"/>'
-      + '<text class="cl-lab" x="' + (nowP[0] + 8) + '" y="' + (box.pad[0] + 10) + '">Now</text>'
-      + (best != null ? '<circle class="cl-best" cx="' + all.xy[best][0] + '" cy="' + all.xy[best][1] + '" r="4"/>' : '');
+      + '<circle class="cl-now" style="fill:' + nowCol + '" cx="' + nowP[0] + '" cy="' + nowP[1] + '" r="5.5"/><circle class="cl-nowring" style="stroke:' + nowCol + '" cx="' + nowP[0] + '" cy="' + nowP[1] + '" r="5.5"/>'
+      + pill(nowP[0], box.pad[0] + 2, 'Now ' + nf(vals[Math.max(0, ci)]), nowP[0] > box.w * 0.8 ? 'end' : 'middle')
+      + (bx ? '<circle class="cl-best" cx="' + bx[0] + '" cy="' + bx[1] + '" r="5"/>' + (best !== ci ? '<text class="cl-bestt" x="' + bx[0].toFixed(1) + '" y="' + (bx[1] + 20).toFixed(1) + '" text-anchor="' + (bx[0] > box.w * 0.85 ? 'end' : 'middle') + '">Cleanest ' + hhmm(rows[best].from) + '</text>' : '') : '');
     root.querySelector('[data-cl-gt-best]').innerHTML = best != null ? '<span class="cl-dot" style="background:#5fd38a"></span> Cleanest time still to come today: <b>' + hhmm(rows[best].from) + '</b> (' + nf(vals[best]) + ' g/kWh forecast). A good time to charge site batteries and plant.' : '';
     root.querySelector('[data-cl-gt-fig]').setAttribute('aria-label', 'UK electricity carbon intensity today, every half hour: now ' + nf(vals[ci]) + ' g CO₂ per kWh; lowest still to come ' + (best != null ? nf(vals[best]) + ' at ' + hhmm(rows[best].from) : '') + '.');
     hover(svg, rows.map(function (x, i) { return { x: all.xy[i][0], y: all.xy[i][1], t: hhmm(x.from) + ': <b>' + nf(vals[i]) + ' g/kWh</b>' + (x.intensity.actual ? '' : ' (forecast)') }; }), box);
@@ -194,14 +250,17 @@
   function mixChart(root, data) {
     var svg = root.querySelector('[data-cl-mix]'), list = root.querySelector('[data-cl-mix-l]'); if (!svg || !data) return;
     var mix = (data.generationmix || []).filter(function (f) { return f.perc > 0.4; }).sort(function (a, b) { return b.perc - a.perc; });
-    var C = 2 * Math.PI * 46, off = 0, arcs = '';
-    mix.forEach(function (f) { var len = f.perc / 100 * C, col = (FUELS[f.fuel] || ['', '#607585'])[1];
-      arcs += '<circle class="cl-arc" cx="60" cy="60" r="46" stroke="' + col + '" stroke-dasharray="' + len.toFixed(2) + ' ' + (C - len).toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '" data-len="' + len.toFixed(2) + '"/>'; off += len; });
+    var C = 2 * Math.PI * 46, off = 0, arcs = '', gap = mix.length > 1 ? 2.2 : 0;
+    // slices with a small gap between them; the list has a bar for each fuel
+    mix.forEach(function (f) { var len = f.perc / 100 * C, col = (FUELS[f.fuel] || ['', '#607585'])[1], seg = Math.max(0.5, len - gap);
+      arcs += '<circle class="cl-arc" cx="60" cy="60" r="46" stroke="' + col + '" stroke-dasharray="' + seg.toFixed(2) + ' ' + (C - seg).toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '" data-len="' + len.toFixed(2) + '"/>'; off += len; });
     var low = mix.filter(function (f) { return ['wind', 'solar', 'nuclear', 'hydro'].indexOf(f.fuel) >= 0; }).reduce(function (a, f) { return a + f.perc; }, 0);
-    svg.innerHTML = '<circle cx="60" cy="60" r="46" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="16"/>' + arcs
-      + '<text x="60" y="58" text-anchor="middle" class="cl-mixv">' + Math.round(low) + '%</text><text x="60" y="74" text-anchor="middle" class="cl-mixs">wind, sun, nuclear</text>';
-    list.innerHTML = mix.map(function (f) { var m = FUELS[f.fuel] || [f.fuel, '#607585']; return '<li><span class="cl-dot" style="background:' + m[1] + '"></span>' + m[0] + '<b>' + nf1(f.perc) + '%</b></li>'; }).join('');
-    root.querySelector('[data-cl-mix-t]').textContent = 'Half-hour from ' + hhmm(data.from) + '. National Grid.';
+    svg.innerHTML = '<circle cx="60" cy="60" r="46" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="15"/>' + arcs
+      + '<text x="60" y="61" text-anchor="middle" class="cl-mixv">' + Math.round(low) + '%</text><text x="60" y="75" text-anchor="middle" class="cl-mixs">low-carbon</text>';
+    var mx = mix.length ? mix[0].perc : 1;
+    list.innerHTML = mix.map(function (f, i) { var m = FUELS[f.fuel] || [f.fuel, '#607585'];
+      return '<li><span class="cl-dot" style="background:' + m[1] + '"></span>' + m[0] + '<b>' + nf1(f.perc) + '%</b><i style="--w:' + (f.perc / mx * 100).toFixed(1) + '%;--d:' + (i * 80) + 'ms;background:linear-gradient(90deg,' + m[1] + ',' + m[1] + 'aa)"></i></li>'; }).join('');
+    root.querySelector('[data-cl-mix-t]').textContent = 'Half-hour from ' + hhmm(data.from) + '. Low-carbon = wind, solar, nuclear and hydro. National Grid.';
     root.querySelector('[data-cl-mix-fig]').setAttribute('aria-label', 'Where UK electricity comes from now: ' + mix.map(function (f) { return (FUELS[f.fuel] || [f.fuel])[0] + ' ' + nf1(f.perc) + '%'; }).join(', '));
     if (root.cl_on) svg.closest('.cl-chart').classList.add('cl-drawn');
   }
