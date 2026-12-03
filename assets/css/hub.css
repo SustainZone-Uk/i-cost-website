@@ -152,7 +152,7 @@
 .int-hero .breadcrumbs { margin-bottom: 6px; }
 .int-hero .eyebrow { margin-bottom: 4px; }
 .int-hero h1 { font-size: clamp(30px, 3.1vw, 46px) !important; line-height: 1.05 !important; margin: 0 0 8px !important; }
-.int-hero h1 span { display: inline !important; }
+.int-hero h1 span { display: inline !important; margin-left: .28em; }
 .int-hero .hero-lead { font-size: 15.5px !important; line-height: 1.5 !important; margin: 0 !important; max-width: 980px; }
 .int-hero .hub { margin-top: 14px; }
 .int-hero .hub-filters { margin-bottom: 14px; }
