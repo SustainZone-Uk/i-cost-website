@@ -86,7 +86,15 @@
           "name": "Wo werden die Daten von I-Cost gehostet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Im Vereinigten Königreich: Anwendung, Datenbank und Dateien werden von Hostinger in Manchester gehostet, mit einem Standby-Server in London (Oracle Cloud, UK South). Stündliche externe Backups liegen verschlüsselt in Cloudflare R2."
+            "text": "Im Vereinigten Königreich: Anwendung, Datenbank und Dateien werden von Hostinger in Manchester gehostet, mit einem Standby-Server in London (Oracle Cloud, UK South). Stündliche externe Backups liegen in Cloudflare R2 und werden vorher mit unserem eigenen Schlüssel verschlüsselt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sind unsere Daten verschlüsselt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Ihre Datenbank ist auf unseren Servern mit 256-Bit-Verschlüsselung gesichert, ebenso die Dokumente, die Sie hochladen: Zertifikate, Lieferscheine, Lieferantenrechnungen, Bestellfotos, Angebotsanhänge, Freigaben, Zahlungsnachweise, Compliance-Dokumente von Lieferanten, Baustellenanfragen, Helpdesk-Dateien, Stundenzettel-Dateien, 3D-Modelle und aus Revit gesendete Dateien. Stündliche Backups werden mit unserem eigenen Schlüssel verschlüsselt, bevor sie den Server verlassen, Verbindungen zu Xero und anderen Diensten werden verschlüsselt gespeichert, und jede Verbindung nutzt HTTPS."
           }
         },
         {
@@ -175,10 +183,11 @@
     </div></section>
 
     <section class="section light white" aria-labelledby="hosting-title"><div class="shell">
-      <div class="section-heading reveal"><p class="eyebrow">Hosting und Backups</p><h2 id="hosting-title">Im Vereinigten Königreich, stündlich gesichert.</h2></div>
+      <div class="section-heading reveal"><p class="eyebrow">Hosting, Verschlüsselung und Backups</p><h2 id="hosting-title">Im Vereinigten Königreich, verschlüsselt und stündlich gesichert.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Auf unseren Servern verschlüsselt.</strong> Ihre Datenbank ist auf dem Server mit 256-Bit-Verschlüsselung gesichert. Das gilt auch für die Dokumente, die Sie hochladen: Zertifikate, Lieferscheine, Lieferantenrechnungen, Bestellfotos, Angebotsanhänge, Freigaben, Zahlungsnachweise, Compliance-Dokumente von Lieferanten, Baustellenanfragen, Helpdesk-Dateien, Stundenzettel-Dateien, 3D-Modelle und aus Revit gesendete Dateien. Stündliche Backups werden mit unserem eigenen Schlüssel verschlüsselt, bevor sie den Server verlassen, und Verbindungen zu Xero und anderen Diensten werden ebenfalls verschlüsselt gespeichert.</p></div>
       <ul class="outcomes">
         <li><h3>Hosting in UK</h3><p>Anwendung, Datenbank und Dateien werden im Vereinigten Königreich (Manchester) gehostet, mit einem Standby-Server in London.</p></li>
-        <li><h3>Stündliche Backups</h3><p>Die Datenbank sowie neue oder geänderte Dateien werden jede Stunde vom Server zu Cloudflare R2 kopiert und dort verschlüsselt gespeichert. Die Datensätze jedes Unternehmens werden zusätzlich täglich gesichert.</p></li>
+        <li><h3>Stündliche Backups</h3><p>Die Datenbank sowie neue oder geänderte Dateien werden jede Stunde vom Server zu Cloudflare R2 kopiert und vorher mit unserem eigenen Schlüssel verschlüsselt. Die Datensätze jedes Unternehmens werden zusätzlich täglich gesichert.</p></li>
         <li><h3>Bereit zur Übernahme</h3><p>Der Standby-Server in London aktualisiert sich jede Nacht selbst und kann in etwa einer Stunde übernehmen. Höchstens die Daten einer Stunde könnten verloren gehen.</p></li>
         <li><h3>Vor jedem Update getestet</h3><p>Jede Änderung durchläuft unsere vollständige automatisierte Testsuite, einschließlich Sicherheitsprüfungen, auf denselben Softwareversionen wie der Live-Dienst.</p></li>
         <li><h3>Immer aktuell</h3><p>Unterstützte Versionen von Laravel und PHP. Wir verfolgen Warnungen des NCSC und beheben kritische Schwachstellen innerhalb eines Tages.</p></li>

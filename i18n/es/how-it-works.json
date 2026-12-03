@@ -145,5 +145,8 @@
  "9e44f3b37653": "Usted elige un paquete y se suscribe con tarjeta: desde £25 por usuario completo al mes, o £35 con Complete. La facturación se gestiona en la aplicación a través de Stripe, donde puede cambiar la tarjeta, descargar facturas o cancelar; una suscripción cancelada finaliza al terminar el mes ya pagado.",
  "4d155b1c8d78": "Suba las mediciones del cliente en Excel o CSV, un modelo IFC o mediciones exportadas desde Bluebeam, compruebe el total y guárdelas en el presupuesto.",
  "5df7bd27af6a": "Suba las mediciones del cliente en Excel o CSV, un modelo IFC o mediciones exportadas desde Bluebeam, revise la vista previa y el total, y guárdelas en el presupuesto.",
- "9451e64e3a8a": "¿Qué ocurre después de la prueba gratuita?"
+ "9451e64e3a8a": "¿Qué ocurre después de la prueba gratuita?",
+ "d02e36f70309": "Los datos de cada empresa se mantienen separados, cada persona solo ve los proyectos que se le asignan y los roles controlan lo que cada uno puede cambiar. La base de datos y los documentos subidos están cifrados en nuestros servidores. Todo se copia fuera de las instalaciones cada hora, con un servidor de reserva preparado, y puede descargar todos los datos de su empresa en cualquier momento.",
+ "108399713f06": "Base de datos y documentos subidos cifrados (256 bits)",
+ "e6e2f22d2c0d": "Los datos de cada empresa se mantienen separados, cada persona solo ve los proyectos que se le asignan, la base de datos y los documentos subidos están cifrados en nuestros servidores y se hace una copia de seguridad externa cada hora, con un servidor de reserva preparado. Puede descargar todos los datos de su empresa en cualquier momento."
 }

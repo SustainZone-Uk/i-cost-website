@@ -1507,6 +1507,10 @@
   "en": "Two-step login and a security log",
   "kind": "html"
  },
+ "108399713f06": {
+  "en": "Database and uploaded documents encrypted (256-bit)",
+  "kind": "html"
+ },
  "aadf2fc0f980": {
   "en": "Hourly off-site backups and a standby server",
   "kind": "html"
@@ -2203,8 +2207,8 @@
   "en": "Is our data secure? Is I-Cost ISO 27001 certified?",
   "kind": "json"
  },
- "4b7bcefa97c9": {
-  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your data is backed up off-site every hour, with a UK standby server ready to take over. I-Cost is Cyber Essentials certified (November 2026), the UK government-backed security scheme. We are also aligning our information security with ISO/IEC 27001, the international standard; we are not certified. <1>Security &amp; trust</1>",
+ "015c050de6df": {
+  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your database and uploaded documents are encrypted on our servers, and backups are encrypted before they leave the server. Your data is backed up off-site every hour, with a UK standby server ready to take over. I-Cost is Cyber Essentials certified (November 2026), the UK government-backed security scheme. We are also aligning our information security with ISO/IEC 27001, the international standard; we are not certified. <1>Security &amp; trust</1>",
   "kind": "html"
  },
  "87dd44e0a285": {
@@ -2483,8 +2487,8 @@
   "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. QuickBooks and Sage aren't supported yet.",
   "kind": "json"
  },
- "dac1c874aba5": {
-  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your data is backed up off-site every hour, with a UK standby server ready to take over. I-Cost is Cyber Essentials certified (November 2026), the UK government-backed security scheme. We are also aligning our information security with ISO/IEC 27001, the international standard; we are not certified.",
+ "c9a472d8e536": {
+  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your database and uploaded documents are encrypted on our servers, and backups are encrypted before they leave the server. Your data is backed up off-site every hour, with a UK standby server ready to take over. I-Cost is Cyber Essentials certified (November 2026), the UK government-backed security scheme. We are also aligning our information security with ISO/IEC 27001, the international standard; we are not certified.",
   "kind": "json"
  },
  "4fc1e69de903": {

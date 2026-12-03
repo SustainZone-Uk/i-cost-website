@@ -145,5 +145,8 @@
  "9e44f3b37653": "Sie wählen ein Paket und abonnieren per Karte: ab £25 pro Vollnutzer und Monat oder £35 für Complete. Die Abrechnung verwalten Sie in der App über Stripe, wo Sie Ihre Karte ändern, Rechnungen herunterladen oder kündigen können; ein gekündigtes Abo endet mit Ablauf des bereits bezahlten Monats.",
  "4d155b1c8d78": "Laden Sie das LV des Auftraggebers als Excel oder CSV, ein IFC-Modell oder Aufmaße aus Bluebeam hoch, prüfen Sie die Summe und speichern Sie es in der Kalkulation.",
  "5df7bd27af6a": "Laden Sie das LV des Auftraggebers als Excel oder CSV, ein IFC-Modell oder Aufmaße aus Bluebeam hoch, prüfen Sie Vorschau und Summe und speichern Sie es in der Kalkulation.",
- "9451e64e3a8a": "Was passiert nach der kostenlosen Testphase?"
+ "9451e64e3a8a": "Was passiert nach der kostenlosen Testphase?",
+ "d02e36f70309": "Die Daten jedes Unternehmens werden getrennt gehalten, Personen sehen nur die Projekte, die ihnen zugewiesen sind, und Rollen legen fest, was jede Person ändern darf. Die Datenbank und hochgeladene Dokumente sind auf unseren Servern verschlüsselt. Alles wird stündlich extern gesichert, ein Standby-Server steht bereit, und Sie können jederzeit alle Daten Ihres Unternehmens herunterladen.",
+ "108399713f06": "Datenbank und hochgeladene Dokumente verschlüsselt (256 Bit)",
+ "e6e2f22d2c0d": "Die Daten jedes Unternehmens werden getrennt gehalten, Personen sehen nur die Projekte, die ihnen zugewiesen sind, die Datenbank und hochgeladene Dokumente sind auf unseren Servern verschlüsselt, und die Daten werden stündlich extern gesichert, mit einem bereitstehenden Standby-Server. Sie können jederzeit alle Daten Ihres Unternehmens herunterladen."
 }

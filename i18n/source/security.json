@@ -151,12 +151,16 @@
   "en": "HTTPS only. Sign-in cookies are never sent with forms from other websites, and I-Cost pages cannot be framed by other sites.",
   "kind": "html"
  },
- "97fa15b17333": {
-  "en": "Hosting and backups",
+ "a4b128676082": {
+  "en": "Hosting, encryption and backups",
   "kind": "html"
  },
- "47b882c40552": {
-  "en": "In the UK, copied every hour.",
+ "53665c30a1ee": {
+  "en": "In the UK, encrypted and copied every hour.",
+  "kind": "html"
+ },
+ "a779e988a9e7": {
+  "en": "<1>Encrypted on our servers.</1> Your database is encrypted on the server with 256-bit encryption. So are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, and connections to Xero and other services are stored encrypted too.",
   "kind": "html"
  },
  "297016aa7f87": {
@@ -171,8 +175,8 @@
   "en": "Hourly backups",
   "kind": "html"
  },
- "79bd1718277e": {
-  "en": "The database and new or changed files are copied off the server every hour to Cloudflare R2, encrypted at rest. Each company's records are also backed up daily.",
+ "b9ee0e477b61": {
+  "en": "The database and new or changed files are copied off the server every hour to Cloudflare R2, encrypted with our own key before they leave the server. Each company's records are also backed up daily.",
   "kind": "html"
  },
  "fbdb17c41a14": {
@@ -379,8 +383,16 @@
   "en": "Where is I-Cost data hosted?",
   "kind": "json"
  },
- "cdbce7476b2a": {
-  "en": "In the United Kingdom: the application, database and files are hosted by Hostinger in Manchester, with a standby server in London (Oracle Cloud, UK South). Hourly off-site backups are kept in Cloudflare R2, encrypted at rest.",
+ "53f7a5d035e6": {
+  "en": "In the United Kingdom: the application, database and files are hosted by Hostinger in Manchester, with a standby server in London (Oracle Cloud, UK South). Hourly off-site backups are kept in Cloudflare R2, encrypted with our own key before they leave the server.",
+  "kind": "json"
+ },
+ "5b453050a4ba": {
+  "en": "Is our data encrypted?",
+  "kind": "json"
+ },
+ "7690ec717208": {
+  "en": "Yes. Your database is encrypted on our servers with 256-bit encryption, and so are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, connections to Xero and other services are stored encrypted, and every connection uses HTTPS.",
   "kind": "json"
  },
  "66408b753d6f": {

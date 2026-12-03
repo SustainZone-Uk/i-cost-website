@@ -363,8 +363,8 @@
   "en": "Safe, separate and yours.",
   "kind": "html"
  },
- "1a6826e291e8": {
-  "en": "Each company's data is kept separate, people only see the projects they are given, and roles control what each person can change. Everything is backed up off-site every hour, with a standby server ready, and you can download all your company's data at any time.",
+ "d02e36f70309": {
+  "en": "Each company's data is kept separate, people only see the projects they are given, and roles control what each person can change. The database and uploaded documents are encrypted on our servers. Everything is backed up off-site every hour, with a standby server ready, and you can download all your company's data at any time.",
   "kind": "html"
  },
  "b362d3b0bb3a": {
@@ -377,6 +377,10 @@
  },
  "0d269afde690": {
   "en": "Two-step login and a security log",
+  "kind": "html"
+ },
+ "108399713f06": {
+  "en": "Database and uploaded documents encrypted (256-bit)",
   "kind": "html"
  },
  "0d405024619c": {
@@ -439,8 +443,8 @@
   "en": "Is our data safe?",
   "kind": "json"
  },
- "ef02201c87e1": {
-  "en": "Each company's data is kept separate, people only see the projects they are given, and data is backed up off-site every hour with a standby server ready. You can download all your company's data at any time.",
+ "e6e2f22d2c0d": {
+  "en": "Each company's data is kept separate, people only see the projects they are given, the database and uploaded documents are encrypted on our servers, and data is backed up off-site every hour with a standby server ready. You can download all your company's data at any time.",
   "kind": "json"
  },
  "71895f885463": {

@@ -587,6 +587,10 @@
   "en": "Two-step login and a security log",
   "kind": "html"
  },
+ "108399713f06": {
+  "en": "Database and uploaded documents encrypted (256-bit)",
+  "kind": "html"
+ },
  "aadf2fc0f980": {
   "en": "Hourly off-site backups and a standby server",
   "kind": "html"

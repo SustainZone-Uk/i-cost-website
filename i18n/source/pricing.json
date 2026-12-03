@@ -971,6 +971,10 @@
   "en": "Two-step login and a security log",
   "kind": "html"
  },
+ "108399713f06": {
+  "en": "Database and uploaded documents encrypted (256-bit)",
+  "kind": "html"
+ },
  "484d6691c0e8": {
   "en": "Download your data at any time (UK GDPR)",
   "kind": "html"
@@ -1179,8 +1183,8 @@
   "en": "Is our data secure? Is I-Cost ISO 27001 certified?",
   "kind": "json"
  },
- "4477c8a70be4": {
-  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your data is backed up off-site every hour, with a UK standby server ready to take over. We are aligning our information security with ISO/IEC 27001, the international standard; we are not certified. <1>Security &amp; trust</1>",
+ "ca20313a7fff": {
+  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your database and uploaded documents are encrypted on our servers, and backups are encrypted before they leave the server. Your data is backed up off-site every hour, with a UK standby server ready to take over. We are aligning our information security with ISO/IEC 27001, the international standard; we are not certified. <1>Security &amp; trust</1>",
   "kind": "html"
  },
  "6281bbeaa645": {
@@ -1331,8 +1335,8 @@
   "en": "Two, and only if you want them: another module on top of your package, £10 per full user a month, and the live Xero connection, £10 a month for your whole company (it needs Procurement). Nothing else.",
   "kind": "json"
  },
- "03ac7348d84c": {
-  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your data is backed up off-site every hour, with a UK standby server ready to take over. We are aligning our information security with ISO/IEC 27001, the international standard; we are not certified.",
+ "b77d755cf5d3": {
+  "en": "Each company's data is kept separate and its files are private. Sign-in can use two-step login, and a security log shows your admins who signed in and what changed. Your database and uploaded documents are encrypted on our servers, and backups are encrypted before they leave the server. Your data is backed up off-site every hour, with a UK standby server ready to take over. We are aligning our information security with ISO/IEC 27001, the international standard; we are not certified.",
   "kind": "json"
  },
  "d7a5eeba3bd1": {

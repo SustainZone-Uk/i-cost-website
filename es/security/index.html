@@ -86,7 +86,15 @@
           "name": "¿Dónde se alojan los datos de I-Cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En el Reino Unido: la aplicación, la base de datos y los archivos están alojados por Hostinger en Manchester, con un servidor de reserva en Londres (Oracle Cloud, UK South). Las copias de seguridad externas cada hora se guardan en Cloudflare R2, cifradas en reposo."
+            "text": "En el Reino Unido: la aplicación, la base de datos y los archivos están alojados por Hostinger en Manchester, con un servidor de reserva en Londres (Oracle Cloud, UK South). Las copias de seguridad externas cada hora se guardan en Cloudflare R2, cifradas con nuestra propia clave antes de salir del servidor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Están cifrados nuestros datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Su base de datos está cifrada en nuestros servidores con cifrado de 256 bits, y también lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, las conexiones con Xero y otros servicios se guardan cifradas y todas las conexiones usan HTTPS."
           }
         },
         {
@@ -175,10 +183,11 @@
     </div></section>
 
     <section class="section light white" aria-labelledby="hosting-title"><div class="shell">
-      <div class="section-heading reveal"><p class="eyebrow">Alojamiento y copias de seguridad</p><h2 id="hosting-title">En el Reino Unido, copiados cada hora.</h2></div>
+      <div class="section-heading reveal"><p class="eyebrow">Alojamiento, cifrado y copias de seguridad</p><h2 id="hosting-title">En el Reino Unido, cifrados y copiados cada hora.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Cifrado en nuestros servidores.</strong> Su base de datos está cifrada en el servidor con cifrado de 256 bits. También lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, y las conexiones con Xero y otros servicios también se guardan cifradas.</p></div>
       <ul class="outcomes">
         <li><h3>Alojamiento en el Reino Unido</h3><p>La aplicación, la base de datos y los archivos están alojados en el Reino Unido (Manchester), con un servidor de reserva en Londres.</p></li>
-        <li><h3>Copias de seguridad cada hora</h3><p>La base de datos y los archivos nuevos o modificados se copian fuera del servidor cada hora en Cloudflare R2, cifrados en reposo. Además, se hace una copia de seguridad diaria de los registros de cada empresa.</p></li>
+        <li><h3>Copias de seguridad cada hora</h3><p>La base de datos y los archivos nuevos o modificados se copian fuera del servidor cada hora en Cloudflare R2, cifrados con nuestra propia clave antes de salir del servidor. Además, se hace una copia de seguridad diaria de los registros de cada empresa.</p></li>
         <li><h3>Listo para tomar el relevo</h3><p>El servidor de reserva de Londres se actualiza solo cada noche y puede tomar el relevo en aproximadamente una hora. Como máximo podría perderse una hora de datos.</p></li>
         <li><h3>Probado antes de cada actualización</h3><p>Cada cambio pasa por nuestro conjunto completo de pruebas automáticas, incluidas comprobaciones de seguridad, con las mismas versiones de software que el servicio en producción.</p></li>
         <li><h3>Siempre actualizado</h3><p>Versiones con soporte de Laravel y PHP. Seguimos las alertas del NCSC y corregimos los problemas críticos en un día.</p></li>
