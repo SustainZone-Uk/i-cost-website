@@ -99,6 +99,14 @@
         },
         {
           "@type": "Question",
+          "name": "¿De qué nos protege el cifrado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Protege sus datos si alguna copia sale de nuestro control: un disco del servidor, un archivo de la base de datos o una copia de seguridad serían ilegibles sin nuestras claves. Mientras usa I-Cost no cambia nada: los archivos se abren con normalidad para las personas que han iniciado sesión en su empresa. El cifrado funciona junto con los espacios de trabajo separados de cada empresa, el inicio de sesión en dos pasos y el registro de seguridad, que protegen su propia cuenta."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Pueden otras empresas ver nuestros precios en I-Cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -184,7 +192,7 @@
 
     <section class="section light white" aria-labelledby="hosting-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Alojamiento, cifrado y copias de seguridad</p><h2 id="hosting-title">En el Reino Unido, cifrados y copiados cada hora.</h2></div>
-      <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Cifrado en nuestros servidores.</strong> Su base de datos está cifrada en el servidor con cifrado de 256 bits. También lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, y las conexiones con Xero y otros servicios también se guardan cifradas.</p></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Cifrado en nuestros servidores.</strong> Su base de datos está cifrada en el servidor con cifrado de 256 bits. También lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, y las conexiones con Xero y otros servicios también se guardan cifradas.</p><p style="margin-top:10px"><strong>Qué protege.</strong> Si un disco del servidor, un archivo de la base de datos o una copia de seguridad saliera alguna vez de nuestro control, sería ilegible sin nuestras claves. Para su equipo no cambia nada: los archivos se abren con normalidad para las personas que han iniciado sesión en su empresa. El cifrado funciona junto con los espacios de trabajo separados de cada empresa, el inicio de sesión en dos pasos y el registro de seguridad, que protegen su propia cuenta.</p></div>
       <ul class="outcomes">
         <li><h3>Alojamiento en el Reino Unido</h3><p>La aplicación, la base de datos y los archivos están alojados en el Reino Unido (Manchester), con un servidor de reserva en Londres.</p></li>
         <li><h3>Copias de seguridad cada hora</h3><p>La base de datos y los archivos nuevos o modificados se copian fuera del servidor cada hora en Cloudflare R2, cifrados con nuestra propia clave antes de salir del servidor. Además, se hace una copia de seguridad diaria de los registros de cada empresa.</p></li>

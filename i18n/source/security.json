@@ -163,6 +163,10 @@
   "en": "<1>Encrypted on our servers.</1> Your database is encrypted on the server with 256-bit encryption. So are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, and connections to Xero and other services are stored encrypted too.",
   "kind": "html"
  },
+ "6224a1b405f1": {
+  "en": "<1>What this protects.</1> If a server disk, a database file or a backup copy ever left our control, it would be unreadable without our keys. Nothing changes for your team: files open as normal for people signed in to your company. Encryption works alongside separate company workspaces, two-step login and the security log, which protect your account itself.",
+  "kind": "html"
+ },
  "297016aa7f87": {
   "en": "UK hosting",
   "kind": "html"
@@ -393,6 +397,14 @@
  },
  "7690ec717208": {
   "en": "Yes. Your database is encrypted on our servers with 256-bit encryption, and so are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, connections to Xero and other services are stored encrypted, and every connection uses HTTPS.",
+  "kind": "json"
+ },
+ "ebf452256b05": {
+  "en": "What does encryption protect us from?",
+  "kind": "json"
+ },
+ "f061c44eadeb": {
+  "en": "It protects your data if a copy ever leaves our control: a server disk, a database file or a backup copy would be unreadable without our keys. While you use I-Cost nothing changes: files open as normal for people signed in to your company. Encryption works alongside separate company workspaces, two-step login and the security log, which protect your account itself.",
   "kind": "json"
  },
  "66408b753d6f": {
