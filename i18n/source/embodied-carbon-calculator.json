@@ -155,6 +155,10 @@
   "en": "Whole life carbon, A1&ndash;A5 to D",
   "kind": "html"
  },
+ "70d34562206b": {
+  "en": "Export to BECD, the UK carbon database",
+  "kind": "html"
+ },
  "b3740b560e2e": {
   "en": "Weights worked out for you",
   "kind": "html"
@@ -311,6 +315,14 @@
   "en": "It follows the RICS Professional Standard for whole life carbon assessment (2nd edition) and BS EN 15978 life-cycle stages. Formal submissions should still be reviewed by a qualified assessor.",
   "kind": "json"
  },
+ "3109e7fc03ab": {
+  "en": "Can I share my results with BECD?",
+  "kind": "json"
+ },
+ "c5918fd1d781": {
+  "en": "Yes. BECD, the Built Environment Carbon Database, is the UK&rsquo;s free database of building carbon results, run by BCIS for RICS and partners, where the industry&rsquo;s carbon benchmarks are being built. Export to BECD on a whole life carbon assessment gives an Excel file set out like BECD&rsquo;s online form, which you enter in BECD under your own login. BECD does not yet take files or links from other software, so I-Cost does not send anything itself; we have asked BECD for a direct link.",
+  "kind": "html"
+ },
  "b4e1ead195c9": {
   "en": "Is the carbon calculator included in the price?",
   "kind": "json"
@@ -441,6 +453,10 @@
  },
  "15cb1ee0c2e5": {
   "en": "A carbon library of UK Government material factors and ÖKOBAUDAT datasets (to EN 15804+A2), plus your own EPD or company figures, per estimate line. Match with AI only matches your lines to materials in that library; it never supplies carbon figures.",
+  "kind": "json"
+ },
+ "1f21c949a88e": {
+  "en": "Yes. BECD, the Built Environment Carbon Database, is the UK's free database of building carbon results, run by BCIS for RICS and partners, where the industry's carbon benchmarks are being built. Export to BECD on a whole life carbon assessment gives an Excel file set out like BECD's online form, which you enter in BECD under your own login. BECD does not yet take files or links from other software, so I-Cost does not send anything itself; we have asked BECD for a direct link.",
   "kind": "json"
  },
  "12ce513dd184": {

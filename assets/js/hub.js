@@ -62,7 +62,9 @@
       { k: 'postcode', sn: 'Postcodes', n: 'Postcode lookup', m: 'PC', s: 'free', dir: 'in', pulse: ['AL10 9AB → Hatfield'],
         d: 'Type a postcode and the town fills itself in on the project form.', w: 'Projects › New project' },
       { k: 'weather', sn: 'Weather', n: 'Weather forecast', m: '☁', s: 'free', home: 1, dir: 'in', pulse: ['Frost Thursday: pour Friday'],
-        d: 'The delivery calendar shows the weather at each site, with frost, heavy rain and strong wind warnings (MET Norway).', w: 'Orders & deliveries › Delivery calendar' }
+        d: 'The delivery calendar shows the weather at each site, with frost, heavy rain and strong wind warnings (MET Norway).', w: 'Orders & deliveries › Delivery calendar' },
+      { k: 'becd', sn: 'BECD', n: 'BECD (UK carbon database)', m: 'BE', s: 'free', p: 'Export file · direct link asked for', dir: 'out', pulse: ['Whole life carbon → BECD file'],
+        d: 'Share whole life carbon results with BECD, the UK’s free Built Environment Carbon Database (BCIS, for RICS): one button makes a file set out like BECD’s form, and you enter it in BECD yourself. We have asked BECD for a direct link.', w: 'Whole life › an assessment › Share with BECD' }
     ] }
   ];
   // what happens, step by step, and what people gain (shown when an app is picked, and in the page's list)
@@ -81,6 +83,8 @@
       gain: ['Works with any design tool that exports IFC', 'Quantities without retyping', 'Progress you can see on the model'] },
     bluebeam: { how: ['In Revu, export the Markups List as CSV or XML.', 'Drop it on Import BOQ or Import items in I-Cost.', 'Check the preview, then add the lines.'],
       gain: ['Your take-off measurements become priced lines', 'No retyping quantities from drawings'] },
+    becd: { how: ['Open a whole life carbon assessment and press Export to BECD.', 'You get an Excel file in the order of BECD’s online form: life-cycle totals (EN 15978), the RICS split by building element, and energy and water.', 'Sign in at carbon.becd.co.uk (free) and copy the figures in; you choose whether other users can see them.'],
+      gain: ['Your results count towards UK carbon benchmarks', 'No re-working figures into BECD’s layout', 'No names or emails in the file'] },
     msproject: { how: ['Send the programme from I-Cost as an XML file.', 'Open it in Microsoft Project and change the dates there.', 'Bring the updated file back into I-Cost.'],
       gain: ['Planners keep working in Microsoft Project', 'Dates stay in step with orders and deliveries'] },
     excel: { how: ['Drop a BOQ or item list from Excel or CSV on Import.', 'Match the columns and check the preview, with the numbering shown live.', 'Download estimates, orders and reports as Excel, Word or PDF.'],
