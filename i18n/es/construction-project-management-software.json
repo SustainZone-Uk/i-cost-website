@@ -1,5 +1,5 @@
 {
- "170a72783ea1": "Software de gestión de proyectos de construcción para el Reino Unido | I-Cost",
+ "170a72783ea1": "Software de gestión de proyectos de construcción | I-Cost",
  "998420933b3a": "<1>Saltar al contenido principal</1>",
  "9dedda3288be": "<1><2/><3>I-COST</3></1>",
  "ec3e3e8d720f": "Inicio de I-Cost",
@@ -130,7 +130,7 @@
  "a8d8db5485e6": "<1>Estimating: &pound;25 por usuario completo al mes. Añada Procurement o Site &amp; Labour por &pound;10 cada uno.</1> <2>Procurement: &pound;25 por usuario completo al mes. Añada Estimating o Site &amp; Labour por &pound;10 cada uno.</2> <3>Site &amp; Labour: &pound;25 por usuario completo al mes. Añada Estimating o Procurement por &pound;10 cada uno.</3> <4>Complete: todos los módulos conectados, &pound;35 por usuario completo al mes.</4>",
  "b5efb958c133": "<1>VER PRECIOS Y LO QUE INCLUYE CADA PAQUETE</1>",
  "e0a8fdf46737": "Sí. Tres usuarios completos con un paquete cuestan &pound;75 al mes sin cuota de alta, y todos los demás pueden ser usuarios ligeros gratuitos. Empiece con una prueba gratuita de 7 días en un proyecto en curso.",
- "f37fe2006713": "Gestione sus obras en un solo lugar: presupuesto, oferta al cliente, presupuesto de costes, proveedores, pedidos de compra, horas en obra, planificación de obra e informes de costes. Desde £25 por usuario.",
+ "f37fe2006713": "Gestione sus obras en un lugar: presupuesto, oferta, proveedores, pedidos de compra, horas, planificación e informes de costes. Desde £25 por usuario.",
  "09188a65a487": "Cómo encajan los paquetes de I-Cost",
  "f2b5a71052e7": "Mostrar un paquete",
  "70caab7f9d03": "Sí. Tres usuarios completos con un paquete cuestan £75 al mes sin cuota de alta, y todos los demás pueden ser usuarios ligeros gratuitos. Empiece con una prueba gratuita de 7 días en un proyecto en curso.",
@@ -252,5 +252,6 @@
  "19d6460138eb": "Carbono incorporado en el presupuesto; evaluaciones de carbono del ciclo de vida completo",
  "a6043cca26ba": "<1>Soluciones</1><2>Gestión de proyectos</2><3>Presupuestos y mediciones</3><4>Gestión de proveedores</4><5>Pedidos de compra</5><6>Control de costes</6><7>App de partes de horas</7><8>Calculadora de carbono</8><9>Complemento para Revit</9><10>Integraciones</10>",
  "07f25888175c": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7> <8>Prueba gratuita de 7 días <9>↗</9></8>",
- "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>"
+ "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>",
+ "197101e9db29": "Abrir menú"
 }

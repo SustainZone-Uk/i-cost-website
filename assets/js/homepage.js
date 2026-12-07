@@ -4,7 +4,7 @@
   const nav = document.getElementById('siteNav');
   const closeMenu = (restoreFocus = false) => {
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open navigation');
+    toggle.setAttribute('aria-label', 'Open menu');
     nav.classList.remove('is-open');
     if (restoreFocus) toggle.focus();
   };
@@ -12,7 +12,7 @@
   toggle.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') !== 'true';
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     nav.classList.toggle('is-open', open);
   });
   nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu()));

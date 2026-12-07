@@ -102,7 +102,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Alle Rechte vorbehalten.",
  "c0691470d442": "<1>Datenschutz</1><2>Nutzungsbedingungen</2><3>Sicherheit &amp; Vertrauen</3>",
  "70bc4e042779": "I-Cost Ltd · Eingetragen in England und Wales, Registernummer 09789057 · Eingetragener Sitz: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "e764b56d0610": "Kalkulationssoftware für den Bau, die beim LV des Kunden beginnt: Excel oder BIM importieren, mit echten Preisen bepreisen, Marge anwenden und das Kundenangebot senden.",
+ "e764b56d0610": "Kalkulationssoftware für den Bau ab dem LV des Kunden: Excel oder BIM importieren, mit echten Preisen kalkulieren, Marge ansetzen, Kundenangebot senden.",
  "0f53b30706b1": "Navigation öffnen",
  "d36dad20338f": "Hauptnavigation",
  "c766e665183d": "Brotkrumennavigation",
@@ -188,5 +188,7 @@
  "c41d50e13629": "Ja, aus einem BIM-Modell: Importieren Sie eine IFC-Datei aus Revit, ArchiCAD, Tekla oder ähnlichen Programmen, und I-Cost summiert die Mengen unter Beibehaltung der Geschosse in derselben Vorschau wie beim LV-Import. In Revit 2023 bis 2027 sendet das kostenlose Add-in I-Cost Model Link sie direkt aus dem Modell. Sie messen PDF-Pläne in Bluebeam Revu? Exportieren Sie die Markups List (CSV oder XML), und I-Cost summiert die Aufmaße nach Plan und Ebene.",
  "a6043cca26ba": "<1>Lösungen</1><2>Projektmanagement</2><3>Kalkulation &amp; LV</3><4>Lieferantenmanagement</4><5>Bestellungen</5><6>Kostenverfolgung</6><7>Stundenzettel-App</7><8>CO₂-Rechner</8><9>Revit-Add-in</9><10>Integrationen</10>",
  "07f25888175c": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7> <8>7 Tage kostenlos testen <9>↗</9></8>",
- "22702ce93481": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>"
+ "22702ce93481": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>",
+ "197101e9db29": "Menü öffnen",
+ "94079c8dabcd": "Bauunternehmer auf der Baustelle mit einer überfälligen Rechnung neben einem Glas voller Münzen"
 }

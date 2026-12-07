@@ -1,5 +1,5 @@
 {
- "e4881821f973": "I-Cost Model Link: mediciones de Revit a un BOQ | Ayuda y descarga",
+ "e4881821f973": "I-Cost Model Link: de Revit a mediciones | Ayuda y descarga",
  "998420933b3a": "<1>Saltar al contenido principal</1>",
  "9dedda3288be": "<1><2/><3>I-COST</3></1>",
  "ec3e3e8d720f": "Inicio de I-Cost",
@@ -140,7 +140,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Todos los derechos reservados.",
  "c0691470d442": "<1>Política de privacidad</1><2>Condiciones del servicio</2><3>Seguridad y confianza</3>",
  "70bc4e042779": "I-Cost Ltd · Registrada en Inglaterra y Gales, número de sociedad 09789057 · Domicilio social: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "e8e63433e206": "Complemento gratuito para Revit (Revit 2023-2027) que envía las mediciones del modelo a Import BOQ de I-Cost. Descarga, conexión, envío, qué se mide, usuarios de Mac, privacidad y ayuda.",
+ "e8e63433e206": "Complemento gratuito para Revit (2023-2027) que envía las mediciones del modelo a Import BOQ de I-Cost. Descarga, conexión, envío, Mac, privacidad y ayuda.",
  "b7aef5008827": "I-Cost",
  "0f53b30706b1": "Abrir navegación",
  "d36dad20338f": "Navegación principal",
@@ -155,5 +155,6 @@
  "37215cdcdf31": "Sí. Figura como I-Cost Model Link en Autodesk App Store (Autodesk Marketplace) desde el 23 de noviembre de 2026: https://marketplace.autodesk.com/apps/5b20f345-bedf-4aba-984f-0046e8409f14 . También puede descargarlo desde esta página o desde I-Cost en My Account > Connected apps. En ambos casos es el mismo complemento.",
  "a6043cca26ba": "<1>Soluciones</1><2>Gestión de proyectos</2><3>Presupuestos y mediciones</3><4>Gestión de proveedores</4><5>Pedidos de compra</5><6>Control de costes</6><7>App de partes de horas</7><8>Calculadora de carbono</8><9>Complemento para Revit</9><10>Integraciones</10>",
  "b3873d1b7ba9": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Blog y artículos</7> <8>Prueba gratuita de 7 días <9>↗</9></8>",
- "7b086021e6b4": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Blog y artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>"
+ "7b086021e6b4": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Blog y artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>",
+ "197101e9db29": "Abrir menú"
 }

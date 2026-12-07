@@ -78,7 +78,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Tous droits réservés.",
  "c0691470d442": "<1>Politique de confidentialité</1><2>Conditions d'utilisation</2><3>Sécurité et confiance</3>",
  "70bc4e042779": "I-Cost Ltd · Société immatriculée en Angleterre et au pays de Galles, numéro 09789057 · Siège social : Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "d13b9ba4bf40": "Comment I-Cost protège les prix, les commandes et les données des équipes des entreprises du BTP : espaces de travail séparés, connexion en deux étapes, journal de sécurité, fichiers privés, sauvegardes toutes les heures et serveur de secours au Royaume-Uni. Certifié Cyber Essentials ; en cours d'alignement sur ISO/IEC 27001 (non certifié).",
+ "d13b9ba4bf40": "I-Cost protège vos données : connexion en deux étapes, sauvegardes horaires. Certifié Cyber Essentials ; alignement ISO/IEC 27001 en cours (non certifié).",
  "a72620069cc0": "Sécurité et confiance | Comment I-Cost protège vos données",
  "e7cb1ab58b8e": "Espaces de travail séparés, connexion en deux étapes, journal de sécurité, fichiers privés, sauvegardes toutes les heures et serveur de secours au Royaume-Uni. Certifié Cyber Essentials ; en cours d'alignement sur ISO/IEC 27001 (non certifié).",
  "b7aef5008827": "I-Cost",
@@ -111,5 +111,6 @@
  "57d53dd32bc5": "Il protège vos données si une copie sort un jour isolément : une copie de sauvegarde, un fichier de la base de données ou un document stocké serait illisible sans nos clés, qui ne sont jamais conservées avec les sauvegardes. Pendant que vous utilisez I-Cost, rien ne change : les fichiers s'ouvrent normalement pour les personnes connectées à votre entreprise. Le chiffrement s'ajoute aux espaces de travail séparés de chaque entreprise, à la connexion en deux étapes et au journal de sécurité, qui protègent votre compte lui-même.",
  "a6043cca26ba": "<1>Solutions</1><2>Gestion de projet</2><3>Chiffrage &amp; DQE</3><4>Gestion des fournisseurs</4><5>Bons de commande</5><6>Suivi des coûts</6><7>Appli feuilles de temps</7><8>Calculateur carbone</8><9>Complément Revit</9><10>Intégrations</10>",
  "07f25888175c": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7> <8>Essai gratuit de 7 jours <9>↗</9></8>",
- "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>"
+ "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>",
+ "197101e9db29": "Ouvrir le menu"
 }

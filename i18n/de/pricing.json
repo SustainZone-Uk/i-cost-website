@@ -248,7 +248,7 @@
  "5108475eed3a": "Ja. Fügen Sie in der App unter Abrechnung (Billing) ein Modul für &pound;10 pro Vollnutzer und Monat hinzu oder wechseln Sie zu Complete. Ihre Projekte und Daten bleiben, wie sie sind.",
  "db123d81b518": "Zwei, und nur wenn Sie sie möchten: ein weiteres Modul zusätzlich zu Ihrem Paket, &pound;10 pro Vollnutzer und Monat, und die Live-Anbindung an Xero, &pound;10 im Monat für Ihr gesamtes Unternehmen (sie setzt Procurement voraus). Sonst nichts.",
  "718e2a1bb304": "Ja. Drei Vollnutzer mit einem Paket kosten &pound;75 im Monat ohne Einrichtungsgebühr, und alle anderen können kostenlose Light-Nutzer sein. Starten Sie mit einer 7-tägigen kostenlosen Testphase an einem laufenden Projekt. Lieferanten nutzen das Portal kostenlos.",
- "8bc5152e9f92": "Wählen Sie ein Paket: Estimating, Procurement oder Site & Labour ab £25 pro Nutzer und Monat, oder Complete mit allem für £35. Ein Modul für £10 dazu. Light-Nutzer und Lieferanten kostenlos. 7 Tage kostenlos testen.",
+ "8bc5152e9f92": "Estimating, Procurement oder Site & Labour ab £25 pro Nutzer/Monat, oder Complete für £35. Modul für £10 dazu. Lieferanten kostenlos. 7 Tage gratis testen.",
  "8c1f35816076": "Estimating, Procurement oder Site & Labour ab £25 pro Nutzer und Monat, oder Complete mit allem für £35. Light-Nutzer und Lieferanten kostenlos. 7 Tage kostenlos testen.",
  "f2b5a71052e7": "Paket anzeigen",
  "a1e4b9eb240b": "Software für Kalkulation, Einkauf, Baustelle und Personal, Kostencontrolling und CO₂-Bilanz für UK-Bauunternehmen, angeboten als Pakete: Estimating, Procurement, Site & Labour oder Complete mit allem.",
@@ -394,5 +394,7 @@
  "e447ac87c187": "Lebenszyklus-Emissionen, A1&ndash;A5 bis D",
  "a6043cca26ba": "<1>Lösungen</1><2>Projektmanagement</2><3>Kalkulation &amp; LV</3><4>Lieferantenmanagement</4><5>Bestellungen</5><6>Kostenverfolgung</6><7>Stundenzettel-App</7><8>CO₂-Rechner</8><9>Revit-Add-in</9><10>Integrationen</10>",
  "07f25888175c": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7> <8>7 Tage kostenlos testen <9>↗</9></8>",
- "22702ce93481": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>"
+ "22702ce93481": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>",
+ "197101e9db29": "Menü öffnen",
+ "9f47b7e77df4": "Video abspielen (2:00): das zweiminütige Produktvideo von I-Cost"
 }

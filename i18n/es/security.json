@@ -78,7 +78,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Todos los derechos reservados.",
  "c0691470d442": "<1>Política de privacidad</1><2>Condiciones del servicio</2><3>Seguridad y confianza</3>",
  "70bc4e042779": "I-Cost Ltd · Registrada en Inglaterra y Gales, número de sociedad 09789057 · Domicilio social: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "d13b9ba4bf40": "Cómo protege I-Cost los precios, pedidos y el personal de las empresas constructoras: espacios de trabajo separados, inicio de sesión en dos pasos, registro de seguridad, archivos privados, copias de seguridad cada hora y un servidor de reserva en el Reino Unido. Certificados en Cyber Essentials; alineándonos con ISO/IEC 27001 (sin certificación).",
+ "d13b9ba4bf40": "Cómo protege I-Cost sus datos: acceso en dos pasos, copias cada hora. Certificados Cyber Essentials; alineándonos con ISO/IEC 27001 (sin certificar).",
  "a72620069cc0": "Seguridad y confianza | Cómo protege I-Cost sus datos",
  "e7cb1ab58b8e": "Espacios de trabajo separados, inicio de sesión en dos pasos, registro de seguridad, archivos privados, copias de seguridad cada hora y un servidor de reserva en el Reino Unido. Certificados en Cyber Essentials; alineándonos con ISO/IEC 27001 (sin certificación).",
  "b7aef5008827": "I-Cost",
@@ -111,5 +111,6 @@
  "57d53dd32bc5": "Protege sus datos si alguna copia sale por separado: una copia de seguridad, un archivo de la base de datos o un documento guardado serían ilegibles sin nuestras claves, que nunca se guardan junto con las copias de seguridad. Mientras usa I-Cost no cambia nada: los archivos se abren con normalidad para las personas que han iniciado sesión en su empresa. El cifrado funciona junto con los espacios de trabajo separados de cada empresa, el inicio de sesión en dos pasos y el registro de seguridad, que protegen su propia cuenta.",
  "a6043cca26ba": "<1>Soluciones</1><2>Gestión de proyectos</2><3>Presupuestos y mediciones</3><4>Gestión de proveedores</4><5>Pedidos de compra</5><6>Control de costes</6><7>App de partes de horas</7><8>Calculadora de carbono</8><9>Complemento para Revit</9><10>Integraciones</10>",
  "07f25888175c": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7> <8>Prueba gratuita de 7 días <9>↗</9></8>",
- "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>"
+ "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>",
+ "197101e9db29": "Abrir menú"
 }

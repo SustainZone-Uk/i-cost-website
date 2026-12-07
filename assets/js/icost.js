@@ -115,14 +115,14 @@
   const siteNav = document.getElementById("siteNav");
   const closeMenu = () => {
     menuToggle?.setAttribute("aria-expanded", "false");
-    menuToggle?.setAttribute("aria-label", "Open navigation");
+    menuToggle?.setAttribute("aria-label", "Open menu");
     siteNav?.classList.remove("is-open");
   };
 
   menuToggle?.addEventListener("click", () => {
     const open = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!open));
-    menuToggle.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+    menuToggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
     siteNav?.classList.toggle("is-open", !open);
   });
 

@@ -171,7 +171,7 @@
  "e9b19c5c1559": "Une seule, et uniquement si vous la souhaitez : la connexion Xero en direct, £10 par mois pour toute votre entreprise. Si vous payez par carte, elle est ajoutée à votre abonnement dès que nous l'activons. Tout le reste, versions bêta comprises, est inclus dans le prix par utilisateur.",
  "03ac7348d84c": "Les données de chaque entreprise sont cloisonnées et ses fichiers sont privés. La connexion peut se faire en deux étapes, et un journal de sécurité montre à vos administrateurs qui s'est connecté et ce qui a changé. Vos données sont sauvegardées hors site toutes les heures, avec un serveur de secours au Royaume-Uni prêt à prendre le relais. Nous alignons notre sécurité de l'information sur ISO/IEC 27001, la norme internationale ; nous ne sommes pas certifiés.",
  "a85fbd612e62": "Oui. Vous payez £35 par utilisateur et par mois, sans frais de mise en place : une équipe de deux personnes coûte donc £70 par mois, et vous pouvez commencer par un essai gratuit de 7 jours sur un chantier en cours. Les fournisseurs utilisent le portail gratuitement.",
- "bf716420b6af": "Tarifs I-Cost | Logiciel pour le BTP à partir de £25 par utilisateur",
+ "bf716420b6af": "Tarifs I-Cost | Logiciel BTP dès £25 par utilisateur",
  "cf058e70442f": "Choisissez votre formule.<1>Ou prenez tout.</1>",
  "9a564e9739dd": "Commencez par la partie du travail que vous gérez : Estimating, Procurement ou Site &amp; Labour, à partir de &pound;25 par utilisateur et par mois. Ajoutez un autre module pour &pound;10 quand vous en avez besoin, ou choisissez Complete, tout en un, pour &pound;35. Les personnes qui consultent et approuvent seulement, ainsi que vos fournisseurs, ne paient rien.",
  "57bce7dac42b": "Comment s'articulent les formules",
@@ -248,7 +248,7 @@
  "5108475eed3a": "Oui. Ajoutez un module pour &pound;10 par utilisateur complet et par mois, ou passez à Complete, depuis la Facturation (Billing) dans l'application. Vos projets et vos données restent tels quels.",
  "db123d81b518": "Deux, et uniquement si vous les souhaitez : un module supplémentaire en plus de votre formule, &pound;10 par utilisateur complet et par mois, et la connexion Xero en direct, &pound;10 par mois pour toute votre entreprise (elle nécessite Procurement). Rien d'autre.",
  "718e2a1bb304": "Oui. Trois utilisateurs complets sur une formule coûtent &pound;75 par mois, sans frais de mise en place, et tous les autres peuvent être des utilisateurs légers gratuits. Commencez par un essai gratuit de 7 jours sur un chantier en cours. Les fournisseurs utilisent le portail gratuitement.",
- "8bc5152e9f92": "Choisissez une formule : Estimating, Procurement ou Site & Labour à partir de £25 par utilisateur et par mois, ou Complete avec tout inclus pour £35. Ajoutez un module pour £10. Utilisateurs légers et fournisseurs gratuits. Essai gratuit de 7 jours.",
+ "8bc5152e9f92": "Estimating, Procurement ou Site & Labour dès £25 par utilisateur/mois, ou Complete à £35. +£10 par module. Fournisseurs gratuits. Essai gratuit de 7 jours.",
  "8c1f35816076": "Estimating, Procurement ou Site & Labour à partir de £25 par utilisateur et par mois, ou Complete avec tout inclus pour £35. Utilisateurs légers et fournisseurs gratuits. Essai gratuit de 7 jours.",
  "f2b5a71052e7": "Afficher une formule",
  "a1e4b9eb240b": "Logiciel de chiffrage, d'achats, de gestion du chantier et de la main-d'œuvre, de maîtrise des coûts et de carbone pour les entreprises du BTP au Royaume-Uni, proposé en formules : Estimating, Procurement, Site & Labour, ou Complete avec tout inclus.",
@@ -394,5 +394,7 @@
  "e447ac87c187": "Carbone sur le cycle de vie, de A1&ndash;A5 à D",
  "a6043cca26ba": "<1>Solutions</1><2>Gestion de projet</2><3>Chiffrage &amp; DQE</3><4>Gestion des fournisseurs</4><5>Bons de commande</5><6>Suivi des coûts</6><7>Appli feuilles de temps</7><8>Calculateur carbone</8><9>Complément Revit</9><10>Intégrations</10>",
  "07f25888175c": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7> <8>Essai gratuit de 7 jours <9>↗</9></8>",
- "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>"
+ "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>",
+ "197101e9db29": "Ouvrir le menu",
+ "9f47b7e77df4": "Lire la vidéo (2:00) : la vidéo de présentation d'I-Cost en deux minutes"
 }

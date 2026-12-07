@@ -1,5 +1,5 @@
 {
- "e4881821f973": "I-Cost Model Link: Revit-Mengen in ein LV | Hilfe und Download",
+ "e4881821f973": "I-Cost Model Link: Revit-Mengen ins LV | Hilfe und Download",
  "998420933b3a": "<1>Zum Hauptinhalt springen</1>",
  "9dedda3288be": "<1><2/><3>I-COST</3></1>",
  "ec3e3e8d720f": "I-Cost Startseite",
@@ -140,7 +140,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Alle Rechte vorbehalten.",
  "c0691470d442": "<1>Datenschutz</1><2>Nutzungsbedingungen</2><3>Sicherheit &amp; Vertrauen</3>",
  "70bc4e042779": "I-Cost Ltd · Eingetragen in England und Wales, Registernummer 09789057 · Eingetragener Sitz: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "e8e63433e206": "Kostenloses Revit-Add-in (Revit 2023-2027), das Modellmengen an Import BOQ in I-Cost sendet. Download, Verbindung, Senden, was ermittelt wird, Mac-Nutzer, Datenschutz und Hilfe.",
+ "e8e63433e206": "Kostenloses Revit-Add-in (2023-2027), das Modellmengen an Import BOQ in I-Cost sendet. Download, Verbindung, Senden, Mengen, Mac, Datenschutz und Hilfe.",
  "b7aef5008827": "I-Cost",
  "0f53b30706b1": "Navigation öffnen",
  "d36dad20338f": "Hauptnavigation",
@@ -155,5 +155,6 @@
  "37215cdcdf31": "Ja. Es ist seit dem 23. November 2026 als I-Cost Model Link im Autodesk App Store (Autodesk Marketplace) gelistet: https://marketplace.autodesk.com/apps/5b20f345-bedf-4aba-984f-0046e8409f14 . Sie können es auch von dieser Seite oder in I-Cost unter My Account > Connected apps herunterladen. In beiden Fällen ist es dasselbe Add-in.",
  "a6043cca26ba": "<1>Lösungen</1><2>Projektmanagement</2><3>Kalkulation &amp; LV</3><4>Lieferantenmanagement</4><5>Bestellungen</5><6>Kostenverfolgung</6><7>Stundenzettel-App</7><8>CO₂-Rechner</8><9>Revit-Add-in</9><10>Integrationen</10>",
  "b3873d1b7ba9": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Blogs &amp; Insights</7> <8>7 Tage kostenlos testen <9>↗</9></8>",
- "7b086021e6b4": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Blogs &amp; Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>"
+ "7b086021e6b4": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Blogs &amp; Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>",
+ "197101e9db29": "Menü öffnen"
 }

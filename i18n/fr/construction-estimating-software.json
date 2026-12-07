@@ -1,5 +1,5 @@
 {
- "86ba0e1590f1": "Logiciel de chiffrage BTP au Royaume-Uni | Chiffrage de DQE | I-Cost",
+ "86ba0e1590f1": "Logiciel de chiffrage BTP (UK) | Chiffrage de DQE | I-Cost",
  "998420933b3a": "<1>Aller au contenu principal</1>",
  "9dedda3288be": "<1><2/><3>I-COST</3></1>",
  "ec3e3e8d720f": "Accueil I-Cost",
@@ -102,7 +102,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Tous droits réservés.",
  "c0691470d442": "<1>Politique de confidentialité</1><2>Conditions d'utilisation</2><3>Sécurité et confiance</3>",
  "70bc4e042779": "I-Cost Ltd · Société immatriculée en Angleterre et au pays de Galles, numéro 09789057 · Siège social : Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "e764b56d0610": "Un logiciel de chiffrage BTP qui part du DQE du client : import Excel ou BIM, chiffrage avec des prix réels, application de la marge et envoi du devis client.",
+ "e764b56d0610": "Logiciel de chiffrage BTP qui part du DQE du client : import Excel ou BIM, chiffrage avec des prix réels, application de la marge et envoi du devis client.",
  "0f53b30706b1": "Ouvrir la navigation",
  "d36dad20338f": "Navigation principale",
  "c766e665183d": "Fil d'Ariane",
@@ -188,5 +188,7 @@
  "c41d50e13629": "Oui, à partir d'une maquette BIM : importez un fichier IFC exporté depuis Revit, ArchiCAD, Tekla ou un logiciel similaire, et I-Cost totalise les quantités, en conservant les niveaux, dans le même aperçu que pour un import de DQE. Dans Revit 2023 à 2027, le complément gratuit I-Cost Model Link les envoie directement depuis la maquette. Vous métrez des plans PDF dans Bluebeam Revu ? Exportez la Markups List (CSV ou XML) et I-Cost totalise les métrés par plan et par calque.",
  "a6043cca26ba": "<1>Solutions</1><2>Gestion de projet</2><3>Chiffrage &amp; DQE</3><4>Gestion des fournisseurs</4><5>Bons de commande</5><6>Suivi des coûts</6><7>Appli feuilles de temps</7><8>Calculateur carbone</8><9>Complément Revit</9><10>Intégrations</10>",
  "07f25888175c": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7> <8>Essai gratuit de 7 jours <9>↗</9></8>",
- "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>"
+ "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>",
+ "197101e9db29": "Ouvrir le menu",
+ "94079c8dabcd": "Artisan sur un chantier tenant une facture impayée à côté d'un bocal de pièces"
 }

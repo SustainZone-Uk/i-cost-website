@@ -202,8 +202,8 @@
 .mx-text { position: relative; }
 .mx-text::before { content: ''; display: block; height: 150px; margin: -26px -26px 18px; border-radius: 12px 12px 0 0;
   background: linear-gradient(180deg, rgba(6,27,42,0) 40%, rgba(6,27,42,.55)), var(--mx-photo) center / cover no-repeat; }
-.mx-est { --mx-photo: url(../images/photos/pexels-plans-table-640.webp); }
-.mx-proc { --mx-photo: url(../images/photos/pexels-timber-yard-640.webp); }
+.mx-est { --mx-photo: url(../images/photos/pexels-plans-table-640v2.webp); }
+.mx-proc { --mx-photo: url(../images/photos/pexels-timber-yard-640v2.webp); }
 .mx-site { --mx-photo: url(../images/photos/pexels-site-team-phone-640.webp); }
 @media (max-width: 900px) { .mx-text::before { margin: -18px -18px 14px; height: 120px; } }
 

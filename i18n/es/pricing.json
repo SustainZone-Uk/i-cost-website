@@ -171,7 +171,7 @@
  "e9b19c5c1559": "Uno, y solo si lo desea: la conexión en directo con Xero, £10 al mes para toda su empresa. Si paga con tarjeta, se añade a su suscripción cuando la activamos. Todo lo demás, funciones beta incluidas, está en el precio por usuario.",
  "03ac7348d84c": "Los datos de cada empresa se mantienen separados y sus archivos son privados. El acceso puede usar inicio de sesión en dos pasos, y un registro de seguridad muestra a sus administradores quién ha iniciado sesión y qué ha cambiado. Se hace una copia de seguridad externa de sus datos cada hora, con un servidor de reserva en el Reino Unido listo para tomar el relevo. Estamos alineando nuestra seguridad de la información con ISO/IEC 27001, la norma internacional; no estamos certificados.",
  "a85fbd612e62": "Sí. Paga £35 por usuario al mes sin cuota de alta, así que un equipo de dos personas cuesta £70 al mes, y puede empezar con una prueba gratuita de 7 días en un proyecto en curso. Los proveedores usan el portal gratis.",
- "bf716420b6af": "Precios de I-Cost | Software de construcción desde £25 por usuario",
+ "bf716420b6af": "Precios de I-Cost | Software de obra desde £25 por usuario",
  "cf058e70442f": "Elija su paquete.<1>O lléveselo todo.</1>",
  "9a564e9739dd": "Empiece por la parte del trabajo que usted lleva: Estimating, Procurement o Site &amp; Labour, desde &pound;25 por usuario al mes. Añada otro módulo por &pound;10 cuando lo necesite, o elija Complete, todo en uno, por &pound;35. Quienes solo consultan y aprueban, y sus proveedores, no pagan.",
  "57bce7dac42b": "Cómo encajan los paquetes",
@@ -248,7 +248,7 @@
  "5108475eed3a": "Sí. Añada un módulo por &pound;10 por usuario completo al mes, o pase a Complete, desde Facturación en la aplicación. Sus proyectos y datos se mantienen tal como están.",
  "db123d81b518": "Dos, y solo si los quiere: otro módulo además de su paquete, &pound;10 por usuario completo al mes, y la conexión en directo con Xero, &pound;10 al mes para toda su empresa (requiere Procurement). Nada más.",
  "718e2a1bb304": "Sí. Tres usuarios completos con un paquete cuestan &pound;75 al mes sin cuota de alta, y todos los demás pueden ser usuarios ligeros gratuitos. Empiece con una prueba gratuita de 7 días en un proyecto en curso. Los proveedores usan el portal gratis.",
- "8bc5152e9f92": "Elija un paquete: Estimating, Procurement o Site & Labour desde £25 por usuario al mes, o Complete con todo por £35. Añada un módulo por £10. Usuarios ligeros y proveedores gratis. Prueba gratuita de 7 días.",
+ "8bc5152e9f92": "Estimating, Procurement o Site & Labour desde £25 por usuario/mes, o Complete por £35. Módulos a £10. Usuarios ligeros y proveedores gratis. 7 días gratis.",
  "8c1f35816076": "Estimating, Procurement o Site & Labour desde £25 por usuario al mes, o Complete con todo por £35. Usuarios ligeros y proveedores gratis. Prueba gratuita de 7 días.",
  "f2b5a71052e7": "Mostrar un paquete",
  "a1e4b9eb240b": "Software de presupuestos, compras, obra y mano de obra, control de costes y carbono para contratistas del Reino Unido, vendido en paquetes: Estimating, Procurement, Site & Labour, o Complete con todo.",
@@ -394,5 +394,7 @@
  "e447ac87c187": "Carbono del ciclo de vida completo, de A1&ndash;A5 a D",
  "a6043cca26ba": "<1>Soluciones</1><2>Gestión de proyectos</2><3>Presupuestos y mediciones</3><4>Gestión de proveedores</4><5>Pedidos de compra</5><6>Control de costes</6><7>App de partes de horas</7><8>Calculadora de carbono</8><9>Complemento para Revit</9><10>Integraciones</10>",
  "07f25888175c": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7> <8>Prueba gratuita de 7 días <9>↗</9></8>",
- "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>"
+ "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>",
+ "197101e9db29": "Abrir menú",
+ "9f47b7e77df4": "Ver vídeo (2:00): el vídeo de dos minutos sobre I-Cost"
 }

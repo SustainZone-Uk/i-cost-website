@@ -651,8 +651,8 @@
   "en": "Construction estimating software that starts from the client's BOQ: import Excel or BIM, price with real rates, apply margin and send the client quotation.",
   "kind": "json"
  },
- "0f53b30706b1": {
-  "en": "Open navigation",
+ "197101e9db29": {
+  "en": "Open menu",
   "kind": "attr"
  },
  "d36dad20338f": {
@@ -667,8 +667,8 @@
   "en": "An I-Cost estimate with cost rate, selling rate, profit and total on every line",
   "kind": "attr"
  },
- "8d066a29860a": {
-  "en": "Estimator and site manager going through drawings on a table",
+ "94079c8dabcd": {
+  "en": "Builder on site holding an overdue invoice next to a jar of coins",
   "kind": "attr"
  },
  "9b66539401f5": {

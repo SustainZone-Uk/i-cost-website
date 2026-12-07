@@ -95,7 +95,7 @@
   .hub-core-in.hit { animation: hubCore .8s ease-out !important; } .hub-card { animation: hubIn .35s ease !important; }
   .hub-ring { animation: hubSpin 24s linear infinite !important; }
 }
-.hub-tm a { color: #8fe3ea; }
+.hub-tm a { color: #8fe3ea; text-decoration: underline; }
 
 /* the card when an app is picked: what happens, step by step, and what you gain (3 Dec 2026) */
 .hub-card { display: block; }

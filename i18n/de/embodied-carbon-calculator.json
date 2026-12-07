@@ -93,7 +93,7 @@
  "c78aaa87acd8": "© <1>2026</1> I-Cost. Alle Rechte vorbehalten.",
  "c0691470d442": "<1>Datenschutz</1><2>Nutzungsbedingungen</2><3>Sicherheit &amp; Vertrauen</3>",
  "70bc4e042779": "I-Cost Ltd · Eingetragen in England und Wales, Registernummer 09789057 · Eingetragener Sitz: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
- "474f9cd98ebf": "Ein Rechner für graue Emissionen direkt in Ihrer Baukalkulation: Faktoren der UK-Regierung, aus ÖKOBAUDAT und EPDs je Position sowie Bewertungen der Lebenszyklus-Emissionen nach RICS.",
+ "474f9cd98ebf": "Rechner für graue Emissionen direkt in Ihrer Baukalkulation: Faktoren der UK-Regierung, ÖKOBAUDAT und EPDs je Position, Lebenszyklus-Emissionen nach RICS.",
  "b7aef5008827": "I-Cost",
  "0f53b30706b1": "Navigation öffnen",
  "d36dad20338f": "Hauptnavigation",
@@ -127,5 +127,6 @@
  "70d34562206b": "Export für BECD, die britische CO₂-Datenbank",
  "3109e7fc03ab": "Kann ich meine Ergebnisse mit BECD teilen?",
  "1f21c949a88e": "Ja. BECD (Built Environment Carbon Database) ist die kostenlose britische Datenbank für CO₂-Ergebnisse von Gebäuden, betrieben von BCIS für RICS und Partner, in der die CO₂-Vergleichswerte der Branche entstehen. „Export to BECD“ bei einer Lebenszyklus-CO₂-Bewertung erstellt eine Excel-Datei in der Reihenfolge des BECD-Onlineformulars, die Sie mit Ihrem eigenen Zugang in BECD eintragen. BECD nimmt noch keine Dateien oder Verbindungen anderer Software an, daher sendet I-Cost selbst nichts; wir haben BECD um eine direkte Verbindung gebeten.",
- "c5918fd1d781": "Ja. BECD (Built Environment Carbon Database) ist die kostenlose britische Datenbank für CO₂-Ergebnisse von Gebäuden, betrieben von BCIS für RICS und Partner, in der die CO₂-Vergleichswerte der Branche entstehen. „Export to BECD“ bei einer Lebenszyklus-CO₂-Bewertung erstellt eine Excel-Datei in der Reihenfolge des BECD-Onlineformulars, die Sie mit Ihrem eigenen Zugang in BECD eintragen. BECD nimmt noch keine Dateien oder Verbindungen anderer Software an, daher sendet I-Cost selbst nichts; wir haben BECD um eine direkte Verbindung gebeten."
+ "c5918fd1d781": "Ja. BECD (Built Environment Carbon Database) ist die kostenlose britische Datenbank für CO₂-Ergebnisse von Gebäuden, betrieben von BCIS für RICS und Partner, in der die CO₂-Vergleichswerte der Branche entstehen. „Export to BECD“ bei einer Lebenszyklus-CO₂-Bewertung erstellt eine Excel-Datei in der Reihenfolge des BECD-Onlineformulars, die Sie mit Ihrem eigenen Zugang in BECD eintragen. BECD nimmt noch keine Dateien oder Verbindungen anderer Software an, daher sendet I-Cost selbst nichts; wir haben BECD um eine direkte Verbindung gebeten.",
+ "197101e9db29": "Menü öffnen"
 }

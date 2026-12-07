@@ -68,7 +68,7 @@
       box.className = 'lang-sw';
       const items = Object.keys(UI).filter(l => alts[l]).map(l =>
         '<li><a href="' + here(alts[l]) + '" hreflang="' + l + '" lang="' + l + '" data-lang="' + l + '"' + (l === cur ? ' aria-current="true"' : '') + '>' + UI[l].name + ' <span>' + UI[l].short + '</span></a></li>').join('');
-      box.innerHTML = '<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="' + (UI[cur] || UI.en).label + ': ' + (UI[cur] || UI.en).name + '">' + globe + (UI[cur] || UI.en).short + '</button><ul hidden>' + items + '</ul>';
+      box.innerHTML = '<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="' + (UI[cur] || UI.en).short + ' - ' + (UI[cur] || UI.en).label + ': ' + (UI[cur] || UI.en).name + '">' + globe + (UI[cur] || UI.en).short + '</button><ul hidden>' + items + '</ul>';
       const btn = box.querySelector('button'), list = box.querySelector('ul');
       btn.addEventListener('click', e => { e.stopPropagation(); const open = list.hidden; list.hidden = !open; btn.setAttribute('aria-expanded', open ? 'true' : 'false'); });
       document.addEventListener('click', e => { if (!box.contains(e.target)) { list.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
