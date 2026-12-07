@@ -1,6 +1,6 @@
 # I-Cost
 
-> I-Cost is construction estimating, procurement, cost control and carbon software for UK contractors. The client's BOQ, the estimate, client quotations, supplier quotes, purchase orders, deliveries, site timesheets, the programme and cost and carbon reports sit in one place, so contractors can see the forecast margin on every project. Sold as packages: Estimating, Procurement or Site & Labour from £25 per user per month, or Complete with everything for £35, after a 7-day free trial (no bank card needed). Add a module for £10 per user. Light users and suppliers are free.
+> I-Cost is construction estimating, procurement, cost control and carbon software for UK contractors. The client's BOQ, the estimate, client quotations, supplier quotes, purchase orders, deliveries, site timesheets, the programme and cost and carbon reports sit in one place, so contractors can see the forecast margin on every project. Sold as packages: Estimating, Procurement or Site & Labour from £25 per user per month, or Complete with everything for £35, after a 7-day free trial (no bank card needed). Add a module for £10 per user. Light users and suppliers are free. In South and Southeast Asia (India, Sri Lanka, Pakistan, Bangladesh, Nepal, Bhutan, Maldives, Malaysia, Indonesia, the Philippines, Vietnam, Thailand, Cambodia, Laos, Myanmar and Timor-Leste) the same 7-day free trial applies, then I-Cost is priced by quotation (https://www.i-cost.co.uk/uat/public/get-a-quote); the £ prices are UK prices.
 
 I-Cost is for UK main contractors and specialist subcontractors: commercial directors, quantity surveyors, estimators, buyers, project and site managers, sustainability leads and finance teams. It runs in the browser and installs like an app on phone, tablet and PC.
 
@@ -29,7 +29,7 @@ Why real prices matter: AI tools can help draft an estimate but do not know toda
 - [Who it's for](https://i-cost.co.uk/contractors/): what changes for directors, QSs, estimators, buyers, site managers, sustainability leads, finance and suppliers
 - [Benefits](https://i-cost.co.uk/benefits/): where construction margin leaks and how to protect it, with sourced figures and a margin calculator
 - [How it works](https://i-cost.co.uk/how-it-works/): getting started in five steps and the ten steps of every project (Project, Design, Estimate, Supplier prices, Client quote, Budget, Orders, Deliveries, Site work, Report)
-- [Pricing](https://i-cost.co.uk/pricing/): packages from £25 per user per month (Estimating, Procurement, Site & Labour), Complete £35 with everything; add a module for £10
+- [Pricing](https://i-cost.co.uk/pricing/): packages from £25 per user per month (Estimating, Procurement, Site & Labour), Complete £35 with everything; add a module for £10 (UK prices; South and Southeast Asia by quotation after the free trial)
 - [Connect I-Cost to Xero](https://i-cost.co.uk/help/xero/): help for the live Xero connection: what it sends and reads, price (£10 a month per company), set-up steps, data shared and troubleshooting
 - [Contact](https://i-cost.co.uk/contact/): free trial, request a quote, or book a demo or commercial health check
 
