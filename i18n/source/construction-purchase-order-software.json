@@ -1,6 +1,6 @@
 {
- "6b11c336f4b4": {
-  "en": "Construction Purchase Order Software | I-Cost",
+ "006b99569557": {
+  "en": "Construction Purchase Order Software for UK Firms | I-Cost",
   "kind": "json"
  },
  "998420933b3a": {
@@ -35,12 +35,12 @@
   "en": "Purchase order system for construction",
   "kind": "html"
  },
- "55202148499c": {
-  "en": "A purchase order system<1>built for construction.</1>",
+ "2924b6a3bf2a": {
+  "en": "Construction purchase order software<1>that knows the budget.</1>",
   "kind": "html"
  },
- "437d687b0e3a": {
-  "en": "Raise purchase orders from the estimate or the winning quote, track each order from sent to delivered and invoiced, and see the committed cost against the budget the moment it is sent.",
+ "4022f07441ce": {
+  "en": "I-Cost is construction purchase order software for UK contractors and subcontractors. Raise purchase orders from the estimate or the winning quote, track each order from sent to delivered and invoiced, and see the committed cost against the budget the moment it is sent.",
   "kind": "html"
  },
  "0d9002916e40": {
@@ -123,8 +123,8 @@
   "en": "From order<1/><2>to invoice.</2>",
   "kind": "html"
  },
- "dd76896e5aa0": {
-  "en": "Every purchase order keeps its revisions, its delivery progress and its paperwork. Suppliers accept the order and record each dispatch with a QR delivery note; your team scans it, confirms what arrived and flags anything short or damaged. Goods received, invoices and credit notes all count towards the committed and incurred cost in the report.",
+ "0c5c349dc9f3": {
+  "en": "Every purchase order keeps its revisions, its delivery progress and its paperwork. Suppliers accept the order and record each dispatch with a QR delivery note; your team scans it, confirms what arrived and flags anything short or damaged. Goods received, invoices and credit notes all count towards the committed and incurred cost in the <1>project cost report</1>. Agreed supplier price lists fill in the order for you, site teams can send material requests to the buyer, suppliers can upload certificates such as a C of C against the order, and every order exports to Excel, for one project or all of them.",
   "kind": "html"
  },
  "13164f917c8b": {
@@ -595,6 +595,14 @@
   "en": "Yes. Record what arrived on each line, as many times as needed, or confirm a supplier's dispatch and mark anything short, damaged or wrong.",
   "kind": "json"
  },
+ "40f2864fa923": {
+  "en": "Does I-Cost check invoices against the order and the delivery?",
+  "kind": "json"
+ },
+ "61d6d1596ac8": {
+  "en": "Yes. Waiting invoices are checked against what was ordered and what was delivered before you approve them, so an overcharge or missing goods shows up before you pay.",
+  "kind": "json"
+ },
  "9dffe6e13a7d": {
   "en": "Do suppliers need an I-Cost account?",
   "kind": "json"
@@ -603,12 +611,12 @@
   "en": "They receive the order by email, and can use the free supplier portal to accept it, record dispatches and print QR delivery notes.",
   "kind": "json"
  },
- "fb597a0781c7": {
-  "en": "Does I-Cost work with Xero?",
+ "7215701a70b6": {
+  "en": "Do purchase orders link to Xero?",
   "kind": "json"
  },
- "c44f34a5295f": {
-  "en": "Yes, two ways. With the live Xero connection, Send to Xero puts supplier invoices into Xero as draft bills with one click, or by themselves as each one is approved: suppliers become Xero contacts, projects become tracking, and paid dates come back to I-Cost, with an email to the supplier if you want. I-Cost never approves, pays or deletes anything in Xero. It is &pound;10 a month for your whole company, and we switch it on when you ask from inside I-Cost. Or, free, Export bills for Xero downloads a file in Xero's bill import layout to import yourself. QuickBooks and Sage aren't supported yet.",
+ "9f53db299198": {
+  "en": "Yes, two ways. With the live Xero connection, Send to Xero puts supplier invoices into Xero as draft bills with one click, or by themselves as each one is approved: suppliers become Xero contacts, projects become tracking, and paid dates come back to I-Cost, with an email to the supplier if you want. I-Cost never approves, pays or deletes anything in Xero. It is &pound;10 a month for your whole company, and we switch it on when you ask from inside I-Cost. Or, free, Export bills for Xero downloads a file in Xero's bill import layout to import yourself. Approved invoices can also be downloaded as a free bills file for QuickBooks Online; see <1>Integrations</1> for the other accounting software I-Cost works with.",
   "kind": "html"
  },
  "60756af26962": {
@@ -683,8 +691,8 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "6e0310b2ce42": {
-  "en": "A purchase order system built for construction: orders from the estimate, supplier progress, QR delivery notes, goods received, invoices and committed cost.",
+ "3bb4c1e0251e": {
+  "en": "Purchase order software for construction: raise POs from the estimate, track deliveries, check invoices, send bills to Xero and see committed cost live.",
   "kind": "json"
  },
  "197101e9db29": {
@@ -751,8 +759,8 @@
   "en": "Purchase orders",
   "kind": "json"
  },
- "75f74790367d": {
-  "en": "Yes, two ways. With the live Xero connection, Send to Xero puts supplier invoices into Xero as draft bills with one click, or by themselves as each one is approved: suppliers become Xero contacts, projects become tracking, and paid dates come back to I-Cost, with an email to the supplier if you want. I-Cost never approves, pays or deletes anything in Xero. It is £10 a month for your whole company, and we switch it on when you ask from inside I-Cost. Or, free, Export bills for Xero downloads a file in Xero's bill import layout to import yourself. QuickBooks and Sage aren't supported yet.",
+ "2cc0486a1ccb": {
+  "en": "Yes, two ways. With the live Xero connection, Send to Xero puts supplier invoices into Xero as draft bills with one click, or by themselves as each one is approved: suppliers become Xero contacts, projects become tracking, and paid dates come back to I-Cost, with an email to the supplier if you want. I-Cost never approves, pays or deletes anything in Xero. It is £10 a month for your whole company, and we switch it on when you ask from inside I-Cost. Or, free, Export bills for Xero downloads a file in Xero's bill import layout to import yourself. Approved invoices can also be downloaded as a free bills file for QuickBooks Online; see Integrations for the other accounting software I-Cost works with.",
   "kind": "json"
  }
 }

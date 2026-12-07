@@ -1,6 +1,6 @@
 {
- "c4d5347349b9": {
-  "en": "Construction Timesheet App for Site Teams | I-Cost",
+ "f2d39bc2d23d": {
+  "en": "Construction Timesheet App for UK Site Teams | I-Cost",
   "kind": "json"
  },
  "998420933b3a": {
@@ -39,8 +39,8 @@
   "en": "A construction timesheet app<1>your site team will actually use.</1>",
   "kind": "html"
  },
- "3636326c9262": {
-  "en": "Site teams log their hours on a phone in a few taps, supervisors log a whole gang at once, managers approve the week, and the labour cost lands in the project report the same week.",
+ "9b6d335a2caa": {
+  "en": "I-Cost is a construction timesheet app for UK contractors and subcontractors. Site teams log their hours on a phone in a few taps, supervisors log a whole gang at once, and managers approve the week. Approved hours are costed at your rates in the project report the same week, and the payroll file is ready when the week is locked.",
   "kind": "html"
  },
  "0d9002916e40": {
@@ -111,8 +111,8 @@
   "en": "Labour cost is a guess until month end.",
   "kind": "html"
  },
- "43a881b71cb5": {
-  "en": "Hours are costed at your rates in the report as they are logged.",
+ "ad77521dd01c": {
+  "en": "Approved hours are costed at your rates in the report the same week.",
   "kind": "html"
  },
  "466283b1eabc": {
@@ -123,8 +123,8 @@
   "en": "On site in seconds.<1/><2>In the report the same week.</2>",
   "kind": "html"
  },
- "187d48cd9701": {
-  "en": "On a phone, \"Log my hours\" opens one simple screen: the project, today or yesterday, your items as large buttons and a running total. Supervisors log their gang. Approvers see each person's week, with long days and weekend work flagged, and approved hours are locked. Every hour is costed at your rates in the project report.",
+ "9bbe3a41f8b8": {
+  "en": "On a phone, \"Log my hours\" opens one simple screen: the project, today or yesterday, your items as large buttons and a running total. Supervisors log their gang. Approvers see each person's week, with long days and weekend work flagged, and approved hours are locked. Every approved hour is costed at your rates in the <1>project cost report</1>. Admins can set overtime and weekend rates and record days away, then lock the approved week and download the payroll file.",
   "kind": "html"
  },
  "75fbb48cf33a": {
@@ -157,6 +157,14 @@
  },
  "b172ffa6039f": {
   "en": "Costed at your hourly rates",
+  "kind": "html"
+ },
+ "6d03355eb3b1": {
+  "en": "Overtime and weekend rates",
+  "kind": "html"
+ },
+ "a1080849076d": {
+  "en": "Payroll file for the locked week",
   "kind": "html"
  },
  "c16dfd1733eb": {
@@ -195,8 +203,8 @@
   "en": "Cost",
   "kind": "html"
  },
- "381d4ed96c1a": {
-  "en": "Hours are costed into the project report, with approved hours shown and locked.",
+ "7accff29c7fb": {
+  "en": "Approved hours are costed into the project report and locked.",
   "kind": "html"
  },
  "8ac7aa173f26": {
@@ -443,8 +451,8 @@
   "en": "Who can approve timesheets?",
   "kind": "json"
  },
- "206bd1a284ee": {
-  "en": "Company admins approve everything; project managers, project leads, site managers and supervisors approve on the projects they are on. Nobody can approve their own hours.",
+ "fdbd99a122ff": {
+  "en": "Company admins approve everything; project managers, project leads, site managers and supervisors approve on the projects they are on. Nobody can approve their own hours. Only approved hours count as cost; hours still waiting are shown apart.",
   "kind": "json"
  },
  "b0cd2ebc939f": {
@@ -453,6 +461,22 @@
  },
  "d42b8cbb5a4a": {
   "en": "Yes. The people from the supervisor's last timesheet are ticked already, one tap sets everyone's hours, and each person's hours can still be changed.",
+  "kind": "json"
+ },
+ "886fbe6a5d14": {
+  "en": "Can workers clock in and out on site?",
+  "kind": "json"
+ },
+ "f54c82924a28": {
+  "en": "Yes, if your admin switches it on. Each person answers a short safety check on their phone, then clocks in. I-Cost reads their location only when they press the button, and warns, or blocks if you choose, anyone too far from the site. A No on the safety check tells the supervisor straight away.",
+  "kind": "json"
+ },
+ "51b0738eb88e": {
+  "en": "Can it work out overtime and send hours to payroll?",
+  "kind": "json"
+ },
+ "fd783d6f934f": {
+  "en": "Yes. Admins set overtime and weekend rates and record days away. When the week's hours are approved, lock the week and download the payroll file as CSV for your payroll software.",
   "kind": "json"
  },
  "60756af26962": {
@@ -527,8 +551,8 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "79a2c5927be6": {
-  "en": "A construction timesheet app for site and office: hours logged on a phone in a few taps, gangs in one go, approvals, and labour costed into the project.",
+ "a48e80ca026c": {
+  "en": "Construction timesheet app for UK contractors and subcontractors: hours logged on a phone, gangs in one go, weekly approvals and approved hours costed.",
   "kind": "json"
  },
  "b7aef5008827": {

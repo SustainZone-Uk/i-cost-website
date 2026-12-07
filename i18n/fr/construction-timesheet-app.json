@@ -156,5 +156,18 @@
  "07f25888175c": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7> <8>Essai gratuit de 7 jours <9>↗</9></8>",
  "22702ce93481": "<1>Plateforme</1><2>Pour qui</2><3>Avantages</3><4>Fonctionnement</4><5>Tarifs</5><6>Intégrations</6><7>Ressources</7><8>Contact</8><9>Essai gratuit de 7 jours</9>",
  "197101e9db29": "Ouvrir le menu",
- "d62f9581c8ac": "Grues à tour au-dessus d'un immeuble de grande hauteur en construction"
+ "d62f9581c8ac": "Grues à tour au-dessus d'un immeuble de grande hauteur en construction",
+ "f2d39bc2d23d": "Application de feuilles de temps chantier (UK) | I-Cost",
+ "9b6d335a2caa": "I-Cost est une application de feuilles de temps chantier pour les entreprises du BTP et les sous-traitants du Royaume-Uni. Les équipes de chantier saisissent leurs heures sur téléphone en quelques touches, les chefs d'équipe saisissent toute une équipe d'un coup, et les responsables valident la semaine. Les heures validées sont valorisées à vos taux dans le rapport du projet la même semaine, et le fichier de paie est prêt dès que la semaine est verrouillée.",
+ "ad77521dd01c": "Les heures validées sont valorisées à vos taux dans le rapport la même semaine.",
+ "9bbe3a41f8b8": "Sur téléphone, « Log my hours » ouvre un seul écran simple : le projet, aujourd'hui ou hier, vos postes sous forme de grands boutons et un total en cours. Les chefs d'équipe saisissent les heures de leur équipe. Les valideurs voient la semaine de chaque personne, avec les longues journées et le travail du week-end signalés, et les heures validées sont verrouillées. Chaque heure validée est valorisée à vos taux dans le <1>rapport de coûts du projet</1>. Les administrateurs peuvent définir des taux pour les heures supplémentaires et le week-end et enregistrer les absences, puis verrouiller la semaine validée et télécharger le fichier de paie.",
+ "6d03355eb3b1": "Taux heures supplémentaires et week-end",
+ "a1080849076d": "Fichier de paie de la semaine verrouillée",
+ "7accff29c7fb": "Les heures validées sont valorisées dans le rapport du projet et verrouillées.",
+ "fdbd99a122ff": "Les administrateurs de l'entreprise valident tout ; les chefs de projet, responsables de projet, conducteurs de travaux et chefs d'équipe valident sur les projets auxquels ils participent. Personne ne peut valider ses propres heures. Seules les heures validées comptent comme coût ; les heures encore en attente sont affichées à part.",
+ "886fbe6a5d14": "Les ouvriers peuvent-ils pointer à l'arrivée et au départ sur le chantier ?",
+ "f54c82924a28": "Oui, si votre administrateur l'active. Chaque personne répond à un court contrôle de sécurité sur son téléphone, puis pointe son arrivée. I-Cost lit sa position uniquement quand elle appuie sur le bouton, et avertit, ou bloque si vous le choisissez, toute personne trop éloignée du chantier. Un Non au contrôle de sécurité prévient immédiatement le chef d'équipe.",
+ "51b0738eb88e": "Peut-il calculer les heures supplémentaires et envoyer les heures à la paie ?",
+ "fd783d6f934f": "Oui. Les administrateurs définissent les taux des heures supplémentaires et du week-end et enregistrent les absences. Une fois les heures de la semaine validées, verrouillez la semaine et téléchargez le fichier de paie en CSV pour votre logiciel de paie.",
+ "a48e80ca026c": "Application de feuilles de temps chantier (Royaume-Uni) : heures sur téléphone, équipes en une fois, validation hebdomadaire, heures validées valorisées."
 }

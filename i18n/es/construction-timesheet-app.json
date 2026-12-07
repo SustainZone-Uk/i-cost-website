@@ -156,5 +156,18 @@
  "07f25888175c": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7> <8>Prueba gratuita de 7 días <9>↗</9></8>",
  "22702ce93481": "<1>Plataforma</1><2>Para quién es</2><3>Ventajas</3><4>Cómo funciona</4><5>Precios</5><6>Integraciones</6><7>Artículos</7><8>Contacto</8><9>Prueba gratuita de 7 días</9>",
  "197101e9db29": "Abrir menú",
- "d62f9581c8ac": "Grúas torre sobre un edificio de gran altura en construcción"
+ "d62f9581c8ac": "Grúas torre sobre un edificio de gran altura en construcción",
+ "f2d39bc2d23d": "App de partes de horas para obra en el Reino Unido | I-Cost",
+ "9b6d335a2caa": "I-Cost es una app de partes de horas para obra dirigida a contratistas y subcontratistas del Reino Unido. Los equipos de obra registran sus horas en el móvil con unos pocos toques, los encargados registran a toda una cuadrilla a la vez y los responsables aprueban la semana. Las horas aprobadas se valoran a sus tarifas en el informe del proyecto esa misma semana, y el archivo para las nóminas está listo cuando se cierra la semana.",
+ "ad77521dd01c": "Las horas aprobadas se valoran a sus tarifas en el informe esa misma semana.",
+ "9bbe3a41f8b8": "En el móvil, \"Log my hours\" abre una sola pantalla sencilla: el proyecto, hoy o ayer, sus partidas como botones grandes y un total acumulado. Los encargados registran a su cuadrilla. Quienes aprueban ven la semana de cada persona, con las jornadas largas y el trabajo en fin de semana señalados, y las horas aprobadas quedan bloqueadas. Cada hora aprobada se valora a sus tarifas en el <1>informe de costes del proyecto</1>. Los administradores pueden fijar tarifas de horas extra y de fin de semana y registrar los días de ausencia, y después cerrar la semana aprobada y descargar el archivo para las nóminas.",
+ "6d03355eb3b1": "Tarifas de horas extra y fin de semana",
+ "a1080849076d": "Archivo de nóminas de la semana cerrada",
+ "7accff29c7fb": "Las horas aprobadas se valoran en el informe del proyecto y quedan bloqueadas.",
+ "fdbd99a122ff": "Los administradores de la empresa lo aprueban todo; los jefes de proyecto, los responsables de proyecto, los jefes de obra y los encargados aprueban en los proyectos en los que participan. Nadie puede aprobar sus propias horas. Solo las horas aprobadas cuentan como coste; las horas aún pendientes se muestran aparte.",
+ "886fbe6a5d14": "¿Pueden los trabajadores fichar la entrada y la salida en obra?",
+ "f54c82924a28": "Sí, si su administrador lo activa. Cada persona responde a un breve control de seguridad en su móvil y después ficha la entrada. I-Cost lee su ubicación solo cuando pulsa el botón y avisa, o bloquea si usted lo elige, a quien esté demasiado lejos de la obra. Un No en el control de seguridad avisa al encargado de inmediato.",
+ "51b0738eb88e": "¿Puede calcular las horas extra y enviar las horas a nóminas?",
+ "fd783d6f934f": "Sí. Los administradores fijan las tarifas de horas extra y de fin de semana y registran los días de ausencia. Cuando las horas de la semana están aprobadas, cierre la semana y descargue el archivo para las nóminas en CSV para su programa de nóminas.",
+ "a48e80ca026c": "App de partes de horas para obra (Reino Unido): horas en el móvil, cuadrillas de una vez, aprobación semanal y horas aprobadas valoradas."
 }

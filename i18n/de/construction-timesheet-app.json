@@ -156,5 +156,18 @@
  "07f25888175c": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7> <8>7 Tage kostenlos testen <9>↗</9></8>",
  "22702ce93481": "<1>Plattform</1><2>Für wen</2><3>Vorteile</3><4>So funktioniert's</4><5>Preise</5><6>Integrationen</6><7>Insights</7><8>Kontakt</8><9>7 Tage kostenlos testen</9>",
  "197101e9db29": "Menü öffnen",
- "d62f9581c8ac": "Turmdrehkrane über einem Hochhaus im Bau"
+ "d62f9581c8ac": "Turmdrehkrane über einem Hochhaus im Bau",
+ "f2d39bc2d23d": "Stundenzettel-App für die Baustelle (UK) | I-Cost",
+ "9b6d335a2caa": "I-Cost ist eine Stundenzettel-App für die Baustelle, gemacht für britische Bauunternehmen und Nachunternehmer. Baustellenteams erfassen ihre Stunden mit wenigen Fingertipps auf dem Handy, Poliere erfassen eine ganze Kolonne auf einmal, und Projektleiter geben die Woche frei. Freigegebene Stunden werden noch in derselben Woche im Projektbericht zu Ihren Sätzen bewertet, und die Lohndatei steht bereit, sobald die Woche abgeschlossen ist.",
+ "ad77521dd01c": "Freigegebene Stunden werden noch in derselben Woche im Bericht zu Ihren Sätzen bewertet.",
+ "9bbe3a41f8b8": "Auf dem Handy öffnet „Log my hours“ eine einfache Ansicht: das Projekt, heute oder gestern, Ihre Positionen als große Schaltflächen und eine laufende Summe. Poliere erfassen ihre Kolonne. Freigebende sehen die Woche jeder Person, lange Arbeitstage und Wochenendarbeit sind markiert, und freigegebene Stunden werden gesperrt. Jede freigegebene Stunde wird im <1>Projekt-Kostenbericht</1> zu Ihren Sätzen bewertet. Administratoren können Überstunden- und Wochenendsätze festlegen und Abwesenheitstage erfassen, dann die freigegebene Woche abschließen und die Lohndatei herunterladen.",
+ "6d03355eb3b1": "Überstunden- und Wochenendsätze",
+ "a1080849076d": "Lohndatei für die abgeschlossene Woche",
+ "7accff29c7fb": "Freigegebene Stunden fließen als Kosten in den Projektbericht und werden gesperrt.",
+ "fdbd99a122ff": "Administratoren des Unternehmens geben alles frei; Projektmanager, Projektverantwortliche, Bauleiter und Poliere geben auf den Projekten frei, an denen sie beteiligt sind. Niemand kann seine eigenen Stunden freigeben. Nur freigegebene Stunden zählen als Kosten; noch offene Stunden werden getrennt angezeigt.",
+ "886fbe6a5d14": "Können Mitarbeiter auf der Baustelle ein- und ausstempeln?",
+ "f54c82924a28": "Ja, wenn Ihr Administrator es einschaltet. Jede Person beantwortet am Handy einen kurzen Sicherheitscheck und stempelt dann ein. I-Cost liest den Standort nur, wenn die Person auf die Schaltfläche drückt, und warnt, oder sperrt auf Wunsch, jeden, der zu weit von der Baustelle entfernt ist. Bei einem Nein im Sicherheitscheck wird der Polier sofort benachrichtigt.",
+ "51b0738eb88e": "Kann die App Überstunden berechnen und Stunden an die Lohnabrechnung übergeben?",
+ "fd783d6f934f": "Ja. Administratoren legen Überstunden- und Wochenendsätze fest und erfassen Abwesenheitstage. Sind die Stunden der Woche freigegeben, schließen Sie die Woche ab und laden die Lohndatei als CSV für Ihre Lohnabrechnungssoftware herunter.",
+ "a48e80ca026c": "Stundenzettel-App für britische Bauunternehmen und Nachunternehmer: Stunden am Handy, Kolonnen in einem Schritt, Freigabe pro Woche und bewertete Stunden."
 }

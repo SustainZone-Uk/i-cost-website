@@ -1,6 +1,6 @@
 {
- "fc75e0080e46": {
-  "en": "Construction Cost &amp; Budget Tracking Software | I-Cost",
+ "821fd81ff3ad": {
+  "en": "Construction Cost Tracking Software &amp; Cost Tracker | I-Cost",
   "kind": "html"
  },
  "998420933b3a": {
@@ -35,12 +35,12 @@
   "en": "Construction cost &amp; budget tracking",
   "kind": "html"
  },
- "eea5fa89c2b0": {
-  "en": "Construction cost tracking<1>that updates itself.</1>",
+ "742e7cf22851": {
+  "en": "Construction cost tracking software<1>that updates itself.</1>",
   "kind": "html"
  },
- "03f5975c5a84": {
-  "en": "Stop rebuilding the cost tracker every month. In I-Cost, orders, invoices, deliveries and site hours update the committed cost and the forecast margin as they happen, against the budget you locked.",
+ "7472df7b310b": {
+  "en": "I-Cost is construction cost tracking software for UK contractors and subcontractors. Stop rebuilding the cost tracker every month: orders, invoices, deliveries and approved site hours update the committed cost and the forecast margin as they happen, against the budget you locked.",
   "kind": "html"
  },
  "0d9002916e40": {
@@ -79,8 +79,8 @@
   "en": "Committed cost is pieced together from orders and invoices at month end.",
   "kind": "html"
  },
- "52c20f0eed83": {
-  "en": "Committed cost updates as orders, invoices, staff hours and labour come in.",
+ "e8fe60575457": {
+  "en": "Committed cost updates as orders, invoices and approved staff and labour hours come in.",
   "kind": "html"
  },
  "b085106e3c88": {
@@ -123,8 +123,8 @@
   "en": "Budget, committed,<1/><2>forecast. Live.</2>",
   "kind": "html"
  },
- "8957508e023c": {
-  "en": "Lock the estimate and it becomes the approved cost budget. I-Cost then tracks committed cost (orders or invoices, whichever is higher, plus staff and site labour), what has been incurred, and the forecast final cost and margin, by area and by cost type.",
+ "0380f1bc0c53": {
+  "en": "Lock the estimate and it becomes the approved cost budget. I-Cost then tracks committed cost (<1>purchase orders</1> or their invoices, whichever is higher, plus approved staff and site labour hours from the <2>timesheet app</2>), what has been incurred, and the forecast final cost and margin, by area and by cost type. Approved variations are added to the contract value and budget without changing the original estimate, and the purchases report shows what was ordered against the estimate, area by area, and what is not ordered yet.",
   "kind": "html"
  },
  "ff3eb60ca0c7": {
@@ -187,8 +187,8 @@
   "en": "Committed",
   "kind": "html"
  },
- "dadb634b7c52": {
-  "en": "For each order, the order value or its invoices, whichever is higher, plus staff and site labour hours at their rates.",
+ "32beccf5f131": {
+  "en": "For each order, the order value or its invoices, whichever is higher, plus approved staff and site labour hours at their rates.",
   "kind": "html"
  },
  "528bc4bc3815": {
@@ -799,36 +799,44 @@
   "en": "Something else? <1>Ask us</1>.",
   "kind": "html"
  },
+ "0d81e207e2e7": {
+  "en": "How do I track costs on a construction project?",
+  "kind": "json"
+ },
+ "1cff0fbfc68b": {
+  "en": "Lock the estimate as the budget, record each order against it the day it is sent, add approved labour hours every week, and forecast each area at its budget, or at what is committed if that is more. I-Cost does this for you as orders, invoices and hours come in. Our <1>guide to tracking construction costs</1> has the steps and a free Excel cost tracker.",
+  "kind": "html"
+ },
  "bac62276e3fc": {
   "en": "How is committed cost calculated?",
   "kind": "json"
  },
- "93a9689da8eb": {
-  "en": "For each sent purchase order, the order value or its invoices, whichever is higher, plus staff hours at their cost rates and site labour at the operatives' rates, with approved hours shown alongside. A closed order counts only what was invoiced.",
+ "800c2f3f77c3": {
+  "en": "For each sent purchase order, the order value or its invoices, whichever is higher, plus approved staff hours at their cost rates and approved site labour at the operatives' rates. Hours still waiting for approval are shown apart, and you can tick to include them in the project cost report. A closed order counts only what was invoiced.",
+  "kind": "json"
+ },
+ "eccf7a23c828": {
+  "en": "Can I see costs across all my projects?",
+  "kind": "json"
+ },
+ "55a90d5a74fb": {
+  "en": "Yes. Choose All projects in Reporting: the project cost report opens the Portfolio overview, and the purchases, deliveries, hours and items reports add up every project.",
   "kind": "json"
  },
  "511d50b49041": {
   "en": "Can I export cost reports to Excel?",
   "kind": "json"
  },
- "31ee7d558e2c": {
-  "en": "Yes. Reports download as CSV for Excel, and the project report can also be customised and downloaded as a Word or PDF document with your logo.",
-  "kind": "json"
- },
- "e4f59805911b": {
-  "en": "Are figures shown before VAT?",
-  "kind": "json"
- },
- "7bb7068a6fa1": {
-  "en": "Yes. The project cost report shows all amounts before VAT.",
+ "4e21cc15a8a4": {
+  "en": "Yes. Reports download as CSV for Excel, and the project report can also be customised and downloaded as a Word or PDF document with your logo. All amounts are shown before VAT.",
   "kind": "json"
  },
  "41be9c046274": {
   "en": "Can I send supplier invoices to my accounts software?",
   "kind": "json"
  },
- "b0d8e7c04249": {
-  "en": "Yes, to Xero. The live Xero connection sends supplier invoices to Xero as draft bills with one click, or as each one is approved, and brings the paid date back to I-Cost; it is &pound;10 a month for your whole company and we switch it on when you ask. Or export a file for Xero's bill import, free. Other accounting packages aren't supported yet.",
+ "f646095564bf": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills with one click, or as each one is approved, and brings the paid date back to I-Cost; it is &pound;10 a month for your whole company and we switch it on when you ask. Or download a free bills file for Xero or QuickBooks Online. See <1>Integrations</1> for the other accounting software I-Cost works with.",
   "kind": "html"
  },
  "c5c2a2b2c8cd": {
@@ -911,12 +919,12 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "d2086e49e7f3": {
-  "en": "Construction cost tracking that updates itself: approved budget, committed and incurred cost, forecast final cost and margin, by area and cost type.",
+ "a8d30c7ba1a8": {
+  "en": "Construction cost tracking software for UK contractors: budget, committed cost and forecast margin update as orders, invoices and approved hours come in.",
   "kind": "json"
  },
- "edaa92443c58": {
-  "en": "Construction Cost & Budget Tracking Software | I-Cost",
+ "8ef82d2b67fe": {
+  "en": "Construction Cost Tracking Software & Cost Tracker | I-Cost",
   "kind": "json"
  },
  "197101e9db29": {
@@ -987,8 +995,12 @@
   "en": "Cost tracking",
   "kind": "json"
  },
- "ee54241066af": {
-  "en": "Yes, to Xero. The live Xero connection sends supplier invoices to Xero as draft bills with one click, or as each one is approved, and brings the paid date back to I-Cost; it is £10 a month for your whole company and we switch it on when you ask. Or export a file for Xero's bill import, free. Other accounting packages aren't supported yet.",
+ "9b8929deeef5": {
+  "en": "Lock the estimate as the budget, record each order against it the day it is sent, add approved labour hours every week, and forecast each area at its budget, or at what is committed if that is more. I-Cost does this for you as orders, invoices and hours come in. Our guide to tracking construction costs has the steps and a free Excel cost tracker.",
+  "kind": "json"
+ },
+ "ddccbdfbd1bd": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills with one click, or as each one is approved, and brings the paid date back to I-Cost; it is £10 a month for your whole company and we switch it on when you ask. Or download a free bills file for Xero or QuickBooks Online. See Integrations for the other accounting software I-Cost works with.",
   "kind": "json"
  }
 }
