@@ -1,0 +1,14 @@
+{
+ "cbeeb5767007": "Control de facturas",
+ "7ac60a3004d6": "Revise la factura<1/><2>antes de pagarla.</2>",
+ "29cadff4c021": "Antes de que nadie apruebe una factura de proveedor, I-Cost la compara con el pedido y con lo que se entregó y se registró en obra. Si algo no cuadra, lo indica con palabras claras junto a la factura. Aun así puede aprobarla después de revisarla, por ejemplo cuando el extra se acordó por teléfono, y el motivo queda guardado en el registro de seguridad.",
+ "7a7a3f057d2d": "Más que el pedido, incluidos el transporte y otros costes",
+ "cab057b0ec37": "Más de lo que se entregó y registró",
+ "e50075bb527e": "Artículos que llegaron de menos, dañados o equivocados",
+ "7537a79ddc0e": "El mismo número de factura dos veces del mismo proveedor",
+ "b77055f6b5f2": "Sin importe, o sin copia de la factura adjunta",
+ "d7205e52706d": "<1><2></2><3></3><4></4></1><5>I-Cost / Pedido de compra / Facturas</5>",
+ "e3b12df763c7": "Control de facturas · Datos de un proyecto de demostración",
+ "eee2c64a4f22": "Sí. Antes de que apruebe una factura de proveedor, I-Cost la comprueba frente al pedido (incluidos el transporte y otros costes), lo que se entregó y registró, los artículos que llegaron de menos o dañados, otras facturas del mismo proveedor con el mismo número y si hay una copia adjunta. Todo lo que no cuadra se muestra con palabras claras, así que un cobro de más o un material que falta se ve antes de pagar. Aun así puede aprobarla después de revisarla.",
+ "03cbe2416acd": "Tabla de facturas de I-Cost en un pedido de compra: la factura está marcada como Revisar porque supera el pedido en 72 libras"
+}

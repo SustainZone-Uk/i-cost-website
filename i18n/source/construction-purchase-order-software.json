@@ -343,6 +343,46 @@
   "en": "<1>Delivered</1><2>Received on site, then matched to the invoice.</2>",
   "kind": "html"
  },
+ "cbeeb5767007": {
+  "en": "Invoice check",
+  "kind": "html"
+ },
+ "7ac60a3004d6": {
+  "en": "Check the bill<1/><2>before you pay it.</2>",
+  "kind": "html"
+ },
+ "29cadff4c021": {
+  "en": "Before anyone approves a supplier invoice, I-Cost compares it with the order and with what was delivered and booked in on site. If something does not match, it says so in plain words next to the invoice. You can still approve it once you have looked, for example when the extra was agreed on the phone, and the reason is kept in the security log.",
+  "kind": "html"
+ },
+ "7a7a3f057d2d": {
+  "en": "More than the order, including carriage and other costs",
+  "kind": "html"
+ },
+ "cab057b0ec37": {
+  "en": "More than was delivered and booked in",
+  "kind": "html"
+ },
+ "e50075bb527e": {
+  "en": "Items reported short, damaged or wrong on delivery",
+  "kind": "html"
+ },
+ "7537a79ddc0e": {
+  "en": "The same invoice number twice from one supplier",
+  "kind": "html"
+ },
+ "b77055f6b5f2": {
+  "en": "No amount, or no copy of the invoice attached",
+  "kind": "html"
+ },
+ "d7205e52706d": {
+  "en": "<1><2></2><3></3><4></4></1><5>I-Cost / Purchase order / Invoices</5>",
+  "kind": "html"
+ },
+ "e3b12df763c7": {
+  "en": "Invoice check · Demonstration project data",
+  "kind": "html"
+ },
  "8ac7aa173f26": {
   "en": "What you get",
   "kind": "html"
@@ -599,8 +639,8 @@
   "en": "Does I-Cost check invoices against the order and the delivery?",
   "kind": "json"
  },
- "61d6d1596ac8": {
-  "en": "Yes. Waiting invoices are checked against what was ordered and what was delivered before you approve them, so an overcharge or missing goods shows up before you pay.",
+ "eee2c64a4f22": {
+  "en": "Yes. Before you approve a supplier invoice, I-Cost checks it against the order (including carriage and other costs), what was delivered and booked in, items reported short or damaged, other invoices from the same supplier with the same number, and whether a copy is attached. Anything that does not match is shown in plain words, so an overcharge or missing goods shows up before you pay. You can still approve it once you have looked.",
   "kind": "json"
  },
  "9dffe6e13a7d": {
@@ -717,6 +757,10 @@
  },
  "7dad3465ee65": {
   "en": "Steel beams stacked in a supplier yard ready for delivery",
+  "kind": "attr"
+ },
+ "03cbe2416acd": {
+  "en": "I-Cost invoices table on a purchase order: the invoice is marked Check because it comes to 72 pounds more than the order",
   "kind": "attr"
  },
  "46efd654e24f": {
