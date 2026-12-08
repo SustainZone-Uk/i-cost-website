@@ -276,6 +276,16 @@
       },
       "description": "Logiciel de chiffrage, d'achats, de maîtrise des coûts et de carbone pour les entreprises du BTP au Royaume-Uni : import DQE et BIM, devis clients, offres fournisseurs, bons de commande, feuilles de temps chantier, planning, marge prévisionnelle et carbone sur le cycle de vie au même endroit. Commencez par un essai gratuit de 7 jours de toute la plateforme. Aucune carte bancaire n'est nécessaire.",
       "areaServed": "United Kingdom",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "25",
+        "highPrice": "35",
+        "offerCount": "4",
+        "priceCurrency": "GBP",
+        "url": "https://i-cost.co.uk/fr/pricing/",
+        "availability": "https://schema.org/InStock",
+        "description": "Estimating, Procurement ou Site &amp; Labour à partir de £25, ou Complete à £35, par utilisateur complet et par mois après un essai gratuit de 7 jours (sans carte bancaire). Utilisateurs légers et fournisseurs gratuits."
+      },
       "featureList": [
         "Excel and CSV BOQ import",
         "BIM model (IFC) import",
@@ -289,6 +299,7 @@
         "Free supplier portal",
         "Purchase orders, goods received and accruals",
         "QR delivery notes",
+        "Supplier invoice check against the order and the delivery",
         "Item tracker",
         "Approved budget, committed cost and forecast margin",
         "Gantt programme",
@@ -383,7 +394,7 @@
           "name": "I-Cost fonctionne-t-il avec Xero ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui. La connexion Xero en direct envoie les factures fournisseurs dans Xero sous forme de factures brouillon et renvoie les dates de paiement. Vous pouvez aussi télécharger un fichier pour l'import de factures de Xero. QuickBooks et Sage ne sont pas encore pris en charge."
+            "text": "Oui. La connexion Xero en direct envoie les factures fournisseurs dans Xero sous forme de factures brouillon et renvoie les dates de paiement. Vous pouvez aussi télécharger un fichier pour l'import de factures de Xero. Pour QuickBooks Online et Sage 50, I-Cost crée gratuitement un fichier de factures à importer."
           }
         },
         {
@@ -1015,7 +1026,7 @@
         <details><summary>Ne puis-je pas simplement demander les prix à un chatbot IA ?</summary><p>Un chatbot seul ne sait pas ce que vous payez, et les prix des matériaux évoluent chaque mois ; des recherches ont montré que les estimations de l'IA ne sont pas fiables tant qu'on ne lui fournit pas de vrais prix. I-Cost réunit vos offres fournisseurs et les prix de vos bons de commande au même endroit, et ses prix indicatifs IA partent de ces données : vos propres prix passés pour des lignes similaires, puis les sites web de vos fournisseurs si vous cochez l'option. Chaque prix indicatif affiche sa fourchette et son origine, les noms de projets, de clients et de personnes ne sont jamais envoyés, et rien n'entre dans le chiffrage tant que vous n'avez pas cliqué sur Use. Les entreprises disposent d'un quota mensuel d'IA.</p></details>
         <details><summary>I-Cost calcule-t-il le carbone intrinsèque ?</summary><p>Oui. Chaque ligne de chiffrage est associée à un matériau de la bibliothèque carbone d'I-Cost, constituée à partir des données du gouvernement britannique et d'ÖKOBAUDAT, ou vous utilisez vos propres données EPD. Lorsqu'une désignation n'est pas claire, l'IA choisit le matériau le plus proche dans cette bibliothèque ; elle n'invente jamais de chiffre carbone, et chaque correspondance indique sa source. Les évaluations du carbone sur le cycle de vie couvrent les phases A1 à A5 jusqu'à D, selon le RICS Professional Standard (2e édition) et la norme BS EN 15978.</p></details>
         <details><summary>Puis-je utiliser I-Cost sur mon téléphone ?</summary><p>Oui. I-Cost fonctionne dans le navigateur et s'installe comme une application sur téléphone, tablette et PC, sans passer par un store. Les équipes de chantier saisissent leurs heures depuis leur téléphone grâce au raccourci Log my hours.</p></details>
-        <details><summary>I-Cost fonctionne-t-il avec Xero ?</summary><p>Oui. La connexion Xero en direct envoie les factures fournisseurs dans Xero sous forme de factures brouillon et renvoie les dates de paiement. Vous pouvez aussi télécharger un fichier pour l'import de factures de Xero. QuickBooks et Sage ne sont pas encore pris en charge. <a class="inline-link" href="#xero">Découvrir la connexion Xero</a>.</p></details>
+        <details><summary>I-Cost fonctionne-t-il avec Xero ?</summary><p>Oui. La connexion Xero en direct envoie les factures fournisseurs dans Xero sous forme de factures brouillon et renvoie les dates de paiement. Vous pouvez aussi télécharger un fichier pour l'import de factures de Xero. Pour QuickBooks Online et Sage 50, I-Cost crée gratuitement un fichier de factures à importer. <a class="inline-link" href="#xero">Découvrir la connexion Xero</a>.</p></details>
         <details><summary>Les fournisseurs doivent-ils payer ?</summary><p>Non. Les fournisseurs disposent d'un portail gratuit où ils reçoivent vos demandes de prix, envoient leurs prix et suivent vos commandes.</p></details>
         <details><summary>Nos données sont-elles sécurisées ? I-Cost est-il certifié ISO 27001 ?</summary><p>Les données de chaque entreprise sont séparées et ses fichiers sont privés. La connexion peut se faire en deux étapes, et un journal de sécurité montre à vos administrateurs qui s'est connecté et ce qui a changé. Votre base de données et les documents que vous téléversez sont chiffrés sur nos serveurs, et les sauvegardes sont chiffrées avant de quitter le serveur. Vos données sont sauvegardées hors site toutes les heures, avec un serveur de secours au Royaume-Uni prêt à prendre le relais. I-Cost est certifié Cyber Essentials (novembre 2026), le dispositif de sécurité soutenu par le gouvernement britannique. Nous alignons également notre sécurité de l'information sur l'ISO/IEC 27001, la norme internationale ; nous ne sommes pas certifiés. <a class="inline-link" href="/fr/security/">Sécurité et confiance</a></p></details>
         <details><summary>Combien coûte I-Cost ?</summary><p>£35 par utilisateur et par mois pour tout (Complete), ou des modules à partir de £25 par utilisateur et par mois : Estimating, Procurement ou Site &amp; Labour. Commencez par un essai gratuit de 7 jours de toute la plateforme ; aucune carte bancaire n'est nécessaire. Les utilisateurs légers et les fournisseurs ne paient rien. <a class="inline-link" href="/fr/pricing/">Voir les tarifs</a> ou <a class="inline-link" href="/fr/contact/">Réserver une démo</a>.</p></details>

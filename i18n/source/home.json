@@ -2203,8 +2203,8 @@
   "en": "Does I-Cost work with Xero?",
   "kind": "json"
  },
- "f427d06896a9": {
-  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. QuickBooks and Sage aren't supported yet. <1>Explore the Xero connection</1>.",
+ "0e0fec9f1d5f": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. For QuickBooks Online and Sage 50, I-Cost makes a bills file to import, free. <1>Explore the Xero connection</1>.",
   "kind": "html"
  },
  "873507242765": {
@@ -2487,6 +2487,10 @@
   "en": "Construction estimating, procurement, cost control and carbon software for UK contractors: BOQ and BIM import, client quotations, supplier quotes, purchase orders, site timesheets, programme, forecast margin and whole life carbon in one place. Start with a 7-day free trial of the full platform. No bank card required.",
   "kind": "json"
  },
+ "867e3110e69a": {
+  "en": "Estimating, Procurement or Site & Labour from £25, or Complete £35, per full user per month after a 7-day free trial (no bank card needed). Light users and suppliers free.",
+  "kind": "json"
+ },
  "97be4b2e9206": {
   "en": "A two-minute tour of I-Cost, construction estimating and cost control software for UK contractors: BOQ import, estimating, supplier quotes, purchase orders and cost reports in one place.",
   "kind": "json"
@@ -2495,8 +2499,8 @@
   "en": "Yes. Choose an IFC file exported from Revit, ArchiCAD, Tekla or a similar program. I-Cost adds up the quantities in your browser and shows them in the same preview as a BOQ import. The model itself is not uploaded to our server. Working in Revit 2023 to 2027? The free I-Cost Model Link add-in sends the quantities straight from Revit, with no IFC export.",
   "kind": "json"
  },
- "89afe145fd8a": {
-  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. QuickBooks and Sage aren't supported yet.",
+ "ad1c9051caa5": {
+  "en": "Yes. The live Xero connection sends supplier invoices to Xero as draft bills and brings paid dates back. You can also download a file for Xero's bill import. For QuickBooks Online and Sage 50, I-Cost makes a bills file to import, free.",
   "kind": "json"
  },
  "c9a472d8e536": {
