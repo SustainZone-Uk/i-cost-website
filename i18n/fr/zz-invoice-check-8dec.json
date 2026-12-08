@@ -10,5 +10,6 @@
  "d7205e52706d": "<1><2></2><3></3><4></4></1><5>I-Cost / Bon de commande / Factures</5>",
  "e3b12df763c7": "Contrôle des factures · Données d'un projet de démonstration",
  "eee2c64a4f22": "Oui. Avant que vous approuviez une facture fournisseur, I-Cost la vérifie par rapport à la commande (transport et autres frais compris), à ce qui a été livré et réceptionné, aux articles signalés manquants ou endommagés, aux autres factures du même fournisseur portant le même numéro, et à la présence d'une copie jointe. Tout écart est affiché en termes simples, pour qu'une surfacturation ou une marchandise manquante apparaisse avant le paiement. Vous pouvez quand même l'approuver après vérification.",
- "03cbe2416acd": "Tableau des factures I-Cost sur un bon de commande : la facture est marquée À vérifier car elle dépasse la commande de 72 livres"
+ "03cbe2416acd": "Tableau des factures I-Cost sur un bon de commande : la facture est marquée À vérifier car elle dépasse la commande de 72 livres",
+ "dc623238267d": "Une démonstration gratuite sur votre propre projet. Les formules commencent à £25 par utilisateur et par mois."
 }

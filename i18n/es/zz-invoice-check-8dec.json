@@ -10,5 +10,6 @@
  "d7205e52706d": "<1><2></2><3></3><4></4></1><5>I-Cost / Pedido de compra / Facturas</5>",
  "e3b12df763c7": "Control de facturas · Datos de un proyecto de demostración",
  "eee2c64a4f22": "Sí. Antes de que apruebe una factura de proveedor, I-Cost la comprueba frente al pedido (incluidos el transporte y otros costes), lo que se entregó y registró, los artículos que llegaron de menos o dañados, otras facturas del mismo proveedor con el mismo número y si hay una copia adjunta. Todo lo que no cuadra se muestra con palabras claras, así que un cobro de más o un material que falta se ve antes de pagar. Aun así puede aprobarla después de revisarla.",
- "03cbe2416acd": "Tabla de facturas de I-Cost en un pedido de compra: la factura está marcada como Revisar porque supera el pedido en 72 libras"
+ "03cbe2416acd": "Tabla de facturas de I-Cost en un pedido de compra: la factura está marcada como Revisar porque supera el pedido en 72 libras",
+ "dc623238267d": "Una demostración gratuita con su propio proyecto. Los planes empiezan en £25 por usuario al mes."
 }

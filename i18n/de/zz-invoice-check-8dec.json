@@ -10,5 +10,6 @@
  "d7205e52706d": "<1><2></2><3></3><4></4></1><5>I-Cost / Bestellung / Rechnungen</5>",
  "e3b12df763c7": "Rechnungsprüfung · Daten eines Demoprojekts",
  "eee2c64a4f22": "Ja. Bevor Sie eine Lieferantenrechnung freigeben, prüft I-Cost sie gegen die Bestellung (einschließlich Fracht und sonstiger Kosten), gegen das, was geliefert und gebucht wurde, gegen als fehlend oder beschädigt gemeldete Positionen, gegen andere Rechnungen desselben Lieferanten mit derselben Nummer und darauf, ob eine Kopie angehängt ist. Alles, was nicht passt, wird in klaren Worten angezeigt, sodass eine Überberechnung oder fehlende Ware vor der Zahlung auffällt. Sie können sie nach der Prüfung trotzdem freigeben.",
- "03cbe2416acd": "I-Cost-Rechnungstabelle zu einer Bestellung: Die Rechnung ist mit Prüfen markiert, weil sie 72 Pfund über der Bestellung liegt"
+ "03cbe2416acd": "I-Cost-Rechnungstabelle zu einer Bestellung: Die Rechnung ist mit Prüfen markiert, weil sie 72 Pfund über der Bestellung liegt",
+ "dc623238267d": "Eine kostenlose Vorführung mit Ihrem eigenen Projekt. Pakete ab £25 pro Nutzer und Monat."
 }
