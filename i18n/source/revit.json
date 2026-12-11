@@ -443,9 +443,9 @@
   "en": "Does it upload my model?",
   "kind": "json"
  },
- "f7a8a3e39e32": {
-  "en": "No. It adds up quantities on your computer and sends only the results: the model name, levels, element categories and types, quantities and units. Drawings, geometry and the model file stay on your computer.",
-  "kind": "json"
+ "550a254777d9": {
+  "en": "No. It adds up quantities on your computer and sends the results: the model name, levels, element categories and types, quantities and units. If you leave the 3D view option ticked, it also sends a simplified 3D view (shapes only, no properties or materials) for Model progress. Drawings, properties and the model file stay on your computer. <1>What we keep, and for how long</1>.",
+  "kind": "html"
  },
  "2016aea09e62": {
   "en": "Do I need an I-Cost account?",
@@ -605,6 +605,10 @@
  },
  "70f8bb9a8a53": {
   "en": "Home",
+  "kind": "json"
+ },
+ "2600905c2947": {
+  "en": "No. It adds up quantities on your computer and sends the results: the model name, levels, element categories and types, quantities and units. If you leave the 3D view option ticked, it also sends a simplified 3D view (shapes only, no properties or materials) for Model progress. Drawings, properties and the model file stay on your computer. What we keep, and for how long.",
   "kind": "json"
  },
  "e065078860cc": {

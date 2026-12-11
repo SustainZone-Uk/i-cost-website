@@ -38,6 +38,7 @@
       {"@type":"Question","name":"Where is I-Cost data hosted?","acceptedAnswer":{"@type":"Answer","text":"In the United Kingdom: the application, database and files are hosted by Hostinger in Manchester, with a standby server in London (Oracle Cloud, UK South). Hourly off-site backups are kept in Cloudflare R2, encrypted with our own key before they leave the server."}},
       {"@type":"Question","name":"Is our data encrypted?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your database is encrypted on our servers with 256-bit encryption, and so are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, connections to Xero and other services are stored encrypted, and every connection uses HTTPS."}},
       {"@type":"Question","name":"What does encryption protect us from?","acceptedAnswer":{"@type":"Answer","text":"It protects your data if a copy ever gets out on its own: a backup copy, a database file or a stored document would be unreadable without our keys, which are never kept with the backups. While you use I-Cost nothing changes: files open as normal for people signed in to your company. Encryption works alongside separate company workspaces, two-step login and the security log, which protect your account itself."}},
+      {"@type":"Question","name":"Does I-Cost upload our BIM or Revit model?","acceptedAnswer":{"@type":"Answer","text":"No. An IFC model is read on your own computer, and I-Cost Model Link adds up the quantities inside Revit, so the model file is never uploaded. I-Cost receives the quantities for your estimate and, if you leave the option ticked, a simplified 3D view: the shapes of the measured elements, their IDs from the model, level names, the file name and the estimate lines they belong to, with no properties or materials. The 3D view is encrypted, seen only by people in your company who work on that project, left out of off-site backups, never sent to an AI service, and deleted after 30 days without project activity."}},
       {"@type":"Question","name":"Can other companies see our prices in I-Cost?","acceptedAnswer":{"@type":"Answer","text":"No. Every request is checked so a company can only reach its own projects, prices, documents and people, and an automated test checks this for every page before each update goes live."}}
     ]}
   ]}
@@ -100,6 +101,19 @@
         <li><h3>Least access</h3><p>Our team looks at customer data only when needed to support you or keep the service running.</p></li>
         <li><h3>Your copy, any time</h3><p>Company admins can download all their company's data as a zip whenever they want.</p></li>
         <li><h3>Suppliers we use</h3><p>The companies that process data for us are listed, with where and why, on our <a href="https://www.i-cost.co.uk/uat/public/legal/subprocessors">subprocessors page</a>.</p></li>
+      </ul>
+    </div></section>
+
+    <section class="section light white" id="bim-models" aria-labelledby="bim-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Your BIM models</p><h2 id="bim-title">Your model file stays on your computer.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p>When you import an IFC model, or send one from Revit with I-Cost Model Link, the model is read on your own computer and <strong>the model file is never uploaded</strong>. I-Cost receives the quantities for your estimate and, if you leave the 3D view option ticked, a simplified 3D view, so Model progress can show the building coloured by the progress of each item.</p></div>
+      <ul class="outcomes">
+        <li><h3>What we keep</h3><p>The quantities, and the simplified 3D view: the shapes of the measured elements, their IDs from the model, level names, the file name and the estimate lines they belong to. No model file, properties or materials.</p></li>
+        <li><h3>Who can see it</h3><p>Your company admins, and people in your company who are on that project and can see its estimate or orders. Suppliers never see it. Our team opens it only when needed to support you.</p></li>
+        <li><h3>Encrypted and private</h3><p>Kept in private storage on our UK servers, in a folder of its own for your company, encrypted with 256-bit encryption. It is sent to a browser only when someone opens Model progress.</p></li>
+        <li><h3>Deleted when not needed</h3><p>One 3D view per project: a new model replaces the old one. After 30 days without project activity it is deleted, with an email to your admins a week before. You can remove it at any time, and a send from Revit that is not added to an estimate is deleted after 7 days.</p></li>
+        <li><h3>Not in backups</h3><p>3D views are left out of our off-site backups, so once deleted they are gone. You can add them again from your model.</p></li>
+        <li><h3>Not sent to AI</h3><p>Your model and its 3D view are never sent to an AI service. AI features you choose to use, such as AI guide prices or Match with AI, send only the text they need, such as estimate line descriptions.</p></li>
       </ul>
     </div></section>
 

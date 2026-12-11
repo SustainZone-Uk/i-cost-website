@@ -1,0 +1,21 @@
+{
+ "9f16642a77a6": "Sus modelos BIM",
+ "31c430efb754": "El archivo de su modelo se queda en su ordenador.",
+ "19f709d49a7e": "Cuando importa un modelo IFC, o lo envía desde Revit con I-Cost Model Link, el modelo se lee en su propio ordenador y <1>el archivo del modelo nunca se sube</1>. I-Cost recibe las cantidades para su presupuesto y, si deja marcada la opción de vista 3D, una vista 3D simplificada, para que Model progress muestre el edificio coloreado según el avance de cada partida.",
+ "f9bded834332": "Lo que guardamos",
+ "8b6b700e7ee5": "Las cantidades y la vista 3D simplificada: las formas de los elementos medidos, sus identificadores del modelo, los nombres de las plantas, el nombre del archivo y las líneas del presupuesto a las que pertenecen. Ni el archivo del modelo, ni propiedades, ni materiales.",
+ "597d17e9e887": "Quién puede verlo",
+ "47e662eba7e3": "Los administradores de su empresa y las personas de su empresa que están en ese proyecto y pueden ver su presupuesto o sus pedidos. Los proveedores nunca lo ven. Nuestro equipo solo lo abre cuando hace falta para ayudarle.",
+ "bd1e482c5de0": "Cifrado y privado",
+ "6d605910040b": "Se guarda en almacenamiento privado en nuestros servidores del Reino Unido, en una carpeta propia de su empresa, cifrado con cifrado de 256 bits. Solo se envía a un navegador cuando alguien abre Model progress.",
+ "fdfabf9a8cdc": "Se borra cuando ya no hace falta",
+ "ea747e5a0a5a": "Una vista 3D por proyecto: un modelo nuevo sustituye al anterior. Tras 30 días sin actividad en el proyecto se borra, con un correo a sus administradores una semana antes. Puede quitarla cuando quiera, y un envío desde Revit que no se añade a un presupuesto se borra a los 7 días.",
+ "3adac3ce1e53": "Fuera de las copias de seguridad",
+ "05020879386b": "Las vistas 3D quedan fuera de nuestras copias de seguridad externas, así que, una vez borradas, desaparecen. Puede volver a añadirlas desde su modelo.",
+ "96c78588049c": "No se envía a la AI",
+ "29fd60576461": "Su modelo y su vista 3D nunca se envían a un servicio de AI. Las funciones de AI que usted decida usar, como los precios orientativos con AI o Match with AI, envían solo el texto que necesitan, como las descripciones de las líneas del presupuesto.",
+ "8e284c86ba1c": "¿I-Cost sube nuestro modelo BIM o de Revit?",
+ "a4cf954c1bee": "No. Un modelo IFC se lee en su propio ordenador, e I-Cost Model Link suma las cantidades dentro de Revit, así que el archivo del modelo nunca se sube. I-Cost recibe las cantidades para su presupuesto y, si deja marcada la opción, una vista 3D simplificada: las formas de los elementos medidos, sus identificadores del modelo, los nombres de las plantas, el nombre del archivo y las líneas del presupuesto a las que pertenecen, sin propiedades ni materiales. La vista 3D está cifrada, solo la ven las personas de su empresa que trabajan en ese proyecto, queda fuera de las copias de seguridad externas, nunca se envía a un servicio de AI y se borra tras 30 días sin actividad en el proyecto.",
+ "550a254777d9": "No. Suma las cantidades en su ordenador y envía los resultados: el nombre del modelo, las plantas, las categorías y tipos de elementos, las cantidades y las unidades. Si deja marcada la opción de vista 3D, también envía una vista 3D simplificada (solo formas, sin propiedades ni materiales) para Model progress. Los planos, las propiedades y el archivo del modelo se quedan en su ordenador. <1>Qué guardamos y durante cuánto tiempo</1>.",
+ "2600905c2947": "No. Suma las cantidades en su ordenador y envía los resultados: el nombre del modelo, las plantas, las categorías y tipos de elementos, las cantidades y las unidades. Si deja marcada la opción de vista 3D, también envía una vista 3D simplificada (solo formas, sin propiedades ni materiales) para Model progress. Los planos, las propiedades y el archivo del modelo se quedan en su ordenador. Qué guardamos y durante cuánto tiempo."
+}

@@ -1,0 +1,21 @@
+{
+ "9f16642a77a6": "Vos maquettes BIM",
+ "31c430efb754": "Le fichier de votre maquette reste sur votre ordinateur.",
+ "19f709d49a7e": "Quand vous importez une maquette IFC, ou l'envoyez depuis Revit avec I-Cost Model Link, la maquette est lue sur votre propre ordinateur et <1>le fichier de la maquette n'est jamais envoyé</1>. I-Cost reçoit les quantités pour votre chiffrage et, si vous laissez l'option de vue 3D cochée, une vue 3D simplifiée, pour que Model progress affiche le bâtiment coloré selon l'avancement de chaque article.",
+ "f9bded834332": "Ce que nous gardons",
+ "8b6b700e7ee5": "Les quantités, et la vue 3D simplifiée : les formes des éléments métrés, leurs identifiants dans la maquette, les noms des niveaux, le nom du fichier et les lignes du chiffrage auxquelles ils appartiennent. Ni fichier de maquette, ni propriétés, ni matériaux.",
+ "597d17e9e887": "Qui peut la voir",
+ "47e662eba7e3": "Les administrateurs de votre entreprise, et les personnes de votre entreprise qui sont sur ce projet et peuvent voir son chiffrage ou ses commandes. Les fournisseurs ne la voient jamais. Notre équipe ne l'ouvre que lorsque c'est nécessaire pour vous aider.",
+ "bd1e482c5de0": "Chiffrée et privée",
+ "6d605910040b": "Conservée dans un stockage privé sur nos serveurs au Royaume-Uni, dans un dossier propre à votre entreprise, chiffrée en 256 bits. Elle n'est envoyée à un navigateur que lorsque quelqu'un ouvre Model progress.",
+ "fdfabf9a8cdc": "Supprimée quand elle ne sert plus",
+ "ea747e5a0a5a": "Une vue 3D par projet : une nouvelle maquette remplace l'ancienne. Après 30 jours sans activité sur le projet, elle est supprimée, avec un e-mail à vos administrateurs une semaine avant. Vous pouvez la retirer à tout moment, et un envoi depuis Revit qui n'est pas ajouté à un chiffrage est supprimé après 7 jours.",
+ "3adac3ce1e53": "Hors des sauvegardes",
+ "05020879386b": "Les vues 3D sont exclues de nos sauvegardes externes : une fois supprimées, elles ont disparu. Vous pouvez les ajouter à nouveau depuis votre maquette.",
+ "96c78588049c": "Jamais envoyée à l'IA",
+ "29fd60576461": "Votre maquette et sa vue 3D ne sont jamais envoyées à un service d'IA. Les fonctions d'IA que vous choisissez d'utiliser, comme les prix indicatifs IA ou Match with AI, n'envoient que le texte dont elles ont besoin, comme les descriptions des lignes du chiffrage.",
+ "8e284c86ba1c": "I-Cost envoie-t-il notre maquette BIM ou Revit sur ses serveurs ?",
+ "a4cf954c1bee": "Non. Une maquette IFC est lue sur votre propre ordinateur, et I-Cost Model Link calcule les quantités dans Revit : le fichier de la maquette n'est donc jamais envoyé. I-Cost reçoit les quantités pour votre chiffrage et, si vous laissez l'option cochée, une vue 3D simplifiée : les formes des éléments métrés, leurs identifiants dans la maquette, les noms des niveaux, le nom du fichier et les lignes du chiffrage auxquelles ils appartiennent, sans propriétés ni matériaux. La vue 3D est chiffrée, visible uniquement par les personnes de votre entreprise qui travaillent sur ce projet, exclue des sauvegardes externes, jamais envoyée à un service d'IA, et supprimée après 30 jours sans activité sur le projet.",
+ "550a254777d9": "Non. Il calcule les quantités sur votre ordinateur et envoie les résultats : le nom de la maquette, les niveaux, les catégories et types d'éléments, les quantités et les unités. Si vous laissez l'option de vue 3D cochée, il envoie aussi une vue 3D simplifiée (formes seulement, sans propriétés ni matériaux) pour Model progress. Les plans, les propriétés et le fichier de la maquette restent sur votre ordinateur. <1>Ce que nous gardons, et combien de temps</1>.",
+ "2600905c2947": "Non. Il calcule les quantités sur votre ordinateur et envoie les résultats : le nom de la maquette, les niveaux, les catégories et types d'éléments, les quantités et les unités. Si vous laissez l'option de vue 3D cochée, il envoie aussi une vue 3D simplifiée (formes seulement, sans propriétés ni matériaux) pour Model progress. Les plans, les propriétés et le fichier de la maquette restent sur votre ordinateur. Ce que nous gardons, et combien de temps."
+}

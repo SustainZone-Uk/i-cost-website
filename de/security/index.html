@@ -107,6 +107,14 @@
         },
         {
           "@type": "Question",
+          "name": "Lädt I-Cost unser BIM- oder Revit-Modell hoch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Ein IFC-Modell wird auf Ihrem eigenen Computer gelesen, und I-Cost Model Link ermittelt die Mengen in Revit, die Modelldatei wird also nie hochgeladen. I-Cost erhält die Mengen für Ihre Kalkulation und, wenn Sie die Option angehakt lassen, eine vereinfachte 3D-Ansicht: die Formen der gemessenen Bauteile, ihre IDs aus dem Modell, die Namen der Geschosse, den Dateinamen und die Kalkulationszeilen, zu denen sie gehören, ohne Eigenschaften oder Materialien. Die 3D-Ansicht ist verschlüsselt, nur für Personen in Ihrem Unternehmen sichtbar, die an diesem Projekt arbeiten, von externen Backups ausgenommen, wird nie an einen AI-Dienst gesendet und nach 30 Tagen ohne Projektaktivität gelöscht."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Können andere Unternehmen unsere Preise in I-Cost sehen?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -177,6 +185,19 @@
         <li><h3>Minimaler Zugriff</h3><p>Unser Team sieht sich Kundendaten nur an, wenn dies nötig ist, um Sie zu unterstützen oder den Dienst am Laufen zu halten.</p></li>
         <li><h3>Ihre Kopie, jederzeit</h3><p>Administratoren können alle Daten ihres Unternehmens jederzeit als ZIP-Datei herunterladen.</p></li>
         <li><h3>Unsere Dienstleister</h3><p>Die Unternehmen, die Daten in unserem Auftrag verarbeiten, sind mit Ort und Zweck auf unserer <a href="https://www.i-cost.co.uk/uat/public/legal/subprocessors">Seite zu Unterauftragsverarbeitern</a> aufgeführt.</p></li>
+      </ul>
+    </div></section>
+
+    <section class="section light white" id="bim-models" aria-labelledby="bim-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Ihre BIM-Modelle</p><h2 id="bim-title">Ihre Modelldatei bleibt auf Ihrem Computer.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p>Wenn Sie ein IFC-Modell importieren oder es mit I-Cost Model Link aus Revit senden, wird das Modell auf Ihrem eigenen Computer gelesen und <strong>die Modelldatei wird nie hochgeladen</strong>. I-Cost erhält die Mengen für Ihre Kalkulation und, wenn Sie die Option für die 3D-Ansicht angehakt lassen, eine vereinfachte 3D-Ansicht, damit Model progress das Gebäude nach dem Fortschritt jeder Position eingefärbt zeigen kann.</p></div>
+      <ul class="outcomes">
+        <li><h3>Was wir speichern</h3><p>Die Mengen und die vereinfachte 3D-Ansicht: die Formen der gemessenen Bauteile, ihre IDs aus dem Modell, die Namen der Geschosse, den Dateinamen und die Kalkulationszeilen, zu denen sie gehören. Keine Modelldatei, keine Eigenschaften, keine Materialien.</p></li>
+        <li><h3>Wer sie sehen kann</h3><p>Die Administratoren Ihres Unternehmens und die Personen in Ihrem Unternehmen, die zu diesem Projekt gehören und seine Kalkulation oder Bestellungen sehen dürfen. Lieferanten sehen sie nie. Unser Team öffnet sie nur, wenn es nötig ist, um Ihnen zu helfen.</p></li>
+        <li><h3>Verschlüsselt und privat</h3><p>Gespeichert in privatem Speicher auf unseren Servern im Vereinigten Königreich, in einem eigenen Ordner für Ihr Unternehmen, mit 256-Bit-Verschlüsselung. Sie wird nur an einen Browser gesendet, wenn jemand Model progress öffnet.</p></li>
+        <li><h3>Gelöscht, wenn nicht mehr nötig</h3><p>Eine 3D-Ansicht pro Projekt: ein neues Modell ersetzt das alte. Nach 30 Tagen ohne Projektaktivität wird sie gelöscht, mit einer E-Mail an Ihre Administratoren eine Woche vorher. Sie können sie jederzeit entfernen, und eine Sendung aus Revit, die keiner Kalkulation hinzugefügt wird, wird nach 7 Tagen gelöscht.</p></li>
+        <li><h3>Nicht in Backups</h3><p>3D-Ansichten sind von unseren externen Backups ausgenommen, gelöscht sind sie also wirklich weg. Sie können sie aus Ihrem Modell erneut hinzufügen.</p></li>
+        <li><h3>Nicht an AI gesendet</h3><p>Ihr Modell und seine 3D-Ansicht werden nie an einen AI-Dienst gesendet. AI-Funktionen, die Sie nutzen möchten, etwa AI-Richtpreise oder Match with AI, senden nur den Text, den sie brauchen, etwa die Beschreibungen der Kalkulationszeilen.</p></li>
       </ul>
     </div></section>
 

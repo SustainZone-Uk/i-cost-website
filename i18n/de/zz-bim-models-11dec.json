@@ -1,0 +1,21 @@
+{
+ "9f16642a77a6": "Ihre BIM-Modelle",
+ "31c430efb754": "Ihre Modelldatei bleibt auf Ihrem Computer.",
+ "19f709d49a7e": "Wenn Sie ein IFC-Modell importieren oder es mit I-Cost Model Link aus Revit senden, wird das Modell auf Ihrem eigenen Computer gelesen und <1>die Modelldatei wird nie hochgeladen</1>. I-Cost erhält die Mengen für Ihre Kalkulation und, wenn Sie die Option für die 3D-Ansicht angehakt lassen, eine vereinfachte 3D-Ansicht, damit Model progress das Gebäude nach dem Fortschritt jeder Position eingefärbt zeigen kann.",
+ "f9bded834332": "Was wir speichern",
+ "8b6b700e7ee5": "Die Mengen und die vereinfachte 3D-Ansicht: die Formen der gemessenen Bauteile, ihre IDs aus dem Modell, die Namen der Geschosse, den Dateinamen und die Kalkulationszeilen, zu denen sie gehören. Keine Modelldatei, keine Eigenschaften, keine Materialien.",
+ "597d17e9e887": "Wer sie sehen kann",
+ "47e662eba7e3": "Die Administratoren Ihres Unternehmens und die Personen in Ihrem Unternehmen, die zu diesem Projekt gehören und seine Kalkulation oder Bestellungen sehen dürfen. Lieferanten sehen sie nie. Unser Team öffnet sie nur, wenn es nötig ist, um Ihnen zu helfen.",
+ "bd1e482c5de0": "Verschlüsselt und privat",
+ "6d605910040b": "Gespeichert in privatem Speicher auf unseren Servern im Vereinigten Königreich, in einem eigenen Ordner für Ihr Unternehmen, mit 256-Bit-Verschlüsselung. Sie wird nur an einen Browser gesendet, wenn jemand Model progress öffnet.",
+ "fdfabf9a8cdc": "Gelöscht, wenn nicht mehr nötig",
+ "ea747e5a0a5a": "Eine 3D-Ansicht pro Projekt: ein neues Modell ersetzt das alte. Nach 30 Tagen ohne Projektaktivität wird sie gelöscht, mit einer E-Mail an Ihre Administratoren eine Woche vorher. Sie können sie jederzeit entfernen, und eine Sendung aus Revit, die keiner Kalkulation hinzugefügt wird, wird nach 7 Tagen gelöscht.",
+ "3adac3ce1e53": "Nicht in Backups",
+ "05020879386b": "3D-Ansichten sind von unseren externen Backups ausgenommen, gelöscht sind sie also wirklich weg. Sie können sie aus Ihrem Modell erneut hinzufügen.",
+ "96c78588049c": "Nicht an AI gesendet",
+ "29fd60576461": "Ihr Modell und seine 3D-Ansicht werden nie an einen AI-Dienst gesendet. AI-Funktionen, die Sie nutzen möchten, etwa AI-Richtpreise oder Match with AI, senden nur den Text, den sie brauchen, etwa die Beschreibungen der Kalkulationszeilen.",
+ "8e284c86ba1c": "Lädt I-Cost unser BIM- oder Revit-Modell hoch?",
+ "a4cf954c1bee": "Nein. Ein IFC-Modell wird auf Ihrem eigenen Computer gelesen, und I-Cost Model Link ermittelt die Mengen in Revit, die Modelldatei wird also nie hochgeladen. I-Cost erhält die Mengen für Ihre Kalkulation und, wenn Sie die Option angehakt lassen, eine vereinfachte 3D-Ansicht: die Formen der gemessenen Bauteile, ihre IDs aus dem Modell, die Namen der Geschosse, den Dateinamen und die Kalkulationszeilen, zu denen sie gehören, ohne Eigenschaften oder Materialien. Die 3D-Ansicht ist verschlüsselt, nur für Personen in Ihrem Unternehmen sichtbar, die an diesem Projekt arbeiten, von externen Backups ausgenommen, wird nie an einen AI-Dienst gesendet und nach 30 Tagen ohne Projektaktivität gelöscht.",
+ "550a254777d9": "Nein. Es ermittelt die Mengen auf Ihrem Computer und sendet die Ergebnisse: den Modellnamen, die Geschosse, die Bauteilkategorien und -typen, Mengen und Einheiten. Wenn Sie die Option für die 3D-Ansicht angehakt lassen, sendet es zusätzlich eine vereinfachte 3D-Ansicht (nur Formen, ohne Eigenschaften oder Materialien) für Model progress. Pläne, Eigenschaften und die Modelldatei bleiben auf Ihrem Computer. <1>Was wir speichern und wie lange</1>.",
+ "2600905c2947": "Nein. Es ermittelt die Mengen auf Ihrem Computer und sendet die Ergebnisse: den Modellnamen, die Geschosse, die Bauteilkategorien und -typen, Mengen und Einheiten. Wenn Sie die Option für die 3D-Ansicht angehakt lassen, sendet es zusätzlich eine vereinfachte 3D-Ansicht (nur Formen, ohne Eigenschaften oder Materialien) für Model progress. Pläne, Eigenschaften und die Modelldatei bleiben auf Ihrem Computer. Was wir speichern und wie lange."
+}

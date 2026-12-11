@@ -107,6 +107,14 @@
         },
         {
           "@type": "Question",
+          "name": "I-Cost envoie-t-il notre maquette BIM ou Revit sur ses serveurs ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Une maquette IFC est lue sur votre propre ordinateur, et I-Cost Model Link calcule les quantités dans Revit : le fichier de la maquette n'est donc jamais envoyé. I-Cost reçoit les quantités pour votre chiffrage et, si vous laissez l'option cochée, une vue 3D simplifiée : les formes des éléments métrés, leurs identifiants dans la maquette, les noms des niveaux, le nom du fichier et les lignes du chiffrage auxquelles ils appartiennent, sans propriétés ni matériaux. La vue 3D est chiffrée, visible uniquement par les personnes de votre entreprise qui travaillent sur ce projet, exclue des sauvegardes externes, jamais envoyée à un service d'IA, et supprimée après 30 jours sans activité sur le projet."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "D'autres entreprises peuvent-elles voir nos prix dans I-Cost ?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -177,6 +185,19 @@
         <li><h3>Accès minimal</h3><p>Notre équipe ne consulte les données des clients que lorsque c'est nécessaire pour vous assister ou assurer le bon fonctionnement du service.</p></li>
         <li><h3>Votre copie, à tout moment</h3><p>Les administrateurs peuvent télécharger toutes les données de leur entreprise dans un fichier zip quand ils le souhaitent.</p></li>
         <li><h3>Nos prestataires</h3><p>Les sociétés qui traitent des données pour notre compte sont listées, avec le lieu et la finalité, sur notre <a href="https://www.i-cost.co.uk/uat/public/legal/subprocessors">page des sous-traitants ultérieurs</a>.</p></li>
+      </ul>
+    </div></section>
+
+    <section class="section light white" id="bim-models" aria-labelledby="bim-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Vos maquettes BIM</p><h2 id="bim-title">Le fichier de votre maquette reste sur votre ordinateur.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p>Quand vous importez une maquette IFC, ou l'envoyez depuis Revit avec I-Cost Model Link, la maquette est lue sur votre propre ordinateur et <strong>le fichier de la maquette n'est jamais envoyé</strong>. I-Cost reçoit les quantités pour votre chiffrage et, si vous laissez l'option de vue 3D cochée, une vue 3D simplifiée, pour que Model progress affiche le bâtiment coloré selon l'avancement de chaque article.</p></div>
+      <ul class="outcomes">
+        <li><h3>Ce que nous gardons</h3><p>Les quantités, et la vue 3D simplifiée : les formes des éléments métrés, leurs identifiants dans la maquette, les noms des niveaux, le nom du fichier et les lignes du chiffrage auxquelles ils appartiennent. Ni fichier de maquette, ni propriétés, ni matériaux.</p></li>
+        <li><h3>Qui peut la voir</h3><p>Les administrateurs de votre entreprise, et les personnes de votre entreprise qui sont sur ce projet et peuvent voir son chiffrage ou ses commandes. Les fournisseurs ne la voient jamais. Notre équipe ne l'ouvre que lorsque c'est nécessaire pour vous aider.</p></li>
+        <li><h3>Chiffrée et privée</h3><p>Conservée dans un stockage privé sur nos serveurs au Royaume-Uni, dans un dossier propre à votre entreprise, chiffrée en 256 bits. Elle n'est envoyée à un navigateur que lorsque quelqu'un ouvre Model progress.</p></li>
+        <li><h3>Supprimée quand elle ne sert plus</h3><p>Une vue 3D par projet : une nouvelle maquette remplace l'ancienne. Après 30 jours sans activité sur le projet, elle est supprimée, avec un e-mail à vos administrateurs une semaine avant. Vous pouvez la retirer à tout moment, et un envoi depuis Revit qui n'est pas ajouté à un chiffrage est supprimé après 7 jours.</p></li>
+        <li><h3>Hors des sauvegardes</h3><p>Les vues 3D sont exclues de nos sauvegardes externes : une fois supprimées, elles ont disparu. Vous pouvez les ajouter à nouveau depuis votre maquette.</p></li>
+        <li><h3>Jamais envoyée à l'IA</h3><p>Votre maquette et sa vue 3D ne sont jamais envoyées à un service d'IA. Les fonctions d'IA que vous choisissez d'utiliser, comme les prix indicatifs IA ou Match with AI, n'envoient que le texte dont elles ont besoin, comme les descriptions des lignes du chiffrage.</p></li>
       </ul>
     </div></section>
 

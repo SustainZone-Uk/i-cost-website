@@ -107,6 +107,14 @@
         },
         {
           "@type": "Question",
+          "name": "¿I-Cost sube nuestro modelo BIM o de Revit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Un modelo IFC se lee en su propio ordenador, e I-Cost Model Link suma las cantidades dentro de Revit, así que el archivo del modelo nunca se sube. I-Cost recibe las cantidades para su presupuesto y, si deja marcada la opción, una vista 3D simplificada: las formas de los elementos medidos, sus identificadores del modelo, los nombres de las plantas, el nombre del archivo y las líneas del presupuesto a las que pertenecen, sin propiedades ni materiales. La vista 3D está cifrada, solo la ven las personas de su empresa que trabajan en ese proyecto, queda fuera de las copias de seguridad externas, nunca se envía a un servicio de AI y se borra tras 30 días sin actividad en el proyecto."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Pueden otras empresas ver nuestros precios en I-Cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -177,6 +185,19 @@
         <li><h3>Acceso mínimo</h3><p>Nuestro equipo solo consulta los datos de los clientes cuando es necesario para prestarle soporte o mantener el servicio en funcionamiento.</p></li>
         <li><h3>Su copia, en cualquier momento</h3><p>Los administradores de cada empresa pueden descargar todos los datos de su empresa en un archivo zip siempre que lo deseen.</p></li>
         <li><h3>Proveedores que utilizamos</h3><p>Las empresas que tratan datos por cuenta nuestra figuran, con dónde y por qué, en nuestra <a href="https://www.i-cost.co.uk/uat/public/legal/subprocessors">página de subencargados</a>.</p></li>
+      </ul>
+    </div></section>
+
+    <section class="section light white" id="bim-models" aria-labelledby="bim-title"><div class="shell">
+      <div class="section-heading reveal"><p class="eyebrow">Sus modelos BIM</p><h2 id="bim-title">El archivo de su modelo se queda en su ordenador.</h2></div>
+      <div class="trust-note reveal" style="margin-bottom:16px"><p>Cuando importa un modelo IFC, o lo envía desde Revit con I-Cost Model Link, el modelo se lee en su propio ordenador y <strong>el archivo del modelo nunca se sube</strong>. I-Cost recibe las cantidades para su presupuesto y, si deja marcada la opción de vista 3D, una vista 3D simplificada, para que Model progress muestre el edificio coloreado según el avance de cada partida.</p></div>
+      <ul class="outcomes">
+        <li><h3>Lo que guardamos</h3><p>Las cantidades y la vista 3D simplificada: las formas de los elementos medidos, sus identificadores del modelo, los nombres de las plantas, el nombre del archivo y las líneas del presupuesto a las que pertenecen. Ni el archivo del modelo, ni propiedades, ni materiales.</p></li>
+        <li><h3>Quién puede verlo</h3><p>Los administradores de su empresa y las personas de su empresa que están en ese proyecto y pueden ver su presupuesto o sus pedidos. Los proveedores nunca lo ven. Nuestro equipo solo lo abre cuando hace falta para ayudarle.</p></li>
+        <li><h3>Cifrado y privado</h3><p>Se guarda en almacenamiento privado en nuestros servidores del Reino Unido, en una carpeta propia de su empresa, cifrado con cifrado de 256 bits. Solo se envía a un navegador cuando alguien abre Model progress.</p></li>
+        <li><h3>Se borra cuando ya no hace falta</h3><p>Una vista 3D por proyecto: un modelo nuevo sustituye al anterior. Tras 30 días sin actividad en el proyecto se borra, con un correo a sus administradores una semana antes. Puede quitarla cuando quiera, y un envío desde Revit que no se añade a un presupuesto se borra a los 7 días.</p></li>
+        <li><h3>Fuera de las copias de seguridad</h3><p>Las vistas 3D quedan fuera de nuestras copias de seguridad externas, así que, una vez borradas, desaparecen. Puede volver a añadirlas desde su modelo.</p></li>
+        <li><h3>No se envía a la AI</h3><p>Su modelo y su vista 3D nunca se envían a un servicio de AI. Las funciones de AI que usted decida usar, como los precios orientativos con AI o Match with AI, envían solo el texto que necesitan, como las descripciones de las líneas del presupuesto.</p></li>
       </ul>
     </div></section>
 
