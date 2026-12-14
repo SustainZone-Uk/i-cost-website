@@ -543,11 +543,17 @@
             .hero-quote blockquote p { margin: 0; color: #10324a; font-size: 1rem; line-height: 1.45; font-weight: 600; }
             .hero-quote .hq-who { margin: 6px 0 0; color: #5e6f80; font-size: .86rem; }
             .hero-quote .hq-who b { color: #10324a; }
+            .hero-quote .hq-person { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+            .hero-quote .hq-person .hq-who { margin: 0; }
+            .hero-quote .hq-avatar { flex: 0 0 38px; width: 38px; height: 38px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #2fd3e6; }
+            .hero-quote .hq-avatar svg { display: block; }
             @media (max-width: 860px) { .hero-right { display: flex; flex-direction: column; } .hero-quote { order: -1; margin: 0 0 16px; } }
           </style>
           <p class="hq-label">From a customer</p>
           <blockquote lang="en"><p>Option to have supplier upload compliance certs directly is very useful and will save us lots of time in scanning and uploading. Excellent work!</p></blockquote>
-          <p class="hq-who"><b>Rispa Njenga</b>, Project Assistant</p>
+          <div class="hq-person"><span class="hq-avatar" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" focusable="false"><rect width="40" height="40" fill="#dde6ed"/><path d="M11.2 28.5C9.6 22.5 10.4 11.6 20 11.1c9.6.5 10.4 11.4 8.8 17.4-1.3 2.4-4.4 3.3-8.8 3.3s-7.5-.9-8.8-3.3z" fill="#6f8597"/><path d="M5.5 41c.5-7.6 6.2-11.4 14.5-11.4S34 33.4 34.5 41z" fill="#8fa3b4"/><path d="M17.6 25.2h4.8v5.6l-2.4 2.6-2.4-2.6z" fill="#c9d5de"/><ellipse cx="20" cy="19.6" rx="5.7" ry="6.5" fill="#c9d5de"/><path d="M14.1 18.6c.2-4.6 2.9-6.3 6.1-6.3 3.5 0 5.6 1.8 5.8 5.6-2.6-2.4-7.6-2.9-11.9.7z" fill="#6f8597"/></svg></span>
+            <p class="hq-who"><b>Rispa Njenga</b>, Project Assistant</p>
+          </div>
         </div>
         </div>
         <script>
