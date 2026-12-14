@@ -195,6 +195,18 @@
   "en": "Real I-Cost screens &middot; Demonstration project data",
   "kind": "html"
  },
+ "b073b0ab850d": {
+  "en": "From a customer",
+  "kind": "html"
+ },
+ "a61c71e266b2": {
+  "en": "Option to have supplier upload compliance certs directly is very useful and will save us lots of time in scanning and uploading. Excellent work!",
+  "kind": "html"
+ },
+ "800adac5bb98": {
+  "en": "<1>Rispa Njenga</1>, Project Assistant",
+  "kind": "html"
+ },
  "68e7af837e28": {
   "en": "From first estimate to final account",
   "kind": "html"
@@ -1655,18 +1667,6 @@
   "en": "<1>MSc Space Science &amp; Engineering, UCL &middot; BEng Mechanical Engineering, University of Greenwich</1>",
   "kind": "html"
  },
- "b073b0ab850d": {
-  "en": "From a customer",
-  "kind": "html"
- },
- "a61c71e266b2": {
-  "en": "Option to have supplier upload compliance certs directly is very useful and will save us lots of time in scanning and uploading. Excellent work!",
-  "kind": "html"
- },
- "800adac5bb98": {
-  "en": "<1>Rispa Njenga</1>, Project Assistant",
-  "kind": "html"
- },
  "b39750260600": {
   "en": "Connected workflows",
   "kind": "html"
@@ -2391,6 +2391,10 @@
   "en": "I-Cost in action, using demonstration project data: the dashboard figures counting up and updating, the projects ring and job journey filling in, the activity list updating, a 3D building model tracked from estimated to quotes requested, ordered and delivered, a delivery note QR code scanned and matched to its order, a cost report in PDF, Excel and Word, the main features around the dashboard, a misspelt item matched to the right item with the price last paid, an estimate copied with its rates checked against the latest orders, and the forecast margin rising.",
   "kind": "attr"
  },
+ "c75c8c7f141b": {
+  "en": "What a customer says",
+  "kind": "attr"
+ },
  "62238ace5950": {
   "en": "Illustrative margin protection value",
   "kind": "attr"
@@ -2461,10 +2465,6 @@
  },
  "d62f9581c8ac": {
   "en": "Tower cranes over a high-rise building under construction",
-  "kind": "attr"
- },
- "c75c8c7f141b": {
-  "en": "What a customer says",
   "kind": "attr"
  },
  "0272213a9b22": {
