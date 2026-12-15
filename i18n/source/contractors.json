@@ -415,8 +415,8 @@
   "en": "Is I-Cost quantity surveying software?",
   "kind": "json"
  },
- "59e07666afa8": {
-  "en": "I-Cost covers the quantity surveyor's day-to-day commercial work on a contractor's side: pricing from the BOQ, the approved budget, committed cost, cost to complete and forecast margin, with the records behind every figure. Valuations, payment applications and a variations register are not in I-Cost yet.",
+ "2713b6ceb97f": {
+  "en": "I-Cost covers the quantity surveyor's day-to-day commercial work on a contractor's side: pricing from the BOQ, the approved budget, committed cost, cost to complete and forecast margin, with the records behind every figure. It also keeps the numbered variations, valuations to the client with retention, subcontractors' applications for payment, cost value reconciliation (CVR) and the final account.",
   "kind": "json"
  },
  "70a9190e84bc": {
