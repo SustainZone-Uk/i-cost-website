@@ -94,7 +94,15 @@
           "name": "Sind unsere Daten verschlüsselt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ja. Ihre Datenbank ist auf unseren Servern mit 256-Bit-Verschlüsselung gesichert, ebenso die Dokumente, die Sie hochladen: Zertifikate, Lieferscheine, Lieferantenrechnungen, Bestellfotos, Angebotsanhänge, Freigaben, Zahlungsnachweise, Compliance-Dokumente von Lieferanten, Baustellenanfragen, Helpdesk-Dateien, Stundenzettel-Dateien, 3D-Modelle und aus Revit gesendete Dateien. Stündliche Backups werden mit unserem eigenen Schlüssel verschlüsselt, bevor sie den Server verlassen, Verbindungen zu Xero und anderen Diensten werden verschlüsselt gespeichert, und jede Verbindung nutzt HTTPS."
+            "text": "Ja. Ihre Datenbank ist auf unseren Servern mit 256-Bit-Verschlüsselung gesichert, ebenso die Dokumente, die Sie hochladen: Zertifikate, Lieferscheine, Lieferantenrechnungen, Bestellfotos, Angebotsanhänge, Freigaben, Zahlungsnachweise, Compliance-Dokumente von Lieferanten, Baustellenanfragen, Helpdesk-Dateien, Stundenzettel-Dateien, 3D-Modelle und aus Revit gesendete Dateien. Stündliche Backups werden mit unserem eigenen Schlüssel verschlüsselt, bevor sie den Server verlassen, Verbindungen zu Xero und anderen Diensten werden verschlüsselt gespeichert, und jede Verbindung nutzt HTTPS, in aktuellen Browsern mit Post-Quanten-Verschlüsselung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist I-Cost bereit für Quantencomputer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, für Verbindungen. Verbindungen zu I-Cost nutzen in aktuellen Versionen von Chrome, Edge und Firefox hybride Post-Quanten-Verschlüsselung (X25519 kombiniert mit ML-KEM-768, dem NIST-Standard FIPS 203), sodass heute aufgezeichneter Datenverkehr später nicht von einem Quantencomputer gelesen werden kann. Stündliche externe Backups und der Administratorzugang zu den Servern nutzen ebenfalls Post-Quanten-Verbindungen, und gespeicherte Daten sind mit 256-Bit-Verschlüsselung gesichert, die auch gegenüber Quantencomputern stark bleibt."
           }
         },
         {
@@ -207,19 +215,20 @@
         <li><h3>Starke Passwörter</h3><p>Mindestens 12 Zeichen, nur als Einweg-Hash gespeichert. Nach 5 falschen Passwörtern wird die Anmeldung pausiert.</p></li>
         <li><h3>Zwei-Schritt-Anmeldung</h3><p>Zusätzlich zum Passwort ein Code aus einer kostenlosen Authenticator-App oder per E-Mail, mit Backup-Codes für den Fall, dass das Handy verloren geht.</p></li>
         <li><h3>Sicherheitsprotokoll</h3><p>Administratoren sehen jede Anmeldung und jede Änderung an Personen, Rechten und Einstellungen: wann, wer und von wo. Niemand kann das Protokoll bearbeiten.</p></li>
-        <li><h3>Sicher im Browser</h3><p>Nur HTTPS. Anmelde-Cookies werden nie mit Formularen anderer Websites gesendet, und I-Cost-Seiten können nicht in andere Websites eingebettet werden.</p></li>
+        <li><h3>Sicher im Browser</h3><p>Nur HTTPS, in aktuellen Browsern mit Post-Quanten-Verschlüsselung. Anmelde-Cookies werden nie mit Formularen anderer Websites gesendet, und I-Cost-Seiten können nicht in andere Websites eingebettet werden.</p></li>
       </ol>
     </div></section>
 
     <section class="section light white" aria-labelledby="hosting-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Hosting, Verschlüsselung und Backups</p><h2 id="hosting-title">Im Vereinigten Königreich, verschlüsselt und stündlich gesichert.</h2></div>
       <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Auf unseren Servern verschlüsselt.</strong> Ihre Datenbank ist auf dem Server mit 256-Bit-Verschlüsselung gesichert. Das gilt auch für die Dokumente, die Sie hochladen: Zertifikate, Lieferscheine, Lieferantenrechnungen, Bestellfotos, Angebotsanhänge, Freigaben, Zahlungsnachweise, Compliance-Dokumente von Lieferanten, Baustellenanfragen, Helpdesk-Dateien, Stundenzettel-Dateien, 3D-Modelle und aus Revit gesendete Dateien. Stündliche Backups werden mit unserem eigenen Schlüssel verschlüsselt, bevor sie den Server verlassen, und Verbindungen zu Xero und anderen Diensten werden ebenfalls verschlüsselt gespeichert.</p><p style="margin-top:10px"><strong>Was das schützt.</strong> Gelangt je eine Sicherungskopie, eine Datenbankdatei oder ein gespeichertes Dokument für sich allein nach außen, ist es ohne unsere Schlüssel unlesbar. Diese Schlüssel liegen nie bei den Backups. Für Ihr Team ändert sich nichts: Dateien öffnen sich wie gewohnt für Personen, die bei Ihrem Unternehmen angemeldet sind. Die Verschlüsselung wirkt zusammen mit getrennten Arbeitsbereichen je Unternehmen, der zweistufigen Anmeldung und dem Sicherheitsprotokoll, die Ihr Konto selbst schützen.</p></div>
+      <div class="trust-note reveal" id="post-quantum" style="margin-bottom:16px"><p><strong>Bereit für Quantencomputer.</strong> Verbindungen zu I-Cost nutzen hybride Post-Quanten-Verschlüsselung: den üblichen X25519-Schlüsselaustausch kombiniert mit ML-KEM-768, dem neuen Standard des US-amerikanischen National Institute of Standards and Technology (FIPS 203). Aktuelle Versionen von Chrome, Edge und Firefox nutzen ihn automatisch, und ältere Browser verbinden sich weiterhin sicher mit Standardverschlüsselung. Unsere stündlichen externen Backups werden auf dieselbe Weise übertragen, ebenso unser eigener Administratorzugang zu den Servern.</p><p style="margin-top:8px"><strong>Wovor das schützt.</strong> Jemand könnte heute verschlüsselten Internetverkehr aufzeichnen und aufbewahren, bis ein Quantencomputer ihn knacken kann, bekannt als &bdquo;jetzt sammeln, später entschlüsseln&ldquo;. Mit Post-Quanten-Verschlüsselung bleibt aufgezeichneter I-Cost-Datenverkehr unlesbar. Auf unseren Servern gespeicherte Daten sind mit 256-Bit-Verschlüsselung gesichert, die auch gegenüber Quantencomputern stark bleibt.</p></div>
       <ul class="outcomes">
         <li><h3>Hosting in UK</h3><p>Anwendung, Datenbank und Dateien werden im Vereinigten Königreich (Manchester) gehostet, mit einem Standby-Server in London.</p></li>
         <li><h3>Stündliche Backups</h3><p>Die Datenbank sowie neue oder geänderte Dateien werden jede Stunde vom Server zu Cloudflare R2 kopiert und vorher mit unserem eigenen Schlüssel verschlüsselt. Die Datensätze jedes Unternehmens werden zusätzlich täglich gesichert.</p></li>
         <li><h3>Bereit zur Übernahme</h3><p>Der Standby-Server in London aktualisiert sich jede Nacht selbst und kann in etwa einer Stunde übernehmen. Höchstens die Daten einer Stunde könnten verloren gehen.</p></li>
         <li><h3>Vor jedem Update getestet</h3><p>Jede Änderung durchläuft unsere vollständige automatisierte Testsuite, einschließlich Sicherheitsprüfungen, auf denselben Softwareversionen wie der Live-Dienst.</p></li>
-        <li><h3>Immer aktuell</h3><p>Unterstützte Versionen von Laravel und PHP. Wir verfolgen Warnungen des NCSC und beheben kritische Schwachstellen innerhalb eines Tages.</p></li>
+        <li><h3>Immer aktuell</h3><p>Unterstützte Versionen von Ubuntu, Laravel und PHP. Wir verfolgen Warnungen des NCSC und beheben kritische Schwachstellen innerhalb eines Tages.</p></li>
         <li><h3>Wenn etwas schiefgeht</h3><p>Ein schriftlicher Plan für Sicherheitsvorfälle. Betrifft eine Datenpanne Ihre Daten, informieren wir Sie unverzüglich und melden sie, wo gesetzlich vorgeschrieben, innerhalb von 72 Stunden an das ICO.</p></li>
       </ul>
     </div></section>

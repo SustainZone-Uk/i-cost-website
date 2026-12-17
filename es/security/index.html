@@ -94,7 +94,15 @@
           "name": "¿Están cifrados nuestros datos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Su base de datos está cifrada en nuestros servidores con cifrado de 256 bits, y también lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, las conexiones con Xero y otros servicios se guardan cifradas y todas las conexiones usan HTTPS."
+            "text": "Sí. Su base de datos está cifrada en nuestros servidores con cifrado de 256 bits, y también lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, las conexiones con Xero y otros servicios se guardan cifradas y todas las conexiones usan HTTPS, con cifrado poscuántico en los navegadores actualizados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Está I-Cost preparado para los ordenadores cuánticos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, en las conexiones. Las conexiones con I-Cost usan cifrado poscuántico híbrido (X25519 combinado con ML-KEM-768, la norma FIPS 203 del NIST) en las versiones actualizadas de Chrome, Edge y Firefox, de modo que el tráfico grabado hoy no podrá leerse más adelante con un ordenador cuántico. Las copias de seguridad externas de cada hora y el acceso de administración a los servidores también usan conexiones poscuánticas, y los datos guardados están cifrados con cifrado de 256 bits, que sigue siendo robusto frente a los ordenadores cuánticos."
           }
         },
         {
@@ -207,19 +215,20 @@
         <li><h3>Contraseñas robustas</h3><p>Al menos 12 caracteres, almacenadas solo como hashes unidireccionales. El inicio de sesión se bloquea temporalmente tras 5 contraseñas incorrectas.</p></li>
         <li><h3>Inicio de sesión en dos pasos</h3><p>Un código de una aplicación de autenticación gratuita, o por correo electrónico, además de la contraseña, con códigos de respaldo por si pierde el teléfono.</p></li>
         <li><h3>Registro de seguridad</h3><p>Los administradores ven cada inicio de sesión y cada cambio en personas, permisos y configuración: cuándo, quién y desde dónde. Nadie puede modificarlo.</p></li>
-        <li><h3>Seguro en el navegador</h3><p>Solo HTTPS. Las cookies de inicio de sesión nunca se envían con formularios de otros sitios web, y las páginas de I-Cost no pueden insertarse en marcos de otros sitios.</p></li>
+        <li><h3>Seguro en el navegador</h3><p>Solo HTTPS, con cifrado poscuántico en los navegadores actualizados. Las cookies de inicio de sesión nunca se envían con formularios de otros sitios web, y las páginas de I-Cost no pueden insertarse en marcos de otros sitios.</p></li>
       </ol>
     </div></section>
 
     <section class="section light white" aria-labelledby="hosting-title"><div class="shell">
       <div class="section-heading reveal"><p class="eyebrow">Alojamiento, cifrado y copias de seguridad</p><h2 id="hosting-title">En el Reino Unido, cifrados y copiados cada hora.</h2></div>
       <div class="trust-note reveal" style="margin-bottom:16px"><p><strong>Cifrado en nuestros servidores.</strong> Su base de datos está cifrada en el servidor con cifrado de 256 bits. También lo están los documentos que sube: certificados, albaranes, facturas de proveedores, fotos de pedidos, adjuntos de presupuestos, aprobaciones, justificantes de pago, documentos de cumplimiento de proveedores, solicitudes de obra, archivos del servicio de ayuda, archivos de partes de horas, modelos 3D y archivos enviados desde Revit. Las copias de seguridad de cada hora se cifran con nuestra propia clave antes de salir del servidor, y las conexiones con Xero y otros servicios también se guardan cifradas.</p><p style="margin-top:10px"><strong>Qué protege.</strong> Si una copia de seguridad, un archivo de la base de datos o un documento guardado saliera alguna vez por separado, sería ilegible sin nuestras claves, que nunca se guardan junto con las copias de seguridad. Para su equipo no cambia nada: los archivos se abren con normalidad para las personas que han iniciado sesión en su empresa. El cifrado funciona junto con los espacios de trabajo separados de cada empresa, el inicio de sesión en dos pasos y el registro de seguridad, que protegen su propia cuenta.</p></div>
+      <div class="trust-note reveal" id="post-quantum" style="margin-bottom:16px"><p><strong>Preparados para los ordenadores cuánticos.</strong> Las conexiones con I-Cost usan cifrado poscuántico híbrido: el intercambio de claves X25519 habitual combinado con ML-KEM-768, la nueva norma publicada por el Instituto Nacional de Estándares y Tecnología de EE. UU. (FIPS 203). Las versiones actualizadas de Chrome, Edge y Firefox lo usan automáticamente, y los navegadores más antiguos siguen conectándose de forma segura con el cifrado estándar. Nuestras copias de seguridad externas de cada hora viajan del mismo modo, igual que nuestro propio acceso de administración a los servidores.</p><p style="margin-top:8px"><strong>Qué protege.</strong> Alguien podría grabar hoy tráfico cifrado de internet y guardarlo hasta que un ordenador cuántico pueda descifrarlo, lo que se conoce como &ldquo;guardar ahora, descifrar después&rdquo;. Con el cifrado poscuántico, el tráfico de I-Cost grabado sigue siendo ilegible. Los datos guardados en nuestros servidores están cifrados con cifrado de 256 bits, que también sigue siendo robusto frente a los ordenadores cuánticos.</p></div>
       <ul class="outcomes">
         <li><h3>Alojamiento en el Reino Unido</h3><p>La aplicación, la base de datos y los archivos están alojados en el Reino Unido (Manchester), con un servidor de reserva en Londres.</p></li>
         <li><h3>Copias de seguridad cada hora</h3><p>La base de datos y los archivos nuevos o modificados se copian fuera del servidor cada hora en Cloudflare R2, cifrados con nuestra propia clave antes de salir del servidor. Además, se hace una copia de seguridad diaria de los registros de cada empresa.</p></li>
         <li><h3>Listo para tomar el relevo</h3><p>El servidor de reserva de Londres se actualiza solo cada noche y puede tomar el relevo en aproximadamente una hora. Como máximo podría perderse una hora de datos.</p></li>
         <li><h3>Probado antes de cada actualización</h3><p>Cada cambio pasa por nuestro conjunto completo de pruebas automáticas, incluidas comprobaciones de seguridad, con las mismas versiones de software que el servicio en producción.</p></li>
-        <li><h3>Siempre actualizado</h3><p>Versiones con soporte de Laravel y PHP. Seguimos las alertas del NCSC y corregimos los problemas críticos en un día.</p></li>
+        <li><h3>Siempre actualizado</h3><p>Versiones con soporte de Ubuntu, Laravel y PHP. Seguimos las alertas del NCSC y corregimos los problemas críticos en un día.</p></li>
         <li><h3>Si algo sale mal</h3><p>Un plan de respuesta a incidentes por escrito. Si una brecha afecta a sus datos, se lo comunicamos sin demora indebida y lo notificamos a la ICO en un plazo de 72 horas cuando la ley lo exige.</p></li>
       </ul>
     </div></section>

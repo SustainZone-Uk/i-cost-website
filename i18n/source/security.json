@@ -207,8 +207,8 @@
   "en": "Safe in the browser",
   "kind": "html"
  },
- "08a5c1fbf156": {
-  "en": "HTTPS only. Sign-in cookies are never sent with forms from other websites, and I-Cost pages cannot be framed by other sites.",
+ "ece6c3b03f65": {
+  "en": "HTTPS only, with post-quantum encryption in up-to-date browsers. Sign-in cookies are never sent with forms from other websites, and I-Cost pages cannot be framed by other sites.",
   "kind": "html"
  },
  "a4b128676082": {
@@ -225,6 +225,14 @@
  },
  "d018cedc9601": {
   "en": "<1>What this protects.</1> If a backup copy, a database file or a stored document ever got out on its own, it would be unreadable without our keys, which are never kept with the backups. Nothing changes for your team: files open as normal for people signed in to your company. Encryption works alongside separate company workspaces, two-step login and the security log, which protect your account itself.",
+  "kind": "html"
+ },
+ "c175337383e1": {
+  "en": "<1>Ready for quantum computers.</1> Connections to I-Cost use hybrid post-quantum encryption: the usual X25519 key exchange combined with ML-KEM-768, the new standard published by the US National Institute of Standards and Technology (FIPS 203). Up-to-date versions of Chrome, Edge and Firefox use it automatically, and older browsers still connect securely with standard encryption. Our hourly off-site backups travel the same way, and so does our own administrator access to the servers.",
+  "kind": "html"
+ },
+ "7f14f4246932": {
+  "en": "<1>What this protects.</1> Someone could record encrypted internet traffic today and keep it until a quantum computer can break it, known as &ldquo;harvest now, decrypt later&rdquo;. With post-quantum encryption, recorded I-Cost traffic stays unreadable. Data stored on our servers is encrypted with 256-bit encryption, which stays strong against quantum computers too.",
   "kind": "html"
  },
  "297016aa7f87": {
@@ -263,8 +271,8 @@
   "en": "Kept up to date",
   "kind": "html"
  },
- "d3d4ba5f0c25": {
-  "en": "Supported versions of Laravel and PHP. We follow NCSC alerts and patch critical issues within a day.",
+ "5b7b09287494": {
+  "en": "Supported versions of Ubuntu, Laravel and PHP. We follow NCSC alerts and patch critical issues within a day.",
   "kind": "html"
  },
  "fd2c4e1fdd8d": {
@@ -455,8 +463,16 @@
   "en": "Is our data encrypted?",
   "kind": "json"
  },
- "7690ec717208": {
-  "en": "Yes. Your database is encrypted on our servers with 256-bit encryption, and so are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, connections to Xero and other services are stored encrypted, and every connection uses HTTPS.",
+ "755504c8c79f": {
+  "en": "Yes. Your database is encrypted on our servers with 256-bit encryption, and so are the documents you upload: certificates, delivery notes, supplier invoices, order photos, quotation attachments, approvals, payment proofs, supplier compliance documents, site requests, help desk files, timesheet files, 3D models and files sent from Revit. Hourly backups are encrypted with our own key before they leave the server, connections to Xero and other services are stored encrypted, and every connection uses HTTPS, with post-quantum encryption in up-to-date browsers.",
+  "kind": "json"
+ },
+ "e6288b3810fb": {
+  "en": "Is I-Cost ready for quantum computers?",
+  "kind": "json"
+ },
+ "e2eeb84e6a9a": {
+  "en": "Yes, for connections. Connections to I-Cost use hybrid post-quantum encryption (X25519 combined with ML-KEM-768, the NIST standard FIPS 203) in up-to-date versions of Chrome, Edge and Firefox, so traffic recorded today cannot be read later by a quantum computer. Hourly off-site backups and administrator access to the servers use post-quantum connections too, and stored data is encrypted with 256-bit encryption, which stays strong against quantum computers.",
   "kind": "json"
  },
  "ebf452256b05": {
