@@ -51,6 +51,10 @@
   "en": "<1>Cyber Essentials certified.</1> In November 2026 I-COST LTD passed Cyber Essentials, the UK government-backed scheme run with the National Cyber Security Centre, first time and with every answer marked compliant. It covers firewalls, secure settings, security updates within 14 days, user access with two-step login and malware protection across our laptops, phones, servers and cloud services. <2>Check our certificate</2>.",
   "kind": "html"
  },
+ "4324e809a449": {
+  "en": "<1>Listed on the CSA STAR Registry.</1> In December 2026 I-Cost was listed on the STAR Registry of the Cloud Security Alliance, the international not-for-profit that sets best practice for cloud security. We answered all 283 questions of its Consensus Assessments Initiative Questionnaire (CAIQ v4.1), covering how we handle data, access, encryption, backups, suppliers and incidents, and our answers are public, including the ones where we say no. This is STAR Level 1, a published self-assessment, not an independent audit. <2>See our STAR listing</2>.",
+  "kind": "html"
+ },
  "5c751cdff566": {
   "en": "We are aligning our information security with <1>ISO/IEC 27001:2022</1>: our policies, risk register and Statement of Applicability (all 93 Annex A controls) follow its structure. We are <2>not certified</2>. Read <3>our security policies in brief</3>; the full documents are available to customers on request: <4>info@i-cost.co.uk</4>.",
   "kind": "html"
@@ -391,16 +395,16 @@
   "en": "I-Cost Ltd · Registered in England and Wales, company number 09789057 · Registered office: Suite 3, 22e West Station Yard, Spital Road, Maldon, England, CM9 6TS",
   "kind": "html"
  },
- "d13b9ba4bf40": {
-  "en": "How I-Cost protects construction companies' prices, orders and people: separate workspaces, two-step login, security log, private files, hourly backups and a UK standby server. Cyber Essentials certified; aligning with ISO/IEC 27001 (not certified).",
+ "e1610dc93154": {
+  "en": "How I-Cost protects construction companies' prices, orders and people: separate workspaces, two-step login, security log, private files, hourly backups and a UK standby server. Cyber Essentials certified; listed on the CSA STAR Registry; aligning with ISO/IEC 27001 (not certified).",
   "kind": "attr"
  },
  "a72620069cc0": {
   "en": "Security & Trust | How I-Cost Protects Your Data",
   "kind": "attr"
  },
- "e7cb1ab58b8e": {
-  "en": "Separate workspaces, two-step login, a security log, private files, hourly backups and a UK standby server. Cyber Essentials certified; aligning with ISO/IEC 27001 (not certified).",
+ "8b7f6a483eb6": {
+  "en": "Separate workspaces, two-step login, a security log, private files, hourly backups and a UK standby server. Cyber Essentials certified; listed on the CSA STAR Registry; aligning with ISO/IEC 27001 (not certified).",
   "kind": "attr"
  },
  "b7aef5008827": {
@@ -423,6 +427,10 @@
   "en": "Breadcrumb",
   "kind": "attr"
  },
+ "e98bf77f40ff": {
+  "en": "CSA STAR Level One: Self-Assessment badge",
+  "kind": "attr"
+ },
  "a32d98c0efff": {
   "en": "Footer navigation",
   "kind": "attr"
@@ -441,6 +449,14 @@
  },
  "6523988e45c4": {
   "en": "Yes. I-COST LTD passed Cyber Essentials, the UK government-backed scheme, in November 2026. The certificate can be checked at https://registry.blockmarktech.com/certificates/078fbfdd-428a-4c73-84d3-690a8e104211/",
+  "kind": "json"
+ },
+ "5def48080e87": {
+  "en": "Is I-Cost on the CSA STAR Registry?",
+  "kind": "json"
+ },
+ "4aa8e6c54762": {
+  "en": "Yes. Since December 2026 I-Cost has been listed on the Cloud Security Alliance STAR Registry at Level 1 (self-assessment). We answered all 283 questions of the CSA Consensus Assessments Initiative Questionnaire (CAIQ v4.1), and the answers are public: https://cloudsecurityalliance.org/star/registry/i-cost-ltd . Level 1 is a published self-assessment, not an independent audit.",
   "kind": "json"
  },
  "d36e934d2d09": {
