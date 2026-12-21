@@ -1,0 +1,6 @@
+{
+ "920619f73c92": "<1>Testé régulièrement.</1> Nous testons régulièrement I-Cost avec des outils de sécurité reconnus : OWASP ZAP et Nuclei sur l'application en service, et Semgrep et PHPStan sur notre propre code. Les tests se font sur une copie séparée du système, jamais sur les données des clients, et font partie de notre façon de développer et d'exploiter I-Cost. Ils sont réalisés par notre propre équipe ; ce n'est pas un audit indépendant. Un résumé des derniers résultats est disponible pour les clients sur demande : <2>info@i-cost.co.uk</2>.",
+ "f51c98b37f86": "Résumé de nos derniers tests de sécurité<1>Sur demande</1>",
+ "3cc6c4faa09f": "Testez-vous I-Cost pour détecter des failles de sécurité ?",
+ "a964e1adf4fc": "Oui, régulièrement. Nous testons l'application en service avec OWASP ZAP et Nuclei, et notre propre code avec Semgrep et PHPStan. Les tests se font sur une copie séparée du système, jamais sur les données des clients. Ils sont réalisés par notre propre équipe, ce n'est pas un audit indépendant. Un résumé des derniers résultats est disponible pour les clients sur demande."
+}

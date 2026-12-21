@@ -59,6 +59,10 @@
   "en": "We are aligning our information security with <1>ISO/IEC 27001:2022</1>: our policies, risk register and Statement of Applicability (all 93 Annex A controls) follow its structure. We are <2>not certified</2>. Read <3>our security policies in brief</3>; the full documents are available to customers on request: <4>info@i-cost.co.uk</4>.",
   "kind": "html"
  },
+ "920619f73c92": {
+  "en": "<1>Tested regularly.</1> We regularly test I-Cost with recognised security tools: OWASP ZAP and Nuclei on the running application, and Semgrep and PHPStan on our own code. Testing runs on a separate copy of the system, never on customer data, and is part of how we build and run I-Cost. These tests are run by our own team; they are not an independent audit. A summary of the latest results is available to customers on request: <2>info@i-cost.co.uk</2>.",
+  "kind": "html"
+ },
  "48cd18dabc14": {
   "en": "Your data",
   "kind": "html"
@@ -347,6 +351,10 @@
   "en": "Statement of Applicability (ISO/IEC 27001 Annex A)<1>On request</1>",
   "kind": "html"
  },
+ "f51c98b37f86": {
+  "en": "Summary of our latest security testing<1>On request</1>",
+  "kind": "html"
+ },
  "b579cbf29648": {
   "en": "To ask for a document, or for help with a security questionnaire, email <1>info@i-cost.co.uk</1>.",
   "kind": "html"
@@ -489,6 +497,14 @@
  },
  "e2eeb84e6a9a": {
   "en": "Yes, for connections. Connections to I-Cost use hybrid post-quantum encryption (X25519 combined with ML-KEM-768, the NIST standard FIPS 203) in up-to-date versions of Chrome, Edge and Firefox, so traffic recorded today cannot be read later by a quantum computer. Hourly off-site backups and administrator access to the servers use post-quantum connections too, and stored data is encrypted with 256-bit encryption, which stays strong against quantum computers.",
+  "kind": "json"
+ },
+ "3cc6c4faa09f": {
+  "en": "Do you test I-Cost for security weaknesses?",
+  "kind": "json"
+ },
+ "a964e1adf4fc": {
+  "en": "Yes, regularly. We test the running application with OWASP ZAP and Nuclei, and our own code with Semgrep and PHPStan. Testing runs on a separate copy of the system, never on customer data. These tests are run by our own team, not an independent audit. A summary of the latest results is available to customers on request.",
   "kind": "json"
  },
  "ebf452256b05": {
