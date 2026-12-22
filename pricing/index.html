@@ -283,20 +283,7 @@
         </div>
         <figcaption class="product-caption"><a class="inline-link" href="https://www.youtube.com/watch?v=wxgHpW9wiaE" rel="noopener noreferrer" target="_blank">Watch on YouTube</a></figcaption>
       </figure>
-      <script>
-        (() => {
-          const box = document.querySelector('.video-embed');
-          box.querySelector('.video-play').addEventListener('click', () => {
-            const f = document.createElement('iframe');
-            f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.video + '?autoplay=1&rel=0';
-            f.title = 'I-Cost product video';
-            f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-            f.allowFullscreen = true;
-            box.replaceChildren(f);
-            f.focus();
-          });
-        })();
-      </script>
+      <script src="/assets/js/page/video-embed.js?v=95716be089"></script>
     </div></section>
 
     <section class="section faq-section" id="faq" aria-labelledby="faq-title"><div class="shell faq-grid">

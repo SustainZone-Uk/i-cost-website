@@ -173,20 +173,7 @@
       .dl-toast button { position: absolute; right: 8px; top: 8px; border: 0; background: none; color: #dce8f0; font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
     </style>
     <div class="dl-toast" id="dlToast" role="status" hidden><b>Your download has started.</b> Next: open the zip and double-click <b>I-Cost-for-Revit-Setup.exe</b>, then in Revit click <b>Add-Ins &gt; I-Cost &gt; Connect</b>. <a href="#install">Install steps</a><button type="button" aria-label="Close">&times;</button></div>
-    <script>
-      (function () {
-        var box = document.getElementById('afterDownload'), toast = document.getElementById('dlToast');
-        toast.querySelector('button').addEventListener('click', function () { toast.hidden = true; });
-        toast.querySelector('a').addEventListener('click', function () { toast.hidden = true; });
-        document.querySelectorAll('a[download][href$="Setup.zip"]').forEach(function (a) {
-          a.addEventListener('click', function () {
-            box.classList.add('is-active'); box.querySelector('.dl-status').hidden = false;
-            var r = box.getBoundingClientRect();
-            if (r.bottom < 0 || r.top > window.innerHeight) toast.hidden = false;   // the box above is off screen
-          });
-        });
-      })();
-    </script>
+    <script src="/assets/js/page/revit-download.js?v=05cfda5fc8"></script>
   </main>
   <footer class="site-footer dark"><div class="shell">
     <div class="footer-top"><a class="brand" href="../" aria-label="I-Cost home"><img src="../assets/images/icost-logo-200.webp" alt="" width="60" height="42"><strong>I-COST</strong></a><nav class="footer-links" aria-label="Footer navigation"><a href="/platform/">Platform</a><a href="/contractors/">Who it's for</a><a href="/benefits/">Benefits</a><a href="/how-it-works/">How it works</a><a href="/pricing/">Pricing</a><a href="/insights/">Blogs &amp; Insights</a><a href="/contact/">Contact</a><a href="https://www.i-cost.co.uk/uat/public/register">7 Day Free Trial</a></nav></div>
