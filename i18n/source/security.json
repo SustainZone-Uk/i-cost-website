@@ -59,8 +59,8 @@
   "en": "We are aligning our information security with <1>ISO/IEC 27001:2022</1>: our policies, risk register and Statement of Applicability (all 93 Annex A controls) follow its structure. We are <2>not certified</2>. Read <3>our security policies in brief</3>; the full documents are available to customers on request: <4>info@i-cost.co.uk</4>.",
   "kind": "html"
  },
- "920619f73c92": {
-  "en": "<1>Tested regularly.</1> We regularly test I-Cost with recognised security tools: OWASP ZAP and Nuclei on the running application, and Semgrep and PHPStan on our own code. Testing runs on a separate copy of the system, never on customer data, and is part of how we build and run I-Cost. These tests are run by our own team; they are not an independent audit. A summary of the latest results is available to customers on request: <2>info@i-cost.co.uk</2>.",
+ "222fd328a3e0": {
+  "en": "<1>Tested regularly.</1> We regularly test I-Cost with recognised security tools: OWASP ZAP, Nuclei, sqlmap and Nikto on the running application, and Semgrep and PHPStan on our own code. Active tests run on our own backup server, never on the live service, and the tools run on our own machines, so nothing is sent to anyone else. Our servers are also checked every day for unexpected file changes and scanned for viruses every week. Testing is part of how we build and run I-Cost. These tests are run by our own team; they are not an independent audit. A summary of the latest results is available to customers on request: <2>info@i-cost.co.uk</2>.",
   "kind": "html"
  },
  "48cd18dabc14": {
@@ -503,8 +503,8 @@
   "en": "Do you test I-Cost for security weaknesses?",
   "kind": "json"
  },
- "a964e1adf4fc": {
-  "en": "Yes, regularly. We test the running application with OWASP ZAP and Nuclei, and our own code with Semgrep and PHPStan. Testing runs on a separate copy of the system, never on customer data. These tests are run by our own team, not an independent audit. A summary of the latest results is available to customers on request.",
+ "3e190dbcd0f1": {
+  "en": "Yes, regularly. We test the running application with OWASP ZAP, Nuclei, sqlmap and Nikto, and our own code with Semgrep and PHPStan. Active tests run on our own backup server, never on the live service, and the tools run on our own machines, so nothing is sent to anyone else. Our servers are also checked every day for unexpected file changes and scanned for viruses every week. These tests are run by our own team, not an independent audit. A summary of the latest results is available to customers on request.",
   "kind": "json"
  },
  "ebf452256b05": {
