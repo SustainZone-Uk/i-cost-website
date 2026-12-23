@@ -73,16 +73,25 @@
   if (year) year.textContent = String(new Date().getFullYear());
 })();
 
-/* web83 (owner 7 Dec 2026): in South and Southeast Asia I-Cost is priced by quotation after the 7-day free trial
+/* web83 (owner 7 Dec 2026): in South and Southeast Asia I-Cost is priced by quotation after the 7-day free trial;
+   web106 (owner 23 Dec 2026): all of Asia, including the Middle East (not Russia, Turkey, Cyprus, Iran, North Korea)
    (the UK prices are too high there). Only visitors whose device time zone is in that region see a short notice
    and "Quote" instead of the £ amounts on the price cards; everyone else, search engines and AI tools get the page
    exactly as written. Same country list as the app (App\Support\PriceRegion). Try it with ?region=quote, undo
    with ?region=uk (kept for the visit). */
 (() => {
   const ZONES = ['Asia/Kolkata', 'Asia/Calcutta', 'Asia/Colombo', 'Asia/Karachi', 'Asia/Dhaka', 'Asia/Dacca', 'Asia/Kathmandu',
-    'Asia/Katmandu', 'Asia/Thimphu', 'Asia/Thimbu', 'Indian/Maldives', 'Asia/Kuala_Lumpur', 'Asia/Kuching', 'Asia/Jakarta',
-    'Asia/Pontianak', 'Asia/Makassar', 'Asia/Ujung_Pandang', 'Asia/Jayapura', 'Asia/Manila', 'Asia/Ho_Chi_Minh', 'Asia/Saigon',
-    'Asia/Bangkok', 'Asia/Phnom_Penh', 'Asia/Vientiane', 'Asia/Yangon', 'Asia/Rangoon', 'Asia/Dili'];
+    'Asia/Katmandu', 'Asia/Thimphu', 'Asia/Thimbu', 'Indian/Maldives', 'Asia/Kabul', 'Asia/Kuala_Lumpur', 'Asia/Kuching',
+    'Asia/Jakarta', 'Asia/Pontianak', 'Asia/Makassar', 'Asia/Ujung_Pandang', 'Asia/Jayapura', 'Asia/Manila',
+    'Asia/Ho_Chi_Minh', 'Asia/Saigon', 'Asia/Bangkok', 'Asia/Phnom_Penh', 'Asia/Vientiane', 'Asia/Yangon', 'Asia/Rangoon',
+    'Asia/Dili', 'Asia/Singapore', 'Singapore', 'Asia/Brunei', 'Asia/Hong_Kong', 'Hongkong', 'Asia/Macau', 'Asia/Macao',
+    'Asia/Shanghai', 'Asia/Chongqing', 'Asia/Chungking', 'Asia/Harbin', 'Asia/Urumqi', 'Asia/Kashgar', 'PRC', 'Asia/Taipei',
+    'ROC', 'Asia/Tokyo', 'Japan', 'Asia/Seoul', 'ROK', 'Asia/Ulaanbaatar', 'Asia/Ulan_Bator', 'Asia/Hovd', 'Asia/Choibalsan',
+    'Asia/Almaty', 'Asia/Qostanay', 'Asia/Qyzylorda', 'Asia/Aqtobe', 'Asia/Aqtau', 'Asia/Atyrau', 'Asia/Oral', 'Asia/Tashkent',
+    'Asia/Samarkand', 'Asia/Ashgabat', 'Asia/Ashkhabad', 'Asia/Bishkek', 'Asia/Dushanbe', 'Asia/Tbilisi', 'Asia/Yerevan',
+    'Asia/Baku', 'Asia/Dubai', 'Asia/Riyadh', 'Asia/Qatar', 'Asia/Muscat', 'Asia/Kuwait', 'Asia/Bahrain', 'Asia/Aden',
+    'Asia/Baghdad', 'Asia/Amman', 'Asia/Beirut', 'Asia/Damascus', 'Asia/Jerusalem', 'Asia/Tel_Aviv', 'Israel', 'Asia/Gaza',
+    'Asia/Hebron'];
   let zone = '';
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { zone = ''; }
   let choice = (location.search.match(/[?&]region=(quote|uk)\b/) || [])[1] || '';
@@ -113,7 +122,7 @@
       bar.className = 'qr-bar';
       bar.setAttribute('role', 'note');
       bar.innerHTML = '<div class="qr-in"><p><strong>Priced by quotation in your region.</strong> '
-        + 'In South and Southeast Asia, start with the 7-day free trial (no bank card), then we send you a price for your team.'
+        + 'In Asia and the Middle East, start with the 7-day free trial (no bank card), then we send you a price for your team.'
         + '<small>The £ prices on this site are our UK prices.</small></p>'
         + '<span class="qr-acts"><a class="qr-main" href="' + QUOTE_URL + '">Ask for a quote</a>'
         + '<a class="qr-alt" href="' + TRIAL_URL + '">Start free trial</a></span></div>';
