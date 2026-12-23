@@ -169,5 +169,7 @@
  "f54c82924a28": "Ja, wenn Ihr Administrator es einschaltet. Jede Person beantwortet am Handy einen kurzen Sicherheitscheck und stempelt dann ein. I-Cost liest den Standort nur, wenn die Person auf die Schaltfläche drückt, und warnt, oder sperrt auf Wunsch, jeden, der zu weit von der Baustelle entfernt ist. Bei einem Nein im Sicherheitscheck wird der Polier sofort benachrichtigt.",
  "51b0738eb88e": "Kann die App Überstunden berechnen und Stunden an die Lohnabrechnung übergeben?",
  "fd783d6f934f": "Ja. Administratoren legen Überstunden- und Wochenendsätze fest und erfassen Abwesenheitstage. Sind die Stunden der Woche freigegeben, schließen Sie die Woche ab und laden die Lohndatei als CSV für Ihre Lohnabrechnungssoftware herunter.",
- "a48e80ca026c": "Stundenzettel-App für britische Bauunternehmen und Nachunternehmer: Stunden am Handy, Kolonnen in einem Schritt, Freigabe pro Woche und bewertete Stunden."
+ "a48e80ca026c": "Stundenzettel-App für britische Bauunternehmen und Nachunternehmer: Stunden am Handy, Kolonnen in einem Schritt, Freigabe pro Woche und bewertete Stunden.",
+ "738f544540d2": "<1><2>&#9654;</2> Video zu Site &amp; Labour ansehen (2 Min.)</1>",
+ "d9fd20e2689d": "<1>I-Cost finden Sie auf</1><2>G2</2><3>Capterra</3><4>GetApp</4><5>Software Advice</5><6>YouTube</6>"
 }

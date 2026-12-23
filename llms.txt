@@ -35,6 +35,14 @@ Why real prices matter: AI tools can help draft an estimate but do not know toda
 - [Connect I-Cost to Xero](https://i-cost.co.uk/help/xero/): help for the live Xero connection: what it sends and reads, price (£10 a month per company), set-up steps, data shared and troubleshooting
 - [Contact](https://i-cost.co.uk/contact/): free trial, request a quote, or book a demo or commercial health check
 
+## Videos
+
+- [I-Cost on YouTube](https://www.youtube.com/@icostuk): all I-Cost videos
+- [I-Cost overview](https://www.youtube.com/watch?v=xd9Y0QDwJzc): the problems I-Cost fixes, integrations and packages (2 min)
+- [I-Cost in 2 minutes](https://www.youtube.com/watch?v=wxgHpW9wiaE): a client BOQ to a priced estimate, supplier quotes, purchase orders and a cost report
+- [I-Cost packages explained](https://www.youtube.com/playlist?list=PLS50Eqba3PFA): Estimating, Procurement and Site & Labour, one short video each
+- [Getting started with I-Cost](https://www.youtube.com/playlist?list=PLRUXPv-1dFcA): eight short videos for a new company, step by step
+
 ## Solutions
 
 - [Construction project management software](https://i-cost.co.uk/construction-project-management-software/): run the commercial side of every job, from estimate to final report

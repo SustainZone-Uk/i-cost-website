@@ -169,5 +169,7 @@
  "f54c82924a28": "Oui, si votre administrateur l'active. Chaque personne répond à un court contrôle de sécurité sur son téléphone, puis pointe son arrivée. I-Cost lit sa position uniquement quand elle appuie sur le bouton, et avertit, ou bloque si vous le choisissez, toute personne trop éloignée du chantier. Un Non au contrôle de sécurité prévient immédiatement le chef d'équipe.",
  "51b0738eb88e": "Peut-il calculer les heures supplémentaires et envoyer les heures à la paie ?",
  "fd783d6f934f": "Oui. Les administrateurs définissent les taux des heures supplémentaires et du week-end et enregistrent les absences. Une fois les heures de la semaine validées, verrouillez la semaine et téléchargez le fichier de paie en CSV pour votre logiciel de paie.",
- "a48e80ca026c": "Application de feuilles de temps chantier (Royaume-Uni) : heures sur téléphone, équipes en une fois, validation hebdomadaire, heures validées valorisées."
+ "a48e80ca026c": "Application de feuilles de temps chantier (Royaume-Uni) : heures sur téléphone, équipes en une fois, validation hebdomadaire, heures validées valorisées.",
+ "738f544540d2": "<1><2>&#9654;</2> Voir la vidéo Site &amp; Labour (2 min)</1>",
+ "d9fd20e2689d": "<1>Retrouvez I-Cost sur</1><2>G2</2><3>Capterra</3><4>GetApp</4><5>Software Advice</5><6>YouTube</6>"
 }
